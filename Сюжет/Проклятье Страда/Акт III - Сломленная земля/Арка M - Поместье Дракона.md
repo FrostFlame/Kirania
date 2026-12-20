@@ -1,23 +1,23 @@
-_An adventure for five 4th, 5th, or 6th-level characters._
+_Приключение для пяти персонажей 4, 5 или 6 уровня_
 
-In this arc, upon arriving at the mansion of Argynvostholt as suggested by the revenants at Tser Falls or the Raven River Crossroads, the players encounter Sir Godfrey Gwilym, an ancient **revenant** knight of the Order of the Silver Dragon.
+В этой арке, прибыв в усадьбу Аргинвостхольт, как советовали ревенанты у Водопада Тсер или на перекрёстке у реки Ворон, игроки встречают сэра Годфри Гвилима, древнего **ревенанта**-рыцаря Ордена Серебряного Дракона
 
-Godfrey solemnly informs the players that, because he is bound to the will of his commander, Vladimir Horngaard, he can offer them no aid in their fight against Strahd. He can share, however, that the slumbering spirit of the silver dragon Argynvost—the deceased leader of their Order—has stirred in recent weeks, and that the dragon is seeking heroes willing to stand against Strahd, though Godfrey doesn't know for what purpose.
+Годфри торжественно сообщает игрокам, что, поскольку он связан волей своего командира, Владимира Хорнгаарда, он не может оказать им никакой помощи в борьбе со Страдом. Он может поделиться, однако, что дремлющий дух серебряного дракона Аргинвоста — покойного лидера их Ордена — пробудился в последние недели, и что дракон ищет героев, готовых встать против Страда, хотя Годфри не знает, для какой цели
 
-Though Godfrey cannot hear the voice of Argynvost himself, he encourages the players to explore the mansion and seek out the clues left by the dragon’s spirit by speaking with the other ghosts of the mansion—though he warns them to avoid the audience hall of Commander Horngaard himself. 
+Хотя Годфри сам не может услышать голос Аргинвоста, он призывает игроков исследовать усадьбу и отыскать подсказки, оставленные духом дракона, поговорив с другими призраками усадьбы — хотя предупреждает их избегать тронного зала самого командира Хорнгаарда
 
-Godfrey also warns the players to be wary of the cursed spirits that still haunt the mansion’s halls: soldiers who fell defending the mansion from Strahd’s armies long ago, and who have never ceased their fight against invaders. Should the players wish to protect themselves from those spirits, Godfrey advises them to travel to a mass grave north of Berez, where the players can obtain paraphernalia bearing the insignia of the Order of the Silver Dragon.
+Годфри также предостерегает игроков от проклятых духов, всё ещё бродящих по залам усадьбы: солдат, павших, защищая усадьбу от армий Страда много лет назад, и которые так и не прекратили свою борьбу с захватчиками. Если игроки пожелают защититься от этих духов, Годфри советует им отправиться к общей могиле к северу от Береза, где игроки могут получить атрибутику с символикой Ордена Серебряного Дракона
 
-As the players explore Argynvostholt, they can encounter Zorya, the spirit of Argynvost's late **pseudodragon** familiar; Minodora, the spirit of a former clerk of the Order of the Silver Dragon; and Brother Marek, the spirit of the Order's former chaplain. The spirits' guidance will bring the players to Argynvost's beacon, where Argynvost's spirit lurks within a silver dragon gargoyle.
+Исследуя Аргинвостхольт, игроки могут встретить Зорю, дух покойного **псевдодракона**-прислужника Аргинвоста; Минодору, дух бывшего клерка Ордена Серебряного Дракона; и брата Марека, дух бывшего капеллана Ордена. Помощь духов приведёт игроков к маяку Аргинвоста, где дух Аргинвоста таится внутри гаргульи серебряного дракона
 
-To invoke Argynvost's spirit, however, the players must obtain and speak aloud the oath of the Order of the Silver Dragon and light the gargoyle's brazier with silver flames obtained from Zorya or Argynvost's tomb. However, Vladimir Horngaard himself stands watch over the mansion's high beacon. If the players wish to learn Argynvost's will, they must first reassure Horngaard that they pose no threat to him or Strahd—or else defeat Horngaard in battle.
+Чтобы призвать дух Аргинвоста, игроки должны получить и произнести вслух клятву Ордена Серебряного Дракона и зажечь жаровню гаргульи серебряными пламенами, добытыми от Зори или из гробницы Аргинвоста. Однако сам Владимир Хорнгаард стоит на страже высокого маяка усадьбы. Если игроки хотят узнать волю Аргинвоста, они должны сначала убедить Хорнгаарда, что не представляют угрозы ни ему, ни Страду, либо победить Хорнгаарда в битве
 
-From the gargoyle, the players can obtain a cryptic prophecy directing them to return Argynvost's bones to their rightful place in his crypt. To do so, however, they must first retrieve his remains from the depths of Castle Ravenloft.
+От гаргульи игроки могут получить таинственное пророчество, направляющее их вернуть кости Аргинвоста на их законное место в его склепе. Для этого, однако, им сначала нужно извлечь его останки из глубин Замка Рэйвенлофт
 
-If the players return to Argynvostholt after successfully retrieving Argynvost’s skull, they must fight their way past Vladimir and his **phantom warrior** bodyguards in order to return the dragon’s remains to their rightful place. Should they succeed, Argynvost’s spirit lights the beacon atop the darkened mansion, bringing light and hope to all corners of Barovia, and allowing the knights of the Order of the Silver Dragon to find rest and blessed peace.
+Если игроки вернутся в Аргинвостхольт после успешного извлечения черепа Аргинвоста, им придётся пробиться сквозь Владимира и его **призрачных воинов**-телохранителей, чтобы вернуть останки дракона на их законное место. Если им это удастся, дух Аргинвоста зажжёт маяк на вершине затемнённой усадьбы, неся свет и надежду во все уголки Баровии и позволяя рыцарям Ордена Серебряного Дракона обрести покой и благословенный мир
 
-> [!warning]+ **Impossible Encounters**
-> Two combat encounters in this arc—the battle with the **phantom warriors** and the potential battle with **Vladimir Horngaard**—have been balanced for a party of five 6th-level players plus Ezmerelda and Ireena. Parties without Ezmerelda and/or below 6th level will likely be unable to overcome these encounters. Accordingly, all players have been given a noncombat route to bypassing the **phantom warriors**, a social route to bypassing Vladimir Horngaard, and a "failing forward" failsafe in the event of a TPK to Vladimir Horngaard.
+> [!warning]+ **Невозможные столкновения**
+> Два боевых столкновения в этой арке — битва с **призрачными воинами** и потенциальная битва с **Владимиром Хорнгаардом** — сбалансированы для группы из пяти игроков 6-го уровня плюс Эсмеральда и Ирина. Группы без Эсмеральды и/или ниже 6-го уровня, вероятно, не смогут преодолеть эти столкновения. Соответственно, всем игрокам дан небоевой путь для обхода призрачных воинов, социальный путь для обхода Владимира Хорнгарда и запасной вариант «провала вперёд» на случай полной гибели группы от руки Владимира Хорнгарда.
 
 # M1. Road to Argynvostholt
 When the players arrive at the path from the Old Svalich Road to Argynvostholt, read:
@@ -84,6 +84,23 @@ This is the **revenant** Sir Godfrey Gwilym, who is as described in <span class=
 ![[Godfrey_trans.png]]
 <span class="credit">"Sir Godfrey Gwilym" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
 
+> [!profile]+ **Profile: Sir Godfrey Gwilym**
+> **Roleplaying Information**
+> ***Resonance.*** Godfrey should inspire pity over his imprisonment, and sympathy for his desire to redeem Vladimir.
+> 
+> ***Emotions.*** Godfrey most often feels sadness and remorse for what has befallen Vladimir, hope that someone will arrive to restore Argynvost's power, and distrust for those who seek the Amber Temple.
+> 
+> ***Motivations.*** Godfrey wants to meet heroes who will seek out the whispers of Argynvost's spirit.
+> 
+> ***Inspirations.*** When playing Godfrey, channel Theoden (*The Lord of the Rings*), Aragorn (*The Lord of the Rings*), and Ned Stark (*A Game of Thrones*).
+> 
+> **Character Information**
+> ***Persona.*** To the world, Godfrey is a tortured revenant bound by his oath to Vladimir. To those he trusts, he is a faithful husband who believes that love can conquer vengeance.
+> 
+> ***Morale.*** In a fight, Godfrey would gladly take up arms against those who he sees as evil, or preying on the weak.
+> 
+> ***Relationships.*** Godfrey is a member of the Order of the Silver Dragon (to whom he has sworn an oath), and the husband of Vladimir Horngaard (whose relationship Vladimir has forgotten).
+
 > [!info]+ **Godfrey’s Bindings**
 > Because the revenants of the Order of the Silver Dragon were raised and bound by the hatred of Commander Vladimir Horngaard, they are magically bound in undeath by the oaths they made in life to obey and serve him. A revenant that contemplates violating one of Horngaard’s orders is ensnared by strands of black razor wire, which burrow into and restrain them to prevent such violation. (For example, a revenant that attempts to raise arms against Commander Horngaard may find their sword-arm bound, while a revenant that attempts to reveal Commander Horngaard’s secrets may find its jaw or tongue ensnared in razor wire.)
 >
@@ -133,7 +150,7 @@ If asked why he has summoned the players to Argynvostholt, Godfrey can share the
 Godfrey is willing to continue dealing with the players if he is assured that they do not seek the dark gifts of the Amber Temple. The players can assure him as follows:
 
 * A player without an amber shard can automatically convince Godfrey that they are free of any shard’s influence.
-* A player in Stage One or Two of an amber shard’s corruption (see the [[Янтарные осколки]] appendix) can convince Godfrey that they do not intend to pursue the vestige’s gifts with a successful DC 14 Charisma (Deception) check if they are lying, and automatically if not. 
+* A player in Stage One or Two of an amber shard’s corruption (see the [[Amber Shards]] appendix) can convince Godfrey that they do not intend to pursue the vestige’s gifts with a successful DC 14 Charisma (Deception) check if they are lying, and automatically if not. 
 * A player in Stage Three of an amber shard’s corruption with visible signs of that corruption can convince Godfrey that they regret accepting the shard’s gift with a successful DC 14 Charisma (Deception) or Charisma (Persuasion) check (depending on whether or not they’re telling the truth).
 
 If Godfrey believes that any among the players are seeking the dark gifts of the Amber Temple or its amber shards, he demands those players explain their pursuit of corruption. “Its gifts are not gifts," he warns, “but chains that bind one's soul to the darkness. I have seen the strongest of wills crumble beneath its influence. The temple does not grant power, but consumes the soul that sought it out, leaving naught but a husk behind."
@@ -167,7 +184,7 @@ Godfrey notes that these warlike spirits cannot be dissuaded from their mad crus
 > * A spellcaster can deal damage to an incorporeal spirit normally by using a phase spider's fang as an additional material component to cast their spells. (The fang isn't consumed when used in this way.)
 > * A martial combatant can also deal damage to an incorporeal spirit normally by coating one weapon or up to three pieces of ammunition with phase spider venom or *holy water*. When applied in this way, the venom or *holy water* acts as a contact poison that nullifies the spirit's immunity to the coated weapon, except the coating remains potent for 10 minutes and isn't rendered impotent by touching an incorporeal creature.
 >   
-> The players can also learn this information automatically by consulting the book *Ethereal Entities* (see [[Арка E - Пропавшая Вистана]] or [[Арка H - Потерянная душа]]), by asking Dr. Rudolph van Richten after revealing his true identity (see [[Арка E - Пропавшая Вистана]]), or by asking Ezmerelda d'Avenir after recruiting her (see [[Арка K - Павшее Аббатство]]).
+> The players can also learn this information automatically by consulting the book *Ethereal Entities* (see [[Arc E - The Missing Vistana]] or [[Arc H - The Lost Soul]]), by asking Dr. Rudolph van Richten after revealing his true identity (see [[Arc E - The Missing Vistana]]), or by asking Ezmerelda d'Avenir after recruiting her (see [[Arc K - The Fallen Abbey]]).
 
 Godfrey notes, however, that these hostile spirits *can* be deceived. If the players feel they need protection from the manor's hostile spirits, Sir Godfrey advises them to travel south from the Luna River Crossroads, to a point where the Luna River briefly becomes a small lake with an island.
 
@@ -216,12 +233,16 @@ If the players follow the trail of blood, read:
 <p>The elk's chest rises and falls with shallow, labored breaths, its remaining eye staring blankly into the mists. Above it, the raven croaks softly, the somber sound echoing through the blanket of fog.</p>
 </div>
 
-The elk is a **dire elk** (use the statistics of a **giant elk**) with 1 hit point and five levels of exhaustion. A DC 12 Wisdom (Medicine) check reveals that the wound is infected and gangrenous, and that the elk is close to death. The infected wound can't be healed by any magical means short of a *regeneration* spell.
+The elk is a **dire elk** (use the statistics of a **giant elk**) with 1 hit point and five levels of exhaustion. A DC 12 Wisdom (Medicine) check reveals that the wound is infected and gangrenous, and that the elk is close to death.
 
 > [!info]+ **The Raven & the Elk**
 > The raven is the Roc of Mount Ghakis in disguise. While in this form, the roc uses the statistics of an ordinary **raven**, except it has an Intelligence score of 15 (+2), a Wisdom score of 20 (+5), a Charisma score of 14 (+2), and the hit points, proficiency bonus, and saving throw proficiencies of a **roc**.
 > 
-> The **dire elk** is one of Barovia's rarest creatures, and a beast once held sacred to the Huntress of the Ladies Three. If the players speak to the raven using the spell *speak with animals* or similar magic, it introduces itself solemnly as Turul, and shares only that it has come to stand vigil over the elk and mourn its passing.
+> The **dire elk** is one of Barovia's rarest creatures, and a beast once held sacred to the Huntress of the Ladies Three. If the players speak to the raven using the spell *speak with animals* or similar magic, it introduces itself solemnly as Turul, and shares only that it has come to stand vigil over the elk and mourn its passing. If the players attempt to speak with the elk, it will simply plead for help, its wounds and exhaustion too grievous for it to speak any more.
+> 
+> If the players heal the **dire elk**, the roc will aid them in their combat against the ghouls, retaining the form of a raven. If the players allow Wensencia to harvest the elk's organs, the roc will caw angrily and fly away.  
+
+
 
 > [!abstract]+ **The Stone Slab**
 > If the players choose to investigate the slab, they find that it bears a carving of a spider over an engraved three-pointed star, the grooves lined with lichen and moss. (The slab is an ancient monument to the Weaver, and the three-pointed star the symbol of the Ladies Three.)
@@ -242,7 +263,7 @@ If the players allow the figure to approach, read:
 <p>"I thought this one's wounds looked like a dire elk's antlers," the woman muses, peering over the wolf's ears toward the elk. "This is a lucky day indeed."</p>
 </div>
 
-The woman is Wensencia, a student of Baba Lysaga. (Players who previously encountered her in [[Арка I - Стены Крезка]] recognize her immediately.) The talisman is her arcane focus. If the rag is removed, it reveals a pile of a half-dozen mandrakes—thick, branched, upright roots with a faint, yet eerie resemblance toward a human form.
+The woman is Wensencia, a student of Baba Lysaga. (Players who previously encountered her in [[Arc I - The Walls of Krezk]] recognize her immediately.) The talisman is her arcane focus. If the rag is removed, it reveals a pile of a half-dozen mandrakes—thick, branched, upright roots with a faint, yet eerie resemblance toward a human form.
 
 > [!info]+ **Wensencia and Her Steed**
 > Wensencia is a **Barovian witch** with 33 hit points, a +3 proficiency bonus, and the following spells prepared:
@@ -257,7 +278,7 @@ The woman is Wensencia, a student of Baba Lysaga. (Players who previously encoun
 > [!profile]+ **Wensencia, Swamp Witch**
 > Wensencia, like Baba Lysaga’s four other current students, viewed Strahd’s revival as the coming of a dark messiah, and sought out the swamp witch at the advice of Strahd’s vampiric bride, Ludmilla Vilisevic. She should make the players feel irritated, uncomfortable, intrigued, and insulted, and most often feels annoyed, disinterested, curious, thoughtful, smug, or melancholy.
 
-If the players previously encountered her in [[Арка I - Стены Крезка]], Wensencia greets them with muted surprise and annoyance. Wensencia can share the following information with the players, but only if specifically asked:
+If the players previously encountered her in [[Arc I - The Walls of Krezk]], Wensencia greets them with muted surprise and annoyance. Wensencia can share the following information with the players, but only if specifically asked:
 
 * She is Wensencia, a student of Mother Lysaga of Berez. (If the players refer to Baba Lysaga as "the swamp witch," Wensencia sneers and instructs them to "refer to Mother Lysaga with respect").
 * She was out by the eastern shore of the Luna River picking mandrake roots (as alchemical ingredients) when she found the corpse of a **dire wolf**, evidently killed by a dire elk. Fascinated by the rare prospect of finding a whole, fresh dire wolf corpse, she reanimated it and set off to track down its killer, hopeful that the elk might still be in the vicinity.
@@ -310,11 +331,17 @@ The stench and silhouettes belong to a pack of five **ghouls**, which smelled th
 <p>Five emaciated, humanoid creatures dressed in rags come hurtling out of the fog, their bloodstained claws outstretched and yellowed, jagged teeth bared in desperate hunger.</p>
 </div>
 
-> [!combat]+ **Balancing the Mass Grave** 
-> This combat encounter is a **bruising** combat encounter against a party of five 5th-level players and a CR 2 ally (Ireena Kolyana), and will consume approximately 14% of their total maximum hit points. For parties of smaller or larger sizes, modify the encounter as follows: 
-> * **Three Players**. Reduce the number of ghouls to four. 
-> * **Four Players**. Reduce the number of ghouls to four. 
-> * **Six Players**. Increase the number of ghouls to six.
+> [!combat]- **Combat - The Mass Grave**  
+> **Combat Level**: Bruising
+> **Expected Character Level**: 5
+> **Allies:** Ireena Kolyana (CR 2)
+> **Expected HP Consumption:** 14%
+> 
+> ### **Enemies:**
+> 
+> | |3 Players | 4 Players | 5 Players | 6 Players |
+> |-|-|-|-|-|
+> | Ghouls | 4 | 4 | 5 | 6 |
 
 When combat begins, if the players protected the dire elk from Wensencia, secretly roll initiative for the **roc of Mount Ghakis** as well. On its turn, the roc uses a bonus action to assume its gargantuan **roc** form before using its action to grapple one of the **ghouls** with its **talons** attack and departing. Read:
 
@@ -493,16 +520,32 @@ The northeastern barrel appears to be empty. However, a player who uses the crow
 > The two rings are wedding rings, and belonged to Vladimir Horngaard and Sir Godfrey Gwilym. Vladimir and Godfrey hid these rings here on the night before their deaths, unwilling to allow Strahd to loot them and vowing to return to retrieve them if victorious. However, undeath has robbed both men of their memory of the rings, as well as the love they shared in life. 
 > 
 > If shown the rings, Godfrey notes only, with mild interest, that the rings' engraving appears to be excerpted from the oath of the Order of the Silver Dragon, which is described further in [[#Knights of the Order]].
-## M4c. Бальный зал пауков
+## M4c. Spiders’ Ballroom
 <span class="citation"><em>This scene takes place in Chapter 7, Area Q4.</em></span>
 
 This area is largely as described in <span class="citation">Q4. Spider's Ballroom (p. 132).</span> However, replace two of the **giant spiders** with a pair of **phase spiders** lurking in the Ethereal Plane, which emerge into the Material Plane and attack when all **giant spiders** have been defeated.
 
-> [!combat]+ **Balancing the Spiders’ Ballroom**
-> This two-wave encounter includes a bruising combat encounter followed by a mild combat encounter against a party of five 6th-level players, a CR 2 ally (Ireena Kolyana), a CR 4 ally (Ezmerelda d’Avenir), and a CR 1/4 ally (Zorya), the first of which will consume approximately 30% of their total maximum hit points and the second of which will consume approximately 7% of their total maximum hit points (for a total of 37% of their maximum hit points). For parties of smaller or larger sizes, modify the encounter as follows: 
-> * **Three Players.** Reduce the number of giant spiders in the first wave to five. Have the phase spiders appear in waves—first one, then the other. 
-> * **Four Players.** Reduce the number of giant spiders in the first wave to six. 
-> * **Six Players**. Increase the number of giant spiders in the first wave to eight.
+> [!combat]- **Combat - The Spiders' Ballroom**  
+> **Combat Level**: Bruising (first wave), Mild (second wave)
+> **Expected Character Level**: 6
+> **Allies:** Zorya (CR 1/4), Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Expected HP Consumption:** 30% (first wave), 7% (second wave), for a total of 37%
+> 
+> ### **Enemies:**
+> 
+> | |3 Players | 4 Players | 5 Players | 6 Players |
+> |-|-|-|-|-|
+> | Giant Spider | 5 | 6 | 7 | 8 |
+> | Phase Spider | 2 | 2 | 2 | 2 |
+>
+> ### **Balancing:**
+> If you have fewer or more than 5 players, modify the encounter in the following ways:
+>
+> | Number of Players | Modification |
+> |-|-|
+> | 3 | Reduce the number of giant spiders in the first wave to five. Have the phase spiders appear in waves—first one, then the other. |
+> | 4 | Reduce the number of giant spiders in the first wave to six. |
+> | 6 | Increase the number of giant spiders in the first wave to eight. |
 
 > [!info]+ **Phase Spider Harvesting**
 > A single adult **phase spider** possesses two large fangs, each of which can produce up to three vials of venom. A character can harvest a single fang successfully by succeeding on a DC 12 Dexterity (Nature) check. (On a failure, the fang is cracked and unusable.)
@@ -555,11 +598,17 @@ Instead, when the players first attempt to open one of the doors leading to <spa
 * Each **phantom warrior** has immunity to acid, cold, fire, lightning, thunder, and poison damage, as well as bludgeoning, piercing, and slashing damage from nonmagical attacks. (The warrior doesn't have immunity to necrotic damage.)
 * Each **phantom warrior** gains the following feature: ***Etherbound.*** While in the Ethereal Plane, the phantom warrior loses its damage resistances and can't use its ***incorporeal movement*** feature.
   
-> [!combat]+ **Balancing the Trapped Hallway** 
-> This combat encounter is a **bloody** combat encounter against a party of five 6th-level players, a CR 2 ally (Ireena Kolyana), a CR 4 ally (Ezmerelda d’Avenir), and a CR 1/4 ally (Zorya), and will consume approximately 45% of their total maximum hit points. For parties of smaller or larger sizes, modify the encounter as follows: 
-> * **Three Players**. Reduce the number of phantom warriors to four. 
-> * **Four Players**. Reduce the number of phantom warriors to four. 
-> * **Six Players**. Increase the number of phantom warriors to six.
+> [!combat]- **Combat - The Trapped Hallway**  
+> **Combat Level**: Bloody
+> **Expected Character Level**: 6
+> **Allies:** Zorya (CR 1/4), Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Expected HP Consumption:** 45%
+> 
+> ### **Enemies:**
+> 
+> | |3 Players | 4 Players | 5 Players | 6 Players |
+> |-|-|-|-|-|
+> | Phantom Warrior | 4 | 4 | 5 | 6 |
 
 Note that, in combat, a **phantom warrior** can attack from above a player using its fly (hover) speed, but can't attack through walls.
 
@@ -826,7 +875,7 @@ Brother Marek is glad to share his belief that the Order’s fate is damnation f
 
 If the players insist that they intend to destroy Strahd von Zarovich, Brother Marek barks a bitter laugh. “Better warriors than you have marched on Castle Ravenloft," he remarks, “and yet their work has only swelled the ranks of the dead, while the vampire still rules from his shadowed towers. When the Order’s dead marched on Castle Ravenloft four centuries ago, the seer Madam Eva told them that this land had become an eternal prison, forever bound in the Mists. What hope have you, where so many have failed?"
 
-The players can convince Brother Marek to give them an opportunity to speak with Argynvost by making a successful DC 15 Charisma (Persuasion) check, with advantage if they mention Godfrey's request or their defeat of Volenta Popofsky in [[Арка D - Пир Святого Андрала]] or Ludmilla Vilisevic in [[Арка J - Похищенный самоцвет]]. The check also succeeds automatically if the players reference any part of Madam Eva’s Tarokka reading, such as their possession of the *Tome of Strahd* or Madam Eva’s foretelling of the *Sunsword* and its location.
+The players can convince Brother Marek to give them an opportunity to speak with Argynvost by making a successful DC 15 Charisma (Persuasion) check, with advantage if they mention Godfrey's request or their defeat of Volenta Popofsky in [[Arc D - St. Andral's Feast]] or Ludmilla Vilisevic in [[Arc J - The Stolen Gem]]. The check also succeeds automatically if the players reference any part of Madam Eva’s Tarokka reading, such as their possession of the *Tome of Strahd* or Madam Eva’s foretelling of the *Sunsword* and its location.
 
 > [!abstract]+ **Legacy of the Sunsword**
 > If told of the *Sunsword*’s foretelling, Brother Marek stirs in shock. He can inform the players that he once heard of a similar sword—King Barov II’s *Brightblade*, an enchanted sword that glowed with the light of the sun. “Strahd von Zarovich never wielded it in battle against us," he says, thoughtfully. “I had heard rumors that it had been passed down to Barov’s younger son, then rumors it had been destroyed. If it still exists, it may be one of the only weapons capable of destroying the beast that Zarovich has become."
@@ -966,11 +1015,20 @@ If any of the players refuse to swear Vladimir’s oath, read:
 > [!info]+ **Room Dimensions**
 > When preparing to run the fight with Vladimir, remember that each square on Argynvostholt’s grid is 10 feet across, and that <span class="citation">Q53. Beacon of Argynvostholt (p. 142)</span> is a full 30 feet across.
 
-> [!combat]+ **Balancing the Commander** 
-> Due to the phase mechanic, this is a series of two consecutive **bruising** combat encounters against a party of five 6th-level players, a CR 3 ally (Ireena Kolyana), a CR 4 ally (Ezmerelda d’Avenir), and a CR 1/4 ally (Zorya), and will each consume approximately 39% of their total maximum hit points (for a total of 78% of their maximum hit points). For parties of smaller or larger sizes, modify the encounter as follows: 
-> * **Three Players**. Reduce Vladimir’s hit points in each phase to 169. Reduce his Greatsword to a +1 greatsword (+11 to hit, 2d6+6 slashing damage), reduce the damage of his ***Conjure Phantoms*** to 1d8, reduce his ***Reaving Sweep*** to 6d4 slashing damage, reduce his ***Umbral Snare*** to 4d4 piercing initially and 2d4 piercing when attempting to escape the grapple. In his second phase, reduce his Greatsword to a +1 (+11 to hit, 2d6+6 slashing damage) and 1d4 additional piercing damage, reduce his ***Black Flames*** to 2d4 fire damage and 1d4 necrotic damage, reduce his ***Gravepyre*** to 2d6 fire and 2d6 necrotic damage, reduce his ***Destructive Wave*** to 2d6 thunder and 2d6 necrotic damage, and reduce his ***Vengeful Rush***’s initial damage to 2d4. 
-> * **Four Players**. Reduce Vladimir’s hit points in each phase to 198. Reduce his Greatsword to a +1 greatsword (+11 to hit, 2d6+6 slashing damage), reduce the damage of his ***Conjure Phantoms*** to 1d8+2, reduce his ***Reaving Sweep*** to 7d4 slashing damage, reduce his ***Umbral Snare*** to 2d12 piercing initially and 1d12 piercing when attempting to escape the grapple. In his second phase, reduce his Greatsword to a +1 (+11 to hit, 2d6+6 slashing damage) and 1d4 additional piercing damage, reduce his ***Black Flames*** to 1d12 fire damage and 1d6 necrotic damage, reduce his ***Gravepyre*** to 2d8 fire and 2d8 necrotic damage, reduce his ***Destructive Wave*** to 2d8 thunder and 2d8 necrotic damage, and reduce his ***Vengeful Rush***’s initial damage to 1d12. 
-> * **Six Players**. Increase Vladimir’s hit points in each phase to 258. Increase his Greatsword to a +3 greatsword (+13 to hit, 2d6+8 slashing damage), increase the damage of his ***Conjure Phantoms*** to 1d10+3, increase his ***Reaving Sweep*** to 4d10 slashing damage, increase his ***Umbral Snare*** to 6d4 piercing initially and 3d4 piercing when attempting to escape the grapple. In his second phase, increase his Greatsword to a +3 (+13 to hit, 2d6+8 slashing damage) and 1d6 additional piercing damage, increase his ***Black Flames*** to 3d4 fire damage and 1d6 necrotic damage, increase his Gravepyre to ***2d10*** fire and 2d10 necrotic damage, increase his ***Destructive Wave*** to 2d10 thunder and 2d10 necrotic damage, and increase his ***Vengeful Rush***’s initial damage to 3d4.
+> [!combat]- **Combat - The Commander**  
+> **Combat Level**: Bruising (first phase), Bruising (second phase)
+> **Expected Character Level**: 6
+> **Allies:** Zorya (CR 1/4), Ireena Kolyana (CR 2), Ezmerelda d'Avenir (CR 4)
+> **Expected HP Consumption:** 39% (first phase), 39% (second phase), for a total of 78%
+> 
+> ### **Balancing:**
+> If you have fewer or more than 5 players, modify the encounter in the following ways:
+>
+> | Number of Players | Modification |
+> |-|-|
+> | 3 | Reduce Vladimir’s hit points in each phase to 169. Reduce his Greatsword to a +1 greatsword (+11 to hit, 2d6+6 slashing damage), reduce the damage of his ***Conjure Phantoms*** to 1d8, reduce his ***Reaving Sweep*** to 6d4 slashing damage, reduce his ***Umbral Snare*** to 4d4 piercing initially and 2d4 piercing when attempting to escape the grapple. In his second phase, reduce his Greatsword to a +1 (+11 to hit, 2d6+6 slashing damage) and 1d4 additional piercing damage, reduce his ***Black Flames*** to 2d4 fire damage and 1d4 necrotic damage, reduce his ***Gravepyre*** to 2d6 fire and 2d6 necrotic damage, reduce his ***Destructive Wave*** to 2d6 thunder and 2d6 necrotic damage, and reduce his ***Vengeful Rush***’s initial damage to 2d4. |
+> | 4 | Reduce Vladimir’s hit points in each phase to 198. Reduce his Greatsword to a +1 greatsword (+11 to hit, 2d6+6 slashing damage), reduce the damage of his ***Conjure Phantoms*** to 1d8+2, reduce his ***Reaving Sweep*** to 7d4 slashing damage, reduce his ***Umbral Snare*** to 2d12 piercing initially and 1d12 piercing when attempting to escape the grapple. In his second phase, reduce his Greatsword to a +1 (+11 to hit, 2d6+6 slashing damage) and 1d4 additional piercing damage, reduce his ***Black Flames*** to 1d12 fire damage and 1d6 necrotic damage, reduce his ***Gravepyre*** to 2d8 fire and 2d8 necrotic damage, reduce his ***Destructive Wave*** to 2d8 thunder and 2d8 necrotic damage, and reduce his ***Vengeful Rush***’s initial damage to 1d12. |
+> | 6 | Increase Vladimir’s hit points in each phase to 258. Increase his Greatsword to a +3 greatsword (+13 to hit, 2d6+8 slashing damage), increase the damage of his ***Conjure Phantoms*** to 1d10+3, increase his ***Reaving Sweep*** to 4d10 slashing damage, increase his ***Umbral Snare*** to 6d4 piercing initially and 3d4 piercing when attempting to escape the grapple. In his second phase, increase his Greatsword to a +3 (+13 to hit, 2d6+8 slashing damage) and 1d6 additional piercing damage, increase his ***Black Flames*** to 3d4 fire damage and 1d6 necrotic damage, increase his Gravepyre to ***2d10*** fire and 2d10 necrotic damage, increase his ***Destructive Wave*** to 2d10 thunder and 2d10 necrotic damage, and increase his ***Vengeful Rush***’s initial damage to 3d4. |
 
 > [!abstract]+ **The Players Flee**
 > If any players attempt to flee down the stairs, Vladimir leaps from the beacon’s western window and lands on the rooftop beside <span class="citation">Q49. Beacon Tower Door (p. 141)</span> to block their escape.
@@ -1103,13 +1161,13 @@ While in his second form, Vladimir attempts to use his ***vengeful rush*** react
 * If the player was pushed over a railing, they take any fall damage as normal, then must succeed on a DC 10 Dexterity saving throw. On a failure, they then fall to the bottom of the stairs, landing prone on <span class="citation">Q51. Beacon, Upper Landing (p. 141)</span> and taking 1d6 bludgeoning damage for each 10 feet of stairs fallen.
 
 > [!warning]+ **Failing Forward**
-> The fight with Vladimir will likely end in a TPK if the players have not yet reached 6th level or recruited Ezmerelda d’Avenir in [[Арка K - Павшее Аббатство]]. As such, make sure to use Vladimir’s ***oathbind*** ability to “double-tap" dying players whenever possible, stabilizing them and ensuring that a TPK does not cause the end of the campaign.
+> The fight with Vladimir will likely end in a TPK if the players have not yet reached 6th level or recruited Ezmerelda d’Avenir in [[Arc K - The Fallen Abbey]]. As such, make sure to use Vladimir’s ***oathbind*** ability to “double-tap" dying players whenever possible, stabilizing them and ensuring that a TPK does not cause the end of the campaign.
 > 
 > If Vladimir defeats the players, he strips them of their weapons and leaves their unconscious bodies on the Old Svalich Road by the path to Argynvostholt. He then buries their weapons in one of the open graves in <span class="citation">Q15. Cemetery (p. 134)</span> and returns to the throne in <span class="citation">Q36. Dragon’s Audience Hall</span>. 
 > 
 > The players can learn that their weapons have been buried in the cemetery by asking Sir Godfrey, and can locate the particular grave with a DC 5 Intelligence (Investigation) check, or by digging up all of the graves in the cemetery. Sir Godfrey apologizes deeply for Vladimir's violence, but shares that Vladimir has recently returned to his audience hall, clearing the way should the players wish to continue exploring the upper reaches of the manor.
 > 
-> Once he returns to the audience hall after successfully ***oathbinding*** the players, Vladimir doesn’t attack them again until after they retrieve Argynvost's skull in [[Арка P - Ограбление Рэйвенлофта]].
+> Once he returns to the audience hall after successfully ***oathbinding*** the players, Vladimir doesn’t attack them again until after they retrieve Argynvost's skull in [[Arc P - Ravenloft Heist]].
 
 The first time Vladimir’s second form is reduced to 50 hit points or fewer, he snarls: “If you destroy this body, my spirit will find a new corpse to inhabit, and I will hunt you down."
 
@@ -1131,4 +1189,4 @@ The gargoyle then whispers the short verse described in <span class="citation">Q
 ***Milestone.*** Receiving Argynvost’s quest completes a story milestone. When the players obtain the gargoyle’s prophecy, award each player 2,500 XP.
 
 > [!info]+ **Returning the Skull**
-> The players can return Argynvost's skull to his crypt in [[Арка Q - Сияющий Маяк]], which takes place in the immediate aftermath of [[Арка P - Ограбление Рэйвенлофта]].
+> The players can return Argynvost's skull to his crypt in [[Arc Q - A Shining Beacon]], which takes place in the immediate aftermath of [[Arc P - Ravenloft Heist]].
