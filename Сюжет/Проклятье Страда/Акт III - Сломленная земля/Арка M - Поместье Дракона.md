@@ -341,29 +341,31 @@ Q13
 > Wensencia's steed has the statistics of a **dire wolf**, but has a **zombie**'s ***undead fortitude*** feature instead of a dire wolf's ***pack tactics*** feature. It obey's Wensencia's spoken commands, and Wensencia can use a bonus action on her turn to mentally command it if it is within 60 feet of her
 
 > [!profile]+ **Венсенция, Болотная ведьма**
-> Wensencia, like Baba Lysaga’s four other current students, viewed Strahd’s revival as the coming of a dark messiah, and sought out the swamp witch at the advice of Strahd’s vampiric bride, Ludmilla Vilisevic. She should make the players feel irritated, uncomfortable, intrigued, and insulted, and most often feels annoyed, disinterested, curious, thoughtful, smug, or melancholy.
+> Венсенция, как и четверо других нынешних учеников Бабы Лисяги, восприняла возрождение Страда как пришествие тёмного мессии и разыскала болотную ведьму по совету вампирской невесты Страда Людмиллы Вилисевич. Она должна вызывать у игроков раздражение, дискомфорт, любопытство и обиду, а чаще всего чувствует раздражение, незаинтересованность, любопытство, задумчивость, самодовольство или меланхолию
 
-If the players previously encountered her in [[Arc I - The Walls of Krezk]], Wensencia greets them with muted surprise and annoyance. Wensencia can share the following information with the players, but only if specifically asked:
+Если игроки ранее встречали её в [[Арка I - Стены Крезка]], Венсенция приветствует их с сдержанным удивлением и раздражением. Венсенция может поделиться с игроками следующей информацией, но только если её специально спросят:
 
-* She is Wensencia, a student of Mother Lysaga of Berez. (If the players refer to Baba Lysaga as "the swamp witch," Wensencia sneers and instructs them to "refer to Mother Lysaga with respect").
-* She was out by the eastern shore of the Luna River picking mandrake roots (as alchemical ingredients) when she found the corpse of a **dire wolf**, evidently killed by a dire elk. Fascinated by the rare prospect of finding a whole, fresh dire wolf corpse, she reanimated it and set off to track down its killer, hopeful that the elk might still be in the vicinity.
+- Она — Венсенция, ученица Матери Лисяги из Береза. (Если игроки называют Бабу Лисягу «болотной ведьмой», Венсенция кривится и велит им ***«обращаться к Матери Лисяге с уважением»***)
+- Она была у восточного берега реки Луна, собирая корни мандрагоры (как алхимические ингредиенты), когда нашла труп **лютого волка**, очевидно, убитого лютым лосем. Заинтригованная редкой возможностью найти целый, свежий труп лютого волка, она реанимировала его и отправилась выслеживать его убийцу в надежде, что лось всё ещё может быть поблизости.
 
-Wensencia intends to harvest the dire elk's antlers, heart, and liver for use in Baba Lysaga's alchemical potions and spellwork. Upon arriving, she dismounts her undead dire wolf, grasps her rusted knife more firmly in her gloved hand, and approaches the elk, instructing the players to step away if they're standing in its vicinity. As she does, the raven caws desperately, fluttering its wings and clacking its beak in obvious distress.
+Венсенция намерена забрать рога, сердце и печень лютого лося для использования в алхимических зельях и колдовстве Бабы Лисяги. Прибыв, она слезает со своего неживого лютого волка, крепче сжимает проржавевший нож в перчатке и приближается к лосю, веля игрокам отойти, если они стоят поблизости. Пока она это делает, ворон отчаянно каркает, хлопая крыльями и щёлкая клювом в явной беде
 
-If her path forward is clear, she then kneels before the elk's throat and feels for its pulse, remarking that "the beast's heartbeat is impressively strong, even in its final hour." She then shakes her head and leans forward, steadying her grip on the knife and adding, "Still, hopeless defiance is hopeless all the same." Unless prevented by the players, Wensencia then slashes the dire elk's throat with her rusted knife, killing it immediately, and moves to begin harvesting its antlers.
+Если её путь свободен, она опускается на колени перед горлом лося и нащупывает пульс, замечая, что ***«сердцебиение зверя впечатляюще сильно, даже в его последний час»***. Затем она качает головой, наклоняется вперёд, крепче сжимает нож и добавляет: ***«И всё же безнадёжное сопротивление остаётся безнадёжным»***. Если игроки не остановят её, Венсенция перерезает горло лютому лосю своим проржавевшим ножом, немедленно убивая его, и принимается за сбор его рогов
 
-If the players challenge or move to obstruct her, Wensencia is annoyed and slightly perplexed. "The beast is already as good as dead," she notes, coldly. "Why not put it to use? It's no good to anyone wheezing and bleeding on the shore."
+Если игроки бросают ей вызов или пытаются помешать, Венсенция раздражена и слегка озадачена. ***«Зверь уже практически мёртв*** — холодно замечает она — ***Почему бы не пустить его в дело? Он никому не нужен, хрипя и истекая кровью на берегу»***
 
-Wensencia can't be persuaded to spare the elk's life on its own merits. If the players insist that she allow the elk time to die in its own time, she sniffs that "the beast could take hours to die—and the organs are best harvested while the heart is still beating, regardless."
+Венсенцию нельзя уговорить пощадить лося просто так. Если игроки настаивают, чтобы она позволила лосю умереть в своё время, она фыркает: ***«Зверь может умирать часами — а органы лучше всего забирать, пока сердце ещё бьётся»***
 
-The players can dissuade Wensencia from harvesting the elk by offering a gift of reasonable value and succeeding on a successful DC 15 Charisma (Persuasion) check. If the players threaten Wensencia in an attempt to dissuade her, she asks, in bafflement, why they would care so deeply about a "dumb, dying animal." 
+Игроки могут отговорить Венсенцию от сбора лося, предложив дар разумной ценности и преуспев в **проверке Убеждения Сл 15**. Если игроки угрожают Венсенции, пытаясь отговорить её, она спрашивает в недоумении, почему они так глубоко пекутся о ***«глупом, умирающем животном»***
 
-Ultimately, the players can also dissuade Wensencia from harvesting the elk by succeeding on a DC 10 Charisma (Intimidation) check. If the players attack her, she uses her first turn in combat to cast *gaseous form*, vanishing into the fog before returning to Berez. (The undead dire wolf, compelled to defend her, fights the players to the death.)
+В конечном счёте игроки также могут отговорить Венсенцию от сбора лося, преуспев в **проверке Запугивания Сл 10**. Если игроки атакуют её, она в свой первый ход в бою сотворяет ***Газообразную форму***, исчезая в тумане, прежде чем вернуться в Берез. (Неживой лютый волк, вынужденный защищать её, сражается с игроками до смерти)
 
-As Wensencia departs, if the players treated her cordially, she warns them to beware the creatures that lurk amidst the gloom of the nearby crags and woods. "This meadow is a place of ancient death," she says, "and such creatures are drawn to it like moths to a flame. Do not linger long, lest you draw their attention—and their appetites." (Wensencia is referring to the **ghouls** that dwell amidst the cliffs of the nearby mountains, described in further detail below.)
+Пока Венсенция уходит, если игроки обращались с ней учтиво, она предупреждает их остерегаться созданий, что таятся во мгле ближайших утёсов и лесов. ***«Этот луг — место древней смерти*** — говорит она — ***и такие создания тянутся к нему, как мотыльки к пламени. Не задерживайтесь надолго, иначе привлечёте их внимание — и их аппетит»***. (Венсенция имеет в виду **гулей**, обитающих среди утёсов ближайших гор, подробнее описанных ниже)
 
-If the players successfully dissuade or drive off Wensencia, the raven clucks gratefully and solemnly bows its head in a showing of respect. If the players linger an additional five minutes, the dire elk passes away, its remaining eye slowly drifting closed as the wound overtakes it.
-#### The Mass Grave
+Если игроки успешно отговорили или прогнали Венсенцию, ворон благодарно кудахчет и торжественно склоняет голову в знак уважения. Если игроки задерживаются ещё на 5 минут, лютый лось умирает, его оставшийся глаз медленно закрывается, пока рана берёт своё
+
+#### Братская могила
+
 When the players depart the stone slab for the grave site, read:
 
 <div class="description">
