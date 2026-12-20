@@ -240,16 +240,17 @@ Q13
 >   
 > Игроки также могут узнать эту информацию автоматически, обратившись к книге *Эфирные сущности* (смотрите [[Арка E - Пропавшая Вистана]] или [[Арка H - Потерянная Душа]]), спросив доктора Рудольфа ван Рихтена после раскрытия его истинной личности (смотрите [[Арка E - Пропавшая Вистана]]) или спросив Эсмеральду д'Авенир после её вербовки (смотрите [[Арка K - Павшее Аббатство]])
 
-Godfrey notes, however, that these hostile spirits *can* be deceived. If the players feel they need protection from the manor's hostile spirits, Sir Godfrey advises them to travel south from the Luna River Crossroads, to a point where the Luna River briefly becomes a small lake with an island.
+Годфри, однако, отмечает, что этих враждебных духов *можно* обмануть. Если игроки чувствуют, что им нужна защита от враждебных духов особняка, сэр Годфри советует им отправиться на юг от Перекрёстка реки Луна, к точке, где река Луна ненадолго становится небольшим озером с островом
 
-"Find an ancient stone slab where the river meets the lake," he directs them. "Two hundred paces west from there, a wide river-rock marks the final resting place of nearly one thousand souls. Some among them may still bear the liveries of the Order. Should you clothe yourselves in their garments, the maddened spirits that haunt these halls shall allow you to come and go in peace." (Godfrey warns, however, that Vladimir himself will not be fooled by any such tricks.)
+***«Найдите древнюю каменную плиту там, где река встречается с озером*** — направляет он их — ***В двухстах шагах к западу от неё широкий речной валун отмечает последнее пристанище почти тысячи душ. Некоторые из них, возможно, всё ещё носят ливреи Ордена. Если вы оденетесь в их одежды, безумные духи, что населяют эти залы, позволят вам приходить и уходить с миром»***. (Годфри предупреждает, однако, что сам Владимир не будет обманут никакими подобными уловками)
 
-> [!abstract]+ **The Stone Slab**
-> Godfrey isn't sure what the stone slab symbolizes, and knows only that it was placed there by the land's indigenous inhabitants millennia before the Order of the Silver Dragon ever arrived in the valley. "We dealt little with them aside from the occasional trade," he recalls. "Their religion is one of wild places—a faith of beast and root and sky, rather than the dawn of the Morninglord or the shade of Mother Night."
+> [!abstract]+ **Каменная плита**
+> Годфри не уверен, что символизирует каменная плита, и знает лишь, что она была установлена там коренными обитателями земли за тысячелетия до того, как Орден Серебряного Дракона когда-либо прибыл в долину. ***«Мы мало имели с ними дел, кроме случайной торговли*** — вспоминает он — ***Их религия — религия диких мест, вера зверя, корня и неба, а не рассвета Утреннего Владыки или тени Матери Ночи»***
 
-Should the players express interest in retrieving those garments, Godfrey asks only that they treat any uncovered remains with respect and take no more than necessary. "In burying our own dead," he shares, "it was customary to remark: '*May the day's last light guide you home*.' Such sentiment may be still appreciated, even in such a cold and forsaken place."
+Если игроки выражают интерес к тому, чтобы забрать эти одежды, Годфри просит лишь, чтобы они обращались с любыми найденными останками с уважением и брали не больше необходимого. ***«Хороня наших собственных мёртвых*** — делится он — ***было принято говорить: "Да направит тебя домой последний свет дня". Такое отношение, возможно, всё ещё оценят даже в таком холодном и забытом месте»***
 
-If the players ask about the origin of the buried remains, Godfrey solemnly informs them that the Order of the Silver Dragon made its final stand there.
+Если игроки спрашивают о происхождении захороненных останков, Годфри торжественно сообщает им, что там Орден Серебряного Дракона держал свою последнюю оборону
+
 ### Obtaining the Garments
 If the players choose to recover the soldiers' garments from the mass grave on the Luna River, they will first need to obtain shovels to excavate the site, which they can purchase from Arasek Stockyard in Vallaki, borrow from the dusk elves of the Vallakian <span class="citation">N9. Vistani Camp (p. 119)</span>, or borrow from Burgomaster Dmitri Krezkov of Krezk.
 
