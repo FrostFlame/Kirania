@@ -19,28 +19,28 @@ _Приключение для пяти персонажей 4, 5 или 6 ур�
 > [!warning]+ **Невозможные столкновения**
 > Два боевых столкновения в этой арке — битва с **призрачными воинами** и потенциальная битва с **Владимиром Хорнгаардом** — сбалансированы для группы из пяти игроков 6-го уровня плюс Эсмеральда и Ирина. Группы без Эсмеральды и/или ниже 6-го уровня, вероятно, не смогут преодолеть эти столкновения. Соответственно, всем игрокам дан небоевой путь для обхода призрачных воинов, социальный путь для обхода Владимира Хорнгарда и запасной вариант «провала вперёд» на случай полной гибели группы от руки Владимира Хорнгарда.
 
-# M1. Road to Argynvostholt
-When the players arrive at the path from the Old Svalich Road to Argynvostholt, read:
+# M1. Дорога к Аргинвостхотльту
 
-<div class="description">
-<p>A dirt path branches off from the Old Svalich Road here, winding its way south up a craggy mountain spur. The earth of the path is hard-packed, its color a pallid gray-brown reminiscent of cold ashes. The trees on either side stand silent and stoic, their leaves a faded green. As the path winds upward, it's eventually replaced by the deep shadows of the mountain's forested incline, vanishing into the gloom of the woods beyond.</p>
-</div>
+Когда игроки прибывают на тропу, ведущую от Старой Сваличской дороги к Аргинвостхольту, прочитайте:
 
-The journey from the Old Svalich Road to Argynvostholt is two miles long and takes forty minutes. Approximately halfway down the path, the players are met by a **revenant** knight of the Order of the Silver Dragon standing watch in the woods. Read:
+>[!read]
+> Здесь от Старой Сваличской дороги ответвляется земляная тропа, вьющаяся на юг вверх по скалистому горному отрогу. Земля тропы утрамбована, её цвет — бледно-серо-коричневый, напоминающий холодный пепел. Деревья по обе стороны стоят безмолвные и непреклонные, их листья поблёкли до зелёного. По мере того как тропа вьётся вверх, её в конце концов сменяют глубокие тени лесистого склона горы, исчезая во мраке леса впереди
 
-<div class="description">
-<p>Something stirs amidst the tree line, and a figure clad in rusted armor steps forth from the underbrush.</p>
-</div>
+Путь от Старой Сваличской дороги до Аргинвостхольта составляет **3 км** и занимает **40 минут**. Примерно на полпути по тропе игроков встречает рыцарь-**ревенант** Ордена Серебряного Дракона, стоящий на страже в лесу. Прочитайте:
 
-The figure is recognizably similar to the **revenants** standing guard at Tser Falls and the Raven River Crossroads.
+>[!read]
+> Что-то шевелится среди деревьев, и из подлеска выступает фигура в проржавевшем доспехе
 
-The revenant hails the players and asks them to identify themselves and their business. If informed that they have come seeking Sir Godfrey Gwilym, it closes its eyes and murmurs gratefully, “So there are still those who oppose Zarovich’s reign. Good." 
+Фигура узнаваемо похожа на **ревенантов**, стоящих на страже у Озера Тсер и на Перекрёстке реки Рэйвен.
 
-The revenant can inform the players that Sir Godfrey awaits visitors in the Chapel of Morning, at the eastern side of the first floor of the mansion of Argynvostholt. It warns them, however, that many unquiet spirits haunt the ruined manor, and to be wary should they explore its crumbling halls. 
+Ревенант приветствует игроков и просит их назваться и объяснить своё дело. Если ему сообщают, что они пришли в поисках сэра Годфри Гвилима, он закрывает глаза и благодарно бормочет: ***«Значит, ещё есть те, кто противостоит правлению Заровича. Хорошо»***
 
-Should the players request directions to the chapel, the revenant advises them to enter the foyer through the main entrance, then proceed eastward into the dining hall. There, the revenant tells them, “the doors to the chapel stand ever-open to those who seek a brighter dawn."
+Ревенант может сообщить игрокам, что сэр Годфри ждёт посетителей в Часовне Утра, на восточной стороне первого этажа особняка Аргинвостхольт. Однако он предупреждает их, что многие беспокойные духи населяют разрушенный особняк, и советует быть настороже, если они будут исследовать его рушащиеся залы
 
-If the players ask the revenant to escort them to the mansion, it declines, noting gravely that it has been banished from its grounds and estate “for raising my voice against my commander, Vladimir Horngaard, when my oath could suppress my conscience no longer." It declines to explain further, advising the players to speak with Sir Godfrey instead.
+Если игроки просят у ревенанта указать дорогу к часовне, он советует им войти в фойе через главный вход, а затем проследовать на восток в обеденный зал. Там, говорит им ревенант, ***«двери часовни всегда открыты для тех, кто ищет более светлый рассвет»***
+
+Если игроки просят ревенанта проводить их к особняку, он отказывается, мрачно замечая, что был изгнан со своих земель и владений ***«за то, что возвысил голос против моего командира, Владимира Хорнгарда, когда моя клятва больше не могла подавлять мою совесть»***. Он отказывается объяснять дальше, советуя игрокам поговорить вместо этого с сэром Годфри
+
 # M2. Approaching the Mansion
 This scene is as described in <span class="citation">Approaching the Mansion (p. 130).</span>
 ## M2a. Dragon Statue
