@@ -217,16 +217,17 @@ Q13
 
 Годфри не готов делиться большей информацией. Однако, если игроки выражают интерес посетить Янтарный Храм — например, чтобы получить *Солнечный Меч* или расшифровать тайны *Тома Страда*, — он тихо смеётся и обещает, что расскажет им о Янтарном Храме, если они сначала докажут свой характер и волю, раскрыв и выполнив последнюю миссию Аргинвоста
 
-### Godfrey’s Request
-Due to his restraints, Godfrey asks the players to explore the mansion of Argynvostholt on his behalf, investigating the spirits that lurk within to uncover their knowledge of Argynvost’s whispers.
+### Просьба Годфри
 
-If the players accept his request, Godfrey warns them to be wary of Commander Vladimir Horngaard, who yet stands vigil among the upper halls of the manor. “You must not allow him to see or hear you, or incite his anger should he do so," he insists. “He does not take kindly to outsiders, and far less so to those he believes seek Zarovich’s destruction. In life, he was the best of us; in death, his strength has only waxed—and now, he cannot be killed by sword, claw, or spell. His undeath is eternal; even if Zarovich himself slew him, Horngaard would soon return to pursue his prey again—a dogged and inevitable hunter." 
+Из-за своих пут Годфри просит игроков исследовать особняк Аргинвостхольт от его имени, изучая духов, что таятся внутри, чтобы раскрыть их знание о шёпоте Аргинвоста
 
-Godfrey warns the players to avoid mentioning his name should they meet with Commander Horngaard. "He does not look fondly upon me now, I fear," he mourns. "Should he believe I hold your sympathies, his suspicions shall only grow."
+Если игроки принимают его просьбу, Годфри предупреждает их остерегаться командира Владимира Хорнгаарда, который всё ещё стоит на страже в верхних залах особняка. ***«Вы не должны позволить ему увидеть или услышать вас или разжечь его гнев, если он это сделает*** — настаивает он — ***Он не жалует чужаков, и тем более тех, кто, по его мнению, ищет погибели Заровича. При жизни он был лучшим из нас; после смерти его сила лишь возросла — и теперь его нельзя убить ни мечом, ни когтем, ни заклинанием. Его нежизнь вечна; даже если сам Зарович убьёт его, Хорнгаард вскоре вернётся, чтобы вновь преследовать свою добычу — упорный и неотвратимый охотник»***
 
-Sir Godfrey further warns the players that not all of the mansion's restless spirits are friendly. "Some among us never left the moments of our deaths," he warns. "Damned to relive the final days of the war, they attack all outsiders on sight, determined to defend these halls for eternity." 
+Годфри предупреждает игроков не упоминать его имя, если они встретятся с командиром Хорнгаардом. ***«Боюсь, он не питает ко мне нежных чувств теперь*** — скорбит он — ***Если он решит, что вы мне сочувствуете, его подозрения лишь возрастут»***
 
-Godfrey notes that these warlike spirits cannot be dissuaded from their mad crusade, and that few weapons or spells can harm their incorporeal forms. "Of all the creatures in this manor," he notes, "only the arachnids that haunt the Ethereal realm give them pause." (Godfrey is referring to the mated pair of **phase spiders** residing in [[#M4c. Spiders’ Ballroom]].) He adds that, even if the players were capable of harming the spirits of the manor, all were fearsome warriors in life. Only warriors with great strength of arms, he shares, may be able to overcome them.
+Сэр Годфри далее предупреждает игроков, что не все беспокойные духи особняка дружелюбны. ***«Некоторые из нас так и не покинули мгновения своей смерти*** — предупреждает он — ***Проклятые вновь и вновь переживать последние дни войны, они нападают на любого чужака при виде, решив защищать эти залы вечно»***
+
+Годфри отмечает, что этих воинственных духов нельзя отговорить от их безумного крестового похода, и что мало оружия или заклинаний способны повредить их бесплотные формы. ***«Из всех существ в этом особняке*** — замечает он — ***только паукообразные, что обитают в Эфирном плане, заставляют их помедлить»***. (Годфри имеет в виду спаренную пару **фазовых пауков**, обитающих в [[#M4c. Бальный зал пауков]].) Он добавляет, что даже если бы игроки были способны навредить духам особняка, все они при жизни были грозными воинами. Только воины великой силы, делится он, могут суметь их одолеть
 
 > [!abstract]+ **Harming the Incorporeal**
 > A player who attempts to recall information about harming spirits and succeeds on a DC 16 Intelligence (Arcana) check learns the following information:
@@ -573,7 +574,7 @@ The northeastern barrel appears to be empty. However, a player who uses the crow
 > The two rings are wedding rings, and belonged to Vladimir Horngaard and Sir Godfrey Gwilym. Vladimir and Godfrey hid these rings here on the night before their deaths, unwilling to allow Strahd to loot them and vowing to return to retrieve them if victorious. However, undeath has robbed both men of their memory of the rings, as well as the love they shared in life. 
 > 
 > If shown the rings, Godfrey notes only, with mild interest, that the rings' engraving appears to be excerpted from the oath of the Order of the Silver Dragon, which is described further in [[#Knights of the Order]].
-## M4c. Spiders’ Ballroom
+## M4c. Бальный зал пауков
 <span class="citation"><em>This scene takes place in Chapter 7, Area Q4.</em></span>
 
 This area is largely as described in <span class="citation">Q4. Spider's Ballroom (p. 132).</span> However, replace two of the **giant spiders** with a pair of **phase spiders** lurking in the Ethereal Plane, which emerge into the Material Plane and attack when all **giant spiders** have been defeated.
