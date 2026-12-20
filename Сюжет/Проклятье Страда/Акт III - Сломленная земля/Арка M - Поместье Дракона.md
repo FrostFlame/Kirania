@@ -154,17 +154,19 @@ Q13
 >
 > Проволока исчезает, когда ревенант отказывается от намерения нарушить приказ Хорнгарда, не оставляя ни раны, ни иного следа. До этого момента проволока обладает иммунитетом ко всему урону и не может быть удалена никакими средствами
 
-> [!abstract]+ **The Lanterns**
-> A player who inspects the lanterns realizes that the lights are not flames, but blurred and writhing spectral figures wearing armor and horned helmets. A successful DC 13 Wisdom (Perception) check reveals the words of their whispers, repeated in a maddened refrain: “Free us," “Forgive us," and “Where is the light?"
+> [!abstract]+ **Фонари**
+> Игрок, осматривающий фонари, понимает, что огни — не пламя, а размытые и извивающиеся призрачные фигуры в доспехах и рогатых шлемах. Успешная **проверка Восприятия Сл 13** раскрывает слова их шёпота, повторяемые в безумном рефрене: ***«Освободите нас»***, ***«Простите нас»*** и ***«Где свет?»***
 >
-> If asked, Godfrey can inform the players that the spirits belong to soldiers of Strahd’s army—the same soldiers who slew Argynvost and died in Argynvostholt’s bloodstained halls on the final day of the war. Commander Horngaard, Godfrey shares, ordered that their spirits be imprisoned to suffer here for all eternity, without hope of rest or reincarnation. 
+> Если спросить, Годфри может сообщить игрокам, что духи принадлежат солдатам армии Страда — тем самым солдатам, что убили Аргинвоста и погибли в залитых кровью залах Аргинвостхольта в последний день войны. Командир Хорнгаард, делится Годфри, приказал заточить их души, чтобы они страдали здесь вечность, без надежды на покой или перерождение
 >
-> Godfrey pities the spirits, having relinquished all hatred for them long ago. “Many were but children themselves," he murmurs, “fighting for mere coin to feed themselves or their families. They share not the blame for the hubris of their masters." Neither he nor the other knights of the Order can release the spirits against Horngaard’s orders, but he makes no protest if the players move to do so, and treats such a decision warmly.
+> Годфри жалеет духов, давно отринув всякую ненависть к ним. ***«Многие были лишь детьми*** — бормочет он — ***сражавшимися за жалкую монету, чтобы прокормить себя или свои семьи. Они не разделяют вины за высокомерие своих хозяев»***. Ни он, ни другие рыцари Ордена не могут освободить духов против приказов Хорнгаарда, но он не протестует, если игроки решат это сделать, и относится к такому решению тепло
 >
-> The players can release a spirit from its lantern by opening the lantern’s glass door. A spirit released from its lantern thanks the players for their mercy before dissipating into mist.
+> Игроки могут освободить духа из его фонаря, открыв стеклянную дверцу фонаря. Дух, освобождённый из фонаря, благодарит игроков за милосердие, прежде чем рассеяться в туман
 
-Godfrey introduces himself as Sir Godfrey Gwilym, knight of the Order of the Silver Dragon. If told the reason for the players’ arrival, he can confirm that the revenants at Tser Falls and the Raven River Crossroads invited the players to Argynvostholt on his orders, “for the hour is dire, and I have need of your aid."
-### What Godfrey Knows
+Годфри представляется как сэр Годфри Гвилим, рыцарь Ордена Серебряного Дракона. Если ему сообщают причину прибытия игроков, он может подтвердить, что ревенанты у Озера Тсер и на Перекрёстке реки Рэйвен пригласили игроков в Аргинвостхольт по его приказу, ***«ибо час тяжёл, и я нуждаюсь в вашей помощи»***
+
+### Что известно Годфри
+
 At the players’ request, Godfrey can share the following information regarding the Order of the Silver Dragon and his current predicament.
 
 * Long ago, before the Mists descended upon the valley, the Order of the Silver Dragon was an order of knights dedicated to justice and the protection of the weak. The order was founded by Lord Argynvost—a man of great wealth, kindness, and valor. Only Godfrey and the remainder of Argynvost’s most trusted knights knew Argynvost’s deepest secret: that he was, in truth, a **silver dragon** in disguise.
