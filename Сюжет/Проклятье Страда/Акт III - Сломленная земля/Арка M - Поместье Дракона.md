@@ -72,9 +72,23 @@ Q2
 
 # M3. Вход в особняк
 ## M3a. Фойе
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q3.</em></span>
 
-This area is largely as described in <span class="citation">Q3. Dragon’s Foyer (p. 132).</span> However, the draconic shadow passes into <span class="citation">Q12. Dining Hall (p. 132)</span> before disappearing.
+Q3
+
+>![read]
+> Эта комната производит впечатление королевской гробницы. Большая лестница ведёт к каменным балконам, поддерживаемым каменными колоннами и арками. Вытянутый, выцветший гобелен, изображающий дворянина в серебряных доспехах, свисает с железного карниза над площадкой лестницы
+>
+> Из этого фойе ведут 6 пар двойных дверей. Вдоль стен, выставленные на мраморных пьедесталах, стоят 3 алебастровых бюста красивых мужчин. Четвёртый бюст и его пьедестал были опрокинуты, и их осколки разбросаны по мозаичному полу. Две люстры из кованого железа свисают с потолка, как чудовищные чёрные пауки
+
+Гобелен порван местами и ничего не стоит. Это портрет Лорда Аргинвоста. Алебастровые бюсты изображают несколько других человеческих личин дракона. Ступени ведут на [[#балконы]] на втором этаже (область Q18)
+
+В первый раз, когда персонажи проходят через это фойе, прочтите:
+
+>[!read]
+> Большая тень с крыльями движется по стенам и исчезает в дальней комнате (обеденный зал). Вы слышите мягкое звериное шипение во тьме
+
+Драконья тень зловещая, но безвредная
+
 ## M3b. Dining Hall
 <span class="citation"><em>This scene takes place in Chapter 7, Area Q12.</em></span>
 
@@ -595,6 +609,8 @@ These areas are as described in <span class="citation">Q5. Ruined Stable (p. 132
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q17, Q18, Q20, Q21, Q22, and Q23.</em></span>
 
 The west staircases, balconies, south alcove, north alcove, bathroom, and storage room are largely as described in <span class="citation">Q17. West Staircases (p. 135)</span>, <span class="citation">Q18. Balconies (p. 135)</span>, <span class="citation">Q20. South Alcove (p. 135)</span>, <span class="citation">Q21. North Alcove (p. 135)</span>, <span class="citation">Q22. Bathroom (p. 135)</span>, and <span class="citation">Q23. Storage Room (p. 135)</span>.
+
+### Балконы
 
 However, no illusion appears in <span class="citation">Q20. South Alcove (p. 135)</span>. Additionally, instead of an alabaster bust of a human, the cloth covers an alabaster sculpture of a dragon wyrmling holding a brazier filled with alabaster “fire."
 ## M5b. Northern Chambers
