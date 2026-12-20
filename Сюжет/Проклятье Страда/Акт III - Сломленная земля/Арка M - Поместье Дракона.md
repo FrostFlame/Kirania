@@ -1,3 +1,10 @@
+# Заготовки
+
+- [ ] Венсенция?
+- [ ] Лютый волк?
+
+# Введение
+
 _Приключение для пяти персонажей 4, 5 или 6 уровня_
 
 В этой арке, прибыв в усадьбу Аргинвостхольт, как советовали ревенанты у Водопада Тсер или на перекрёстке у реки Ворон, игроки встречают сэра Годфри Гвилима, древнего **ревенанта**-рыцаря Ордена Серебряного Дракона
@@ -308,25 +315,22 @@ Q13
 Если игроки задерживаются у бока лося, прочитайте:
 
 >[!read]
-> 
+> С реки на востоке, на небольшом расстоянии от кромки воды, приближается туманный силуэт человекоподобной фигуры верхом на звериной тени высотой с лошадь, оба скрыты под густым, клубящимся туманом. Вы слышите мягкий плеск воды и далёкий, резонансный рокот
 
-<div class="description">
-<p>From the river to the east, a short distance from the water's edge, approaches the hazy silhouette of a humanoid figure astride a bestial shadow as tall as a horse, both obscured beneath the thick, swirling fog. You hear the soft splashing of water, and a distant, resonant rumble.</p>
-</div>
+Игрок, преуспевший в **проверке Восприятия Сл 13**, различает, что «скакун» имеет приблизительные размер и пропорции **лютого волка**, а рокот напоминает рычание лютого волка.
 
-A player who succeeds on a DC 13 Wisdom (Perception) check discerns that the "steed" has the approximate size and proportions of a **dire wolf**, with the rumble resembling a dire wolf's growl.
+Если игроки позволяют фигуре приблизиться, прочитайте:
 
-If the players allow the figure to approach, read:
+>[!read]
+> Туман слегка расступается, и из его глубины выходит женщина, окутанная забрызганными грязью одеждами. На её плечах потрёпанная шаль, в ушах пара красных камней, а на шее вырезанный деревянный талисман. В сгибе её левой руки покоится плетёная из тростника корзина, накрытая грубой, испачканной землёй тряпкой. Её правая рука, облачённая в старую, сморщенную кожаную перчатку, держит проржавевший, зловещего вида нож
+>
+> Женщина едет на огромном лютом волке — но не на живом. Плоть зверя начала гнить, его бок пронзён зияющими, кровавыми ранами, а часть мяса содрана с его передней левой ноги, обнажая белую кость под ней. Своего насеста на вершине каменной плиты ворон издаёт рокочущее, утробное карканье, его перья взъерошены, пока неживой волк шагает вперёд
+>
+> ***«Я подумала, что раны этого создания похожи на след от рогов лютого лося*** — размышляет женщина, вглядываясь поверх ушей волка в сторону лося — ***Воистину удачный день»***
 
-<div class="description">
-<p>The fog parts faintly, and a woman cloaked in mud-splattered robes emerges from its depths. She wears a tattered shawl across her shoulders, a pair of red stones upon her ears, and a carved wooden talisman around her neck. A reed-woven basket sits nestled in the crook of her left arm, covered with a coarse, earth-stained rag. Her right hand, clad in an old, crinkled leather glove, holds a rusted, wicked-looking knife.</p>
-<p>The woman rides an enormous dire wolf—but not a living one. The beast's flesh has begun to rot, its side pierced with gaping, bloody wounds, and some of the meat has been stripped away from its front left leg, revealing the white bone underneath. From its perch atop the stone slab, the raven emits a rumbling, guttural croak, its feathers bristling as the undead wolf steps forward.</p>
-<p>"I thought this one's wounds looked like a dire elk's antlers," the woman muses, peering over the wolf's ears toward the elk. "This is a lucky day indeed."</p>
-</div>
+Женщина — Венсенция, ученица Бабы Лисяги. (Игроки, ранее встречавшие её в [[Арка I - Стены Крезка]], узнают её немедленно) Талисман — её тайная фокусировка. Если убрать тряпку, она открывает груду из полудюжины мандрагор — толстых, ветвистых, стоящих вертикально корней с смутным, но жутким сходством с человеческой формой
 
-The woman is Wensencia, a student of Baba Lysaga. (Players who previously encountered her in [[Arc I - The Walls of Krezk]] recognize her immediately.) The talisman is her arcane focus. If the rag is removed, it reveals a pile of a half-dozen mandrakes—thick, branched, upright roots with a faint, yet eerie resemblance toward a human form.
-
-> [!info]+ **Wensencia and Her Steed**
+> [!info]+ **Венсенция и её скакун**
 > Wensencia is a **Barovian witch** with 33 hit points, a +3 proficiency bonus, and the following spells prepared:
 > 
 > * Cantrips (at will): mage hand, prestidigitation, ray of frost
@@ -334,9 +338,9 @@ The woman is Wensencia, a student of Baba Lysaga. (Players who previously encoun
 > * 2nd level (3 slots): enlarge/reduce, invisibility, misty step
 > * 3rd level (1 slot remaining): animate dead, gaseous form
 >   
-> Wensencia's steed has the statistics of a **dire wolf**, but has a **zombie**'s ***undead fortitude*** feature instead of a dire wolf's ***pack tactics*** feature. It obey's Wensencia's spoken commands, and Wensencia can use a bonus action on her turn to mentally command it if it is within 60 feet of her.
+> Wensencia's steed has the statistics of a **dire wolf**, but has a **zombie**'s ***undead fortitude*** feature instead of a dire wolf's ***pack tactics*** feature. It obey's Wensencia's spoken commands, and Wensencia can use a bonus action on her turn to mentally command it if it is within 60 feet of her
 
-> [!profile]+ **Wensencia, Swamp Witch**
+> [!profile]+ **Венсенция, Болотная ведьма**
 > Wensencia, like Baba Lysaga’s four other current students, viewed Strahd’s revival as the coming of a dark messiah, and sought out the swamp witch at the advice of Strahd’s vampiric bride, Ludmilla Vilisevic. She should make the players feel irritated, uncomfortable, intrigued, and insulted, and most often feels annoyed, disinterested, curious, thoughtful, smug, or melancholy.
 
 If the players previously encountered her in [[Arc I - The Walls of Krezk]], Wensencia greets them with muted surprise and annoyance. Wensencia can share the following information with the players, but only if specifically asked:
