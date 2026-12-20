@@ -65,12 +65,13 @@ Q1
 
 Q2
 
-This area is largely as described in <span class="citation">Q2. Main Entrance (p. 130).</span> However, no trap activates as the players climb the stairs or set foot on the landing.
+>![read]
+> Ступеньки из каменных плит обрамлены каменными перилами и ведут на площадку перед парой высоких деревянных дверей с заржавевшими железными полосами и дверными кольцами в виде маленьких драконов. На косяке над входом вырезано слово Аргинвостхольт
 
-> [!info]+ **Scale of the Map**
-> If you’re running the players’ exploration of Argynvostholt on a battlemap, remember that each square on the official map is 10 feet across, rather than 5 feet.
-# M3. Entering the Mansion
-## M3a. Foyer
+Двери не заперты и их можно открыть толчком, чтобы пройти через них в тёмное [[#M3a. Фойе|фойе (Q3)]]
+
+# M3. Вход в особняк
+## M3a. Фойе
 <span class="citation"><em>This scene takes place in Chapter 7, Area Q3.</em></span>
 
 This area is largely as described in <span class="citation">Q3. Dragon’s Foyer (p. 132).</span> However, the draconic shadow passes into <span class="citation">Q12. Dining Hall (p. 132)</span> before disappearing.
