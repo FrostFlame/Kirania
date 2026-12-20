@@ -149,10 +149,10 @@ Q13
 > 
 > _**Отношения.**_ Годфри — член Ордена Серебряного Дракона (которому он принёс клятву) и муж Владимира Хорнгаарда (чьи отношения Владимир забыл)
 
-> [!info]+ **Godfrey’s Bindings**
-> Because the revenants of the Order of the Silver Dragon were raised and bound by the hatred of Commander Vladimir Horngaard, they are magically bound in undeath by the oaths they made in life to obey and serve him. A revenant that contemplates violating one of Horngaard’s orders is ensnared by strands of black razor wire, which burrow into and restrain them to prevent such violation. (For example, a revenant that attempts to raise arms against Commander Horngaard may find their sword-arm bound, while a revenant that attempts to reveal Commander Horngaard’s secrets may find its jaw or tongue ensnared in razor wire.)
+> [!info]+ **Благословение Годфри**
+> Поскольку ревенанты Ордена Серебряного Дракона были подняты и связаны ненавистью командира Владимира Хорнгарда, они магически привязаны к нежизни клятвами, данными при жизни — повиноваться ему и служить. Ревенант, задумавший нарушить один из приказов Хорнгарда, опутывается прядями чёрной колючей проволоки, которые впиваются в него и сковывают, чтобы предотвратить такое нарушение. (Например, ревенант, пытающийся поднять оружие против командира Хорнгарда, может обнаружить свою руку с мечом связанной, а ревенант, пытающийся раскрыть тайны командира Хорнгарда, может обнаружить свою челюсть или язык опутанными колючей проволокой)
 >
-> The wire disappears when the revenant relinquishes its intentions to violate Horngaard’s command, leaving no wound or other trace. Until such a point, the wires have immunity to all damage and cannot be removed by any means.
+> Проволока исчезает, когда ревенант отказывается от намерения нарушить приказ Хорнгарда, не оставляя ни раны, ни иного следа. До этого момента проволока обладает иммунитетом ко всему урону и не может быть удалена никакими средствами
 
 > [!abstract]+ **The Lanterns**
 > A player who inspects the lanterns realizes that the lights are not flames, but blurred and writhing spectral figures wearing armor and horned helmets. A successful DC 13 Wisdom (Perception) check reveals the words of their whispers, repeated in a maddened refrain: “Free us," “Forgive us," and “Where is the light?"
