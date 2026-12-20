@@ -251,58 +251,64 @@ Q13
 
 Если игроки спрашивают о происхождении захороненных останков, Годфри торжественно сообщает им, что там Орден Серебряного Дракона держал свою последнюю оборону
 
-### Obtaining the Garments
-If the players choose to recover the soldiers' garments from the mass grave on the Luna River, they will first need to obtain shovels to excavate the site, which they can purchase from Arasek Stockyard in Vallaki, borrow from the dusk elves of the Vallakian <span class="citation">N9. Vistani Camp (p. 119)</span>, or borrow from Burgomaster Dmitri Krezkov of Krezk.
+### Получение одеяний
 
-As the players head south from the Luna River Crossroads after obtaining one or more shovels, read:
+Если игроки решают забрать одежды солдат из братской могилы на реке Луна, им сначала понадобятся лопаты, чтобы раскопать место, которые они могут купить на Оптовом складе Арасек в Валлаки, одолжить у сумеречных эльфов валлакийского N9. Лагеря Вистани или одолжить у бургомистра Дмитрия Крезкова из Крезка
 
-<div class="description">
-<p>Leaving the crossroads behind, you set a southern course alongside the Luna River. It's not long, however, before a low-lying fog bank swallows up the path, leaving no sign of the river but the muffled echo of its drifting currents.</p>
-<p>The canopy of the Svalich Wood looms oppressively on either side, each tree a gnarled ghost that whispers amidst the fog. Ahead, a strange, misshapen shadow lies unmoving across the road.</p>
-</div>
+Когда игроки направляются на юг от Перекрёстка реки Луна, получив одну или несколько лопат, прочитайте:
 
-The misshapen shadow is the corpse of a **dire wolf**. If the players approach it, read:
+>[!read]
+> Оставив перекрёсток позади, вы держите путь на юг вдоль реки Луна. Однако вскоре низко стелющаяся полоса тумана поглощает тропу, не оставляя никаких признаков реки, кроме приглушённого эха её ленивых течений
+>
+> Полог Сваличского леса нависает угрожающе с обеих сторон, каждое дерево — узловатый призрак, что шепчет в тумане. Впереди поперёк дороги неподвижно лежит странная, уродливая тень
 
-<div class="description">
-<p>The fog pulls away from the shadow, revealing the broken and battered corpse of an enormous wolf, easily six feet at the shoulder. The wolf's side bears several large puncture wounds, and its head and shoulders appear to have been crushed beneath an incredible weight.</p>
-</div>
+Уродливая тень — это труп **лютого волка**. Если игроки приближаются к нему, прочитайте:
 
-A DC 15 Intelligence (Investigation) check indicates that the wolf's side was punctured by an enormous pair of antlers—far larger than those belonging to an ordinary elk or deer—and that its head and shoulders were trampled by a similarly large set of hooves.
+>[!read]
+> Туман отступает от тени, открывая изломанный и избитый труп огромного волка, запросто высотой в 6 футов в холке. Бок волка несёт несколько крупных колотых ран, а его голова и плечи, кажется, были раздавлены невероятной тяжестью
 
-When the players continue past the wolf corpse, read:
+***Проверка Расследования Сл 15*** показывает, что бок волка был пронзён огромной парой рогов — гораздо крупнее, чем у обычного лося или оленя — а его голова и плечи были растоптаны столь же крупным набором копыт
 
-<div class="description">
-<p>Several minutes pass before the forest's edge pulls away, and the river's current quiets to the gentle lapping of distant waves.</p>
-<p>The path continues south here, away from the water's edge. A few feet ahead, a trail of dark blood vanishes into the eastern fog, heading toward the shore.</p>
-</div>
+Когда игроки продолжают путь мимо трупа волка, прочитайте:
 
-A DC 10 Wisdom (Medicine) check reveals that the trail of blood is quite recent—no older than an hour. A DC 5 Wisdom (Survival) check uncovers a single enormous hoofprint more than a foot across heading east alongside the blood trail. (A DC 15 Intelligence (Nature) check identifies the hoofprint as belonging to an elk, albeit an elk far larger than any ordinary beast.)
+>[!read]
+> Проходит несколько минут, прежде чем опушка леса отступает, а течение реки стихает до мягкого плеска далёких волн
+>
+> Тропа продолжается здесь на юг, прочь от кромки воды. В нескольких футах впереди след тёмной крови исчезает в восточном тумане, направляясь к берегу
 
-If the players follow the trail of blood, read:
+**Проверка Медицины Сл 10** показывает, что след крови совсем свежий — не старше часа. **Проверка Выживания Сл 5** обнаруживает единственный огромный отпечаток копыта шириной более фута, уходящий на восток вдоль кровавого следа. (**Проверка Природы Сл 15** определяет отпечаток как принадлежащий лосю, хотя и лосю гораздо крупнее любого обычного зверя)
 
-<div class="description">
-<p>The blood leads to a small peninsula that juts out into the water, the lake's grey waves lapping softly against its shores. In the distance, the shadow of a forlorn isle stands amidst the fog, the silhouettes of tall trees jutting up from its surface like needles.</p>
-<p>A mossy stone slab stands near the edge of the peninsula, just under six feet in height. It rests on an old, cracked stone circle, and seems to bear some sort of carving. A raven sits perched atop the slab, its head bowed in silent vigil.</p>
-<p>Beside it, lying sprawled along the peninsula with its rear body half-submerged in the lake, is an enormous elk, easily twelve feet tall at the shoulder. Its coat is matted with mud and blood, and its right eye has been torn from the socket, leaving a dark, crimson void behind.</p>
-<p>The elk's hind right leg, the one closest to the water, is a horrifying sight. Cuts the width of a human fist have sliced the muscle from the haunches to the thigh, exposing the bone in places where the flesh has been torn away. The flesh around the wound is tinged with sickly shades of black and green, leaking a slow drip of pus and blood into the water below.</p>
-<p>The elk's chest rises and falls with shallow, labored breaths, its remaining eye staring blankly into the mists. Above it, the raven croaks softly, the somber sound echoing through the blanket of fog.</p>
-</div>
+Если игроки следуют за следом крови, прочитайте:
 
-The elk is a **dire elk** (use the statistics of a **giant elk**) with 1 hit point and five levels of exhaustion. A DC 12 Wisdom (Medicine) check reveals that the wound is infected and gangrenous, and that the elk is close to death.
+>[!read]
+> Кровь ведёт к небольшому полуострову, выступающему в воду, серые волны озера мягко плещутся о его берега. Вдалеке среди тумана стоит тень одинокого острова, силуэты высоких деревьев торчат с его поверхности, словно иглы
+>
+> У края полуострова стоит замшелая каменная плита высотой чуть меньше 6 футов. Она покоится на старом, потрескавшемся каменном круге и, кажется, несёт какую-то резьбу. На вершине плиты сидит ворон, его голова склонена в безмолвном бдении
+>
+> Рядом с ней, растянувшись вдоль полуострова, с задней частью тела наполовину погружённой в озеро, лежит огромный лось, ростом в 12 футов в холке. Его шерсть свалялась от грязи и крови, а правый глаз вырван из глазницы, оставляя позади тёмную, багровую пустоту.
+>
+> Задняя правая нога лося, та, что ближе к воде, — ужасающее зрелище. Порезы шириной в человеческий кулак срезали мышцы от крупа до бедра, обнажая кость в местах, где плоть была вырвана. Плоть вокруг раны окрашена в болезненные оттенки чёрного и зелёного, стекая медленными каплями гноя и крови в воду внизу
+>
+> Грудь лося поднимается и опускается от поверхностного, затруднённого дыхания, его оставшийся глаз безучастно смотрит в туман. Над ним ворон тихо каркает, скорбный звук эхом разносится сквозь одеяло тумана
 
-> [!info]+ **The Raven & the Elk**
-> The raven is the Roc of Mount Ghakis in disguise. While in this form, the roc uses the statistics of an ordinary **raven**, except it has an Intelligence score of 15 (+2), a Wisdom score of 20 (+5), a Charisma score of 14 (+2), and the hit points, proficiency bonus, and saving throw proficiencies of a **roc**.
+Лось — это **лютый лось** (используйте характеристики **гигантского лося**) с 1 хитом и [[ДМовские заметки#Истощение|5 степенями истощения]]. **Проверка Медицины Сл 12** показывает, что рана инфицирована и гангренозна, и что лось близок к смерти
+
+> [!info]+ **Ворон и Лось**
+> Ворон — это Рух горы Гхакис под маскировкой. Находясь в этой форме, рух использует характеристики обычного ворона, за исключением того, что у него Интеллект 15 (+2), Мудрость 20 (+5), Харизма 14 (+2), а также хиты, бонус мастерства и владение спасбросками рух
+>
+> Лютый лось — одно из редчайших созданий Баровии, зверь, некогда почитавшийся священным для Охотницы из Леди Трёх. Если игроки говорят с вороном с помощью заклинания разговор с животными или подобной магии, он торжественно представляется как Турул и делится лишь тем, что пришёл стоять на страже над лосем и оплакивать его кончину. Если игроки пытаются заговорить с лосем, он просто взмолится о помощи, его раны и истощение слишком тяжки, чтобы он мог сказать что-либо ещё
+>
+> Если игроки исцеляют лютого лося, рух поможет им в бою с гулями, сохраняя облик ворона. Если игроки позволяют Венсенции забрать органы лося, рух сердито каркнет и улетит
+
+> [!abstract]+ **Украденная плита**
+> Если игроки решают осмотреть плиту, они обнаруживают, что на ней вырезан **паук** над гравированной трёхконечной звездой, борозды покрыты лишайником и мхом. (Плита — древний монумент Ткачихе, а трёхконечная звезда — символ Леди Трёх)
+
+#### Урожай ведьмы
+
+Если игроки задерживаются у бока лося, прочитайте:
+
+>[!read]
 > 
-> The **dire elk** is one of Barovia's rarest creatures, and a beast once held sacred to the Huntress of the Ladies Three. If the players speak to the raven using the spell *speak with animals* or similar magic, it introduces itself solemnly as Turul, and shares only that it has come to stand vigil over the elk and mourn its passing. If the players attempt to speak with the elk, it will simply plead for help, its wounds and exhaustion too grievous for it to speak any more.
-> 
-> If the players heal the **dire elk**, the roc will aid them in their combat against the ghouls, retaining the form of a raven. If the players allow Wensencia to harvest the elk's organs, the roc will caw angrily and fly away.  
-
-
-
-> [!abstract]+ **The Stone Slab**
-> If the players choose to investigate the slab, they find that it bears a carving of a spider over an engraved three-pointed star, the grooves lined with lichen and moss. (The slab is an ancient monument to the Weaver, and the three-pointed star the symbol of the Ladies Three.)
-#### The Witch's Harvest
-If the players linger by the elk's side, read:
 
 <div class="description">
 <p>From the river to the east, a short distance from the water's edge, approaches the hazy silhouette of a humanoid figure astride a bestial shadow as tall as a horse, both obscured beneath the thick, swirling fog. You hear the soft splashing of water, and a distant, resonant rumble.</p>
