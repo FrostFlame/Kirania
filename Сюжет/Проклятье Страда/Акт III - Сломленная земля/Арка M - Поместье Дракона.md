@@ -197,24 +197,26 @@ Q13
 
 ***«Возможно, вы — те, кого он ждал»***, — говорит Годфри. Если кто-либо из игроков несёт янтарный осколок, он замолкает, затем устремляет взгляд на этого игрока. (Если ни один игрок не несёт янтарный осколок, он вместо этого смотрит на того игрока, который последним касался янтарного осколка, например, принадлежащего Элизабет Дёрст или носимого Изеком Стражни.) Затем Годфри хмурится и хрипит: ***«Или, возможно, нет. Я чувствую холод янтаря на вас. Если вы — паломники в Янтарный Храм, то уходите — я не стану иметь дела с теми, кто ищет его порчу»***
 
-### Godfrey & the Amber Shards
-Godfrey is willing to continue dealing with the players if he is assured that they do not seek the dark gifts of the Amber Temple. The players can assure him as follows:
+### Годфри и Янтарные осколки
 
-* A player without an amber shard can automatically convince Godfrey that they are free of any shard’s influence.
-* A player in Stage One or Two of an amber shard’s corruption (see the [[Amber Shards]] appendix) can convince Godfrey that they do not intend to pursue the vestige’s gifts with a successful DC 14 Charisma (Deception) check if they are lying, and automatically if not. 
-* A player in Stage Three of an amber shard’s corruption with visible signs of that corruption can convince Godfrey that they regret accepting the shard’s gift with a successful DC 14 Charisma (Deception) or Charisma (Persuasion) check (depending on whether or not they’re telling the truth).
+Годфри готов продолжать иметь дело с игроками, если его заверить, что они не ищут тёмных даров Янтарного Храма. Игроки могут заверить его следующим образом:
 
-If Godfrey believes that any among the players are seeking the dark gifts of the Amber Temple or its amber shards, he demands those players explain their pursuit of corruption. “Its gifts are not gifts," he warns, “but chains that bind one's soul to the darkness. I have seen the strongest of wills crumble beneath its influence. The temple does not grant power, but consumes the soul that sought it out, leaving naught but a husk behind."
+* Игрок без янтарного осколка может автоматически убедить Годфри, что он свободен от влияния какого-либо осколка.
+* Игрок на Первой или Второй стадии порчи янтарного осколка (смотрите приложение [[Янтарные Осколки]]) может убедить Годфри, что он не намерен добиваться даров остатка, успешной ***проверкой Обмана Сл 14***, если он лжёт, и автоматически, если не лжёт
+* Игрок на Третьей стадии порчи янтарного осколка с видимыми признаками этой порчи может убедить Годфри, что он сожалеет о принятии дара осколка, успешной **проверкой Обмана** или **Убеждения Сл 14** (в зависимости от того, говорит ли он правду)
 
-If a player possessing a shard fails to reassure Godfrey, he asks them gravely why they feel they *need* its power. "There is no shame in confessing fear or uncertainty," he says, his expression softening. "It is only when we allow those demons to cloud our judgment that we step wrongly."
+Если Годфри полагает, что кто-либо из игроков ищет тёмные дары Янтарного Храма или его янтарные осколки, он требует, чтобы эти игроки объяснили своё стремление к порче. ***«Его дары — не дары*** — предупреждает он — ***а цепи, что привязывают душу ко тьме. Я видел, как сильнейшие из воль рассыпались под его влиянием. Храм не дарует силу, но пожирает душу, что искала её, оставляя после себя лишь пустую оболочку»***
 
-If the player admits to desiring the shard's power for understandable—if not sympathetic—reasons, Godfrey assures them that they are no lesser for their struggles. "You are stronger than you know," he insists. "Embrace the power within you—not the lies and illusions these shards may promise. There is always a chance to turn away from the darkness, no matter how far we may feel we have fallen."
+Если игрок, владеющий осколком, не может успокоить Годфри, он серьёзно спрашивает его, почему тот чувствует, что *нуждается* в его силе. ***«Нет стыда в признании страха или неуверенности*** — говорит он, и его выражение смягчается — ***Лишь когда мы позволяем этим демонам затуманивать наше суждение, мы ступаем неверно»***
 
-If a player possessing a shard stands steadfast by their decision to seek out its power or otherwise fails to reassure Godfrey, he demands that the players promise to cast the shard away—whether into Lake Zarovich, Lake Baratok, or elsewhere—upon departing Argynvostholt. Godfrey refuses to speak with the players further unless they make a promise to do so. (If the players are lying, they must also succeed on a group DC 14 Charisma (Deception) check to convince him.)
+Если игрок признаётся в желании силы осколка по понятным — если не сочувственным — причинам, Годфри заверяет его, что тот не становится от этого меньше из-за своих борений. ***«Вы сильнее, чем думаете*** — настаивает он — ***Примите силу внутри себя — не ложь и иллюзии, что обещают эти осколки. Всегда есть шанс отвернуться от тьмы, как бы далеко мы ни чувствовали себя павшими»***
 
-If asked about the Amber Temple, Godfrey is willing to share that the Amber Temple is a place of corruption and evil—and that the Order of the Silver Dragon’s first and secret purpose was to defend the Amber Temple from those who would seek out its power.
+Если игрок, владеющий осколком, твёрдо стоит на своём решении искать его силу или иным образом не может успокоить Годфри, он требует, чтобы игроки пообещали выбросить осколок — в озеро Зарович, озеро Бараток или куда-либо ещё, покинув Аргинвостхольт. Годфри отказывается говорить с игроками дальше, если они не дадут такого обещания. (Если игроки лгут, они также должны преуспеть в **групповой проверке Обмана Сл 14**, чтобы убедить его)
 
-Godfrey is willing to share no more information than that. However, should the players express an interest in visiting the Amber Temple—such as to obtain the *Sunsword* or decode the mysteries of the *Tome of Strahd*—he laughs quietly and promises that he shall tell them of the Amber Temple if they first prove their character and will by uncovering and carrying out Argynvost’s final mission.
+Если спросить о Янтарном Храме, Годфри готов поделиться, что Янтарный Храм — место порчи и зла, и что первая и тайная цель Ордена Серебряного Дракона состояла в том, чтобы защищать Янтарный Храм от тех, кто искал бы его силы
+
+Годфри не готов делиться большей информацией. Однако, если игроки выражают интерес посетить Янтарный Храм — например, чтобы получить *Солнечный Меч* или расшифровать тайны *Тома Страда*, — он тихо смеётся и обещает, что расскажет им о Янтарном Храме, если они сначала докажут свой характер и волю, раскрыв и выполнив последнюю миссию Аргинвоста
+
 ### Godfrey’s Request
 Due to his restraints, Godfrey asks the players to explore the mansion of Argynvostholt on his behalf, investigating the spirits that lurk within to uncover their knowledge of Argynvost’s whispers.
 
