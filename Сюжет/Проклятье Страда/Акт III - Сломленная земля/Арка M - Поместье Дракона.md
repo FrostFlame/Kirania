@@ -133,21 +133,21 @@ Q13
 ![[Godfrey_trans.png]]
 
 > [!profile]+ **Профиль: Сэр Годфри Гвилим**
-> **Roleplaying Information**
-> ***Resonance.*** Godfrey should inspire pity over his imprisonment, and sympathy for his desire to redeem Vladimir.
+> **Информация для отыгрыша**
+> _**Резонанс.**_ Годфри должен вызывать жалость своим заточением и сочувствие к его желанию искупить вину Владимира
 > 
-> ***Emotions.*** Godfrey most often feels sadness and remorse for what has befallen Vladimir, hope that someone will arrive to restore Argynvost's power, and distrust for those who seek the Amber Temple.
+> _**Эмоции.**_ Годфри чаще всего чувствует печаль и раскаяние за то, что случилось с Владимиром, надежду, что кто-то придёт восстановить силу Аргинвоста, и недоверие к тем, кто ищет Янтарный Храм
 > 
-> ***Motivations.*** Godfrey wants to meet heroes who will seek out the whispers of Argynvost's spirit.
+> _**Мотивации.**_ Годфри хочет встретить героев, которые будут искать шёпот духа Аргинвоста
 > 
-> ***Inspirations.*** When playing Godfrey, channel Theoden (*The Lord of the Rings*), Aragorn (*The Lord of the Rings*), and Ned Stark (*A Game of Thrones*).
+> _**Вдохновения.**_ При отыгрыше Годфри ориентируйтесь на Теодена (_«Властелин колец»_), Арагорна (_«Властелин колец»_) и Эддарда Старка (_«Игра престолов»_)
 > 
-> **Character Information**
-> ***Persona.*** To the world, Godfrey is a tortured revenant bound by his oath to Vladimir. To those he trusts, he is a faithful husband who believes that love can conquer vengeance.
+> **Информация о персонаже**
+> _**Персона.**_ Для мира Годфри — измученный ревенант, связанный своей клятвой Владимиру. Для тех, кому он доверяет, он — верный муж, верящий, что любовь может победить жажду мести
 > 
-> ***Morale.*** In a fight, Godfrey would gladly take up arms against those who he sees as evil, or preying on the weak.
+> _**Боевой дух.**_ В бою Годфри с радостью взялся бы за оружие против тех, кого он считает злом или кто охотится на слабых
 > 
-> ***Relationships.*** Godfrey is a member of the Order of the Silver Dragon (to whom he has sworn an oath), and the husband of Vladimir Horngaard (whose relationship Vladimir has forgotten).
+> _**Отношения.**_ Годфри — член Ордена Серебряного Дракона (которому он принёс клятву) и муж Владимира Хорнгаарда (чьи отношения Владимир забыл)
 
 > [!info]+ **Godfrey’s Bindings**
 > Because the revenants of the Order of the Silver Dragon were raised and bound by the hatred of Commander Vladimir Horngaard, they are magically bound in undeath by the oaths they made in life to obey and serve him. A revenant that contemplates violating one of Horngaard’s orders is ensnared by strands of black razor wire, which burrow into and restrain them to prevent such violation. (For example, a revenant that attempts to raise arms against Commander Horngaard may find their sword-arm bound, while a revenant that attempts to reveal Commander Horngaard’s secrets may find its jaw or tongue ensnared in razor wire.)
