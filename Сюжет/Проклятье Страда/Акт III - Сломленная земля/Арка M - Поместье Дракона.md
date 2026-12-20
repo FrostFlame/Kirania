@@ -89,32 +89,50 @@ Q3
 
 Драконья тень зловещая, но безвредная
 
-## M3b. Dining Hall
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q12.</em></span>
+## M3b. Обеденный зал
 
-This area is as described in <span class="citation">Q12. Dining Hall (p. 132).</span>
-## M3c. Chapel of Morning
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q13.</em></span>
+Q12
 
-This area is largely as described in <span class="citation">Q13. Chapel of Morning (p. 134).</span> However, the pillars are made of stone, rather than wood, and the three kneeling revenants are not present. Instead, add the following text to the end of this area’s description:
+>[!read]
+> Стол длиной 20 футов со скульптурами драконов вместо ножек стоит в центре этого зала. Спинки стульев, окружающие этот стол, вырезаны наподобие сложенных драконьих крыльев, а несколько стульев перевёрнуты и разбиты на куски. Над столом подвешена хрустальная люстра, которая светится мягким белым светом. В оконных альковах стоят две статуи, изображающие в полный рост рыцарей со шлемами с драконьими крыльями и щитами
+>
+> Дождевая вода капает через разломы в потолке, стекает по западной стене и набирается в большую лужу на полу
+>
+> 5 парных деревянных дверей ведут в этот зал. Двери в северо-западном углу открытые. Пара дверей из витражного стекла, с треснувшими и поломанными краями, стоит **открытой** между панелями витражей на **восточной стене**. На этих витражах изображены серебряные драконы в полёте. За стеклянными дверьми лежит тёмная, туманная комната, похоже, что это часовня
 
-<div class="description">
-<p>A rusted, wrought-iron lantern hangs from each of the six pillars, each lantern’s glass panels fogged with age. Cold, ethereal lights flicker and writhe within them, and faint whispers seem to emanate from their depths.</p>
-<p>A knight stands between two of the furthest pillars, his arms outstretched like a haunting mockery of a scarecrow. Strands of black wire ensnare his chest in a macabre web, with additional strands looping down and around his biceps and rusted gauntlets before stretching across to the stone pillars on either side.</p>
-<p>The knight's chain-mail shirt is dulled and corroded with age, his silver helm cracked and blackened. Beneath it, strands of silver-gray hair fall limply across his gaunt and ashen face. His flesh is gray and pallid, skin stretched taut over sharp, skeletal cheekbones, and his head slumps forward toward the ground.</p>
-</div>
+Заклинание **Вечный огонь** было сколдовано на хрустальную люстру давным-давно и не было развеяно. Статуи рыцарей будто живые, но не оживлённые
 
-This is the **revenant** Sir Godfrey Gwilym, who is as described in <span class="citation">Q37. Knights of the Order (p. 139).</span> If the players approach, interact with, or otherwise make themselves known to him, read:
+## M3c. Часовня Утра
 
-<div class="description">
-<p>The knight’s head lifts, revealing red eyes that flash with a quiet intensity. His arms seem to flex, almost instinctively, against his black-wire bindings—and it’s then that you notice that each wire is covered with tiny, razor-sharp barbs, many of which bite deeply into his armor and flesh.</p>
-<p>"Welcome, travelers," he rasps. “I must ask that you forgive my rudeness. I am ill-disposed to greet you properly."</p>
-</div>
+Q13
+
+>[!read]
+> Потрескавшиеся каменные колонны поддерживают деревянный балкон в форме буквы U, который висит над этой часовней с каменными стенами. На каждой из шести колонн висит проржавевший кованый фонарь, стеклянные панели каждого помутнели от времени. Холодные, эфирные огни мерцают и извиваются внутри них, и, кажется, из их глубины исходит слабый шёпот
+>
+> Узкие арки ведут к винтовым лестницам, которые взбираются на балкон, а дверь на север закрыта на засов деревянной балкой. В восточном краю часовни стоит каменный алтарь с двумя железными канделябрами по бокам. На алтаре вырезан барельеф восходящего солнца. Высокие, арочные окна с витражным стеклом украшают стены за алтарём. Одно из окон было разбито, покрыв пол часовни осколками цветного стекла и позволив густому туману проникнуть и заполнить комнату
+>
+> Между двумя самыми дальними колоннами стоит рыцарь, его руки раскинуты, словно жуткая пародия на пугало. Пряди чёрной проволоки опутывают его грудь в макабрическую паутину, дополнительные пряди спускаются и обвивают его бицепсы и проржавевшие наручи, прежде чем протянуться к каменным колоннам по обе стороны
+>
+> Кольчужная рубаха рыцаря тускла и разъедена временем, его серебряный шлем треснул и почернел. Под ним пряди серебристо-серых волос безжизненно падают на его измождённое, пепельное лицо. Его плоть сера и бледна, кожа натянута на острых, скелетных скулах, а голова поникла к земле
+
+Это **ревенант** сэр Годфри Гвилим. Если игроки приближаются к нему, взаимодействуют с ним или иным образом дают о себе знать, прочитайте:
+
+>[!read]
+> Голова рыцаря поднимается, открывая красные глаза, что вспыхивают тихой интенсивностью. Его руки, кажется, напрягаются, почти инстинктивно, против своих чёрных проволочных пут — и именно тогда вы замечаете, что каждая проволока покрыта крошечными, острыми как бритва шипами, многие из которых глубоко впиваются в его доспех и плоть
+>
+> ***«Добро пожаловать, путники***, — хрипит он — ***Я должен просить прощения за свою грубость. Я не расположен приветствовать вас как подобает»***
+
+Персонажи, изучающие иконографию комнаты и её ориентацию (тот факт, что свет в неё попадает с востока), могут определить при успешной **проверке Религии Сл 10**, что часовня посвящена богу рассвета. Любой, кто знаком с баровианской религией, может заключить, что это Владыка Утра
+
+[[#Балкон часовни|Балкон]] (область Q24) находится на высоте 20 футов, и на него можно забраться по [[#Лестницы в часовне|винтовым лестницам]] (область Q14)
+
+Персонажи, стоящие у алтаря и смотрящие вверх, могут увидеть пустой интерьер башни маяка. Нижняя площадка (область Q50) возвышается на **60 футов** над полом часовни, а верхняя (область Q51) ещё на **20 футов** выше
+
+Засов на северной двери легко поднять с этой стороны. Когда засов убран, дверь можно открыть и увидеть каменную лестницу, спускающуюся к [[#M4a. Кладбище|кладбищу]] (область Q15)
 
 ![[Godfrey_trans.png]]
-<span class="credit">"Sir Godfrey Gwilym" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
 
-> [!profile]+ **Profile: Sir Godfrey Gwilym**
+> [!profile]+ **Профиль: Сэр Годфри Гвилим**
 > **Roleplaying Information**
 > ***Resonance.*** Godfrey should inspire pity over his imprisonment, and sympathy for his desire to redeem Vladimir.
 > 
@@ -393,7 +411,7 @@ If the **roc** appeared during the fight, Nim can identify it as "the Great Rave
 
 If allowed to depart, Nim hisses gleefully and scampers off on all fours, vanishing into the mist.
 # M4. The First Floor
-## M4a. Cemetery
+## M4a. Кладбище
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q15 and Q16.</em></span>
 
 The cemetery and mausoleum are largely as described in <span class="citation">Q15. Cemetery (p. 134)</span> and <span class="citation">Q16. Dragon’s Mausoleum (p. 134)</span>. However, add the following text to the end of the description of the interior of the mausoleum:
@@ -725,6 +743,11 @@ A creature must succeed on a DC 11 Dexterity (Stealth) check, made with disadvan
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q14 and Q24.</em></span>
 
 These areas are as described in <span class="citation">Q14. Chapel Staircases (p. 134)</span> and <span class="citation">Q24. Chapel Balcony (p. 136)</span>. However, the chapel below is as described in [[#M3c. Chapel of Morning]].
+
+### Балкон часовни
+
+### Лестницы в часовне
+
 # M6. Third Floor
 ## M6a. Halls of the Order
 #### Knights of the Order
