@@ -26,15 +26,15 @@ For the reconsecrations to work, however, the players must first help Urwin and 
 The players’ return to Soldav is three-and-a-half miles long and takes two hours and twenty minutes. The players face no obstacles during the return journey.
 
 > [!warning]+ **Distance Patch**
-> A prior version of [[Arc R - Trials of the Mountain]] stated that the journey from Soldav to the Amber Temple is one mile long. This distance has been updated for newer campaigns only.
+> A prior version of [[Арка R - Испытания горы]] stated that the journey from Soldav to the Amber Temple is one mile long. This distance has been updated for newer campaigns only.
 
-The players can gain access to Soldav as described in [[Arc R - Trials of the Mountain#R5a. The Twin Falls|R5a. The Twin Falls]]. Upon entering [[Arc R - Trials of the Mountain#R5b. The Tunnel|R5b. The Tunnel]], they are met by Como and two **scouts** guarding the secret door.
+The players can gain access to Soldav as described in [[Арка R - Испытания горы#R5a. The Twin Falls|R5a. The Twin Falls]]. Upon entering [[Арка R - Испытания горы#R5b. The Tunnel|R5b. The Tunnel]], they are met by Como and two **scouts** guarding the secret door.
 
 Como is glad to see the players, and anxiously asks for news of Diona and her companions. (Como, who had previously hoped to court Meda, is especially dismayed to hear of her fate.)
 
-Como is glad to lead the players to [[#T1b. The Shrine of the Rozana]] to speak with Elder Burebis regarding the *rite of channelled divinity*, or to lead them to [[Arc R - Trials of the Mountain#R5d. Chief's Longhouse|R5d. Chief’s Longhouse]] if they wish to rest after their time at the Amber Temple. (When the players arrive at the longhouse, Oroles is stacking firewood near the hearth while Diegia is out settling a minor dispute regarding the ownership of a baby goat. Oroles is glad to hear of Diona’s good health, but mourns the fates of Meda and Duras. “They knew the risks," he says, “but our people are worse for their loss.")
+Como is glad to lead the players to [[#T1b. The Shrine of the Rozana]] to speak with Elder Burebis regarding the *rite of channelled divinity*, or to lead them to [[Арка R - Испытания горы#R5d. Chief's Longhouse|R5d. Chief’s Longhouse]] if they wish to rest after their time at the Amber Temple. (When the players arrive at the longhouse, Oroles is stacking firewood near the hearth while Diegia is out settling a minor dispute regarding the ownership of a baby goat. Oroles is glad to hear of Diona’s good health, but mourns the fates of Meda and Duras. “They knew the risks," he says, “but our people are worse for their loss.")
 ## T1b. The Shrine of the Rozana
-When the players return to the Shrine of the Rozana, they find it largely as described in [[Arc R - Trials of the Mountain#R5f. The Shrine of the Rozana]|R5f. The Shrine of the Rozana]]. However, when the players first greet or look for Elder Burebis, read:
+When the players return to the Shrine of the Rozana, they find it largely as described in [[Арка R - Испытания горы#R5f. The Shrine of the Rozana]|R5f. The Shrine of the Rozana]]. However, when the players first greet or look for Elder Burebis, read:
 
 <div class="description">
 <p>Several heartbeats pass before, with the sound of a rasping sigh, Elder Burebis’s face emerges from the mass of roots upon the wall. His eyes flicker weakly open, his gray-blue flesh now sunken and pale.</p>
@@ -132,7 +132,7 @@ Once summoned, the Huntress and/or Weaver are glad to answer the players’ ques
 > [!abstract]+ **Burebis’s Death**
 > As the players prepare to depart Soldav for [[#T1d. The Roc’s Nest]], Elder Burebis dies. When he does, the clouds over Soldav, as well as Burebis’s enchantments protecting Soldav’s location from its enemies, immediately dissipate. Although the Mountain Folk are disturbed by the clouds’ disappearance and mourn Burebis’s loss, Chief Diegia and Oroles insist (if the players ask) that Soldav is “more than capable of taking care of itself" in the players’ absence.
 ## T1d. The Roc’s Nest
-If the players ask Chief Diegia’s family how to reach the peak of Mt. Ghakis, Como is happy to serve as their guide. (If the players previously befriended him in [[Arc R - Trials of the Mountain]], Scorilo gruffly insists on accompanying them as well, noting that “someone has to keep my brother from getting killed.") Como warns the players, however, that the roc of Mt. Ghakis is believed to nest atop the mountain, and asks, anxiously, whether they intend to anger or harm it.
+If the players ask Chief Diegia’s family how to reach the peak of Mt. Ghakis, Como is happy to serve as their guide. (If the players previously befriended him in [[Арка R - Испытания горы]], Scorilo gruffly insists on accompanying them as well, noting that “someone has to keep my brother from getting killed.") Como warns the players, however, that the roc of Mt. Ghakis is believed to nest atop the mountain, and asks, anxiously, whether they intend to anger or harm it.
 
 The journey from Soldav to the peak of Mt. Ghakis is four-and-a-half miles long and takes approximately three hours. As the players make the journey, read:
 
@@ -426,10 +426,10 @@ Urwin is surprised if the players invite him to travel to Berez with them, and a
 >
 > Urwin pleads with the players to share the gem’s location—and thief, if they know its identity. He is shocked to learn that the gem was hidden at the peak of Mt. Ghakis—but begins laughing with a deep, disbelieving chuckle upon learning that it was taken by the roc of Mt. Ghakis. “Madness," he croaks in bewildered delight, wiping a tear from his eye. “Everything else in the world has gone insane. Why not this?"
 ### Vallakovich Manor
-If the players visit <span class="citation">N3. Burgomaster’s Mansion (p. 103)</span>, Victor Vallakovich greets them at the door and ushers them to <span class="citation">N3t. Victor’s Workroom (p. 109)</span> to “talk in private," hissing that “*her* spies could be listening" (referring to Lady Wachter). (If Vargas Vallakovich died in [[Arc R - Trials of the Mountain]], Victor leads the players to <span class="citation">N3l. Library (p. 107)</span>, which he has adopted as his own study since his father’s death.)
+If the players visit <span class="citation">N3. Burgomaster’s Mansion (p. 103)</span>, Victor Vallakovich greets them at the door and ushers them to <span class="citation">N3t. Victor’s Workroom (p. 109)</span> to “talk in private," hissing that “*her* spies could be listening" (referring to Lady Wachter). (If Vargas Vallakovich died in [[Арка R - Испытания горы]], Victor leads the players to <span class="citation">N3l. Library (p. 107)</span>, which he has adopted as his own study since his father’s death.)
 
 > [!abstract]+ **Vargas’s Death**
-> If Vargas Vallakovich died in [[Arc R - Trials of the Mountain]], both Victor and Vargas’s wife, Lydia Petrovna, have struggled to adapt to his death. Although Victor stands to inherit Vargas’s lands and titles when he comes of age—thereby preserving the family’s wealth and status—both Victor and his mother have found it difficult to accustom themselves to a world without Vargas in it. 
+> If Vargas Vallakovich died in [[Арка R - Испытания горы]], both Victor and Vargas’s wife, Lydia Petrovna, have struggled to adapt to his death. Although Victor stands to inherit Vargas’s lands and titles when he comes of age—thereby preserving the family’s wealth and status—both Victor and his mother have found it difficult to accustom themselves to a world without Vargas in it. 
 >
 > Though Victor bore no great love for his father, and despised him in many respects, Vargas was a constant in his life; “without Father," he can share quietly, “this place feels . . . empty." Meanwhile, Lydia—who once loved Vargas, and did her best to love him as he grew ever-more despotic and permissive of Izek’s cruelty—has largely withdrawn to <span class="citation">N3p. Bridal Gown (p. 108)</span>, reflecting upon the man she married and the monster he became.
 
@@ -473,13 +473,13 @@ If the players visit Wachterhaus, proceed to [[#T5. A Light in the Dark]].
 > [!warning]+ **Modified Scene**
 > This scene has been modified since its original publication. It now occurs only if the players have not yet ignited the *Sunsword* by their first night away from Mt. Ghakis after completing [[Арка S - Солнечный Меч]]. (Strahd won't willingly leave Castle Ravenloft while the players have an ignited *Sunsword*.)
 
-The first night the players spend away from Mt. Ghakis after completing [[Арка S - Солнечный Меч]], Strahd scries or tracks them as described in [[Arc R - Trials of the Mountain#R3b. The Tyrant’s First Trial|Arc R - Trials of the Mountain]]. 
+The first night the players spend away from Mt. Ghakis after completing [[Арка S - Солнечный Меч]], Strahd scries or tracks them as described in [[Арка R - Испытания горы#R3b. The Tyrant’s First Trial|Arc R - Trials of the Mountain]]. 
 
-Upon locating them, he dismisses Beucephalus into the Ethereal Plane, then attempts to drive the players into the open or obtain an invitation into their resting place, as described in [[Arc R - Trials of the Mountain#Strahd’s Greeting|The Tyrant’s First Trial]]. If he successfully does so, Strahd congratulates the players for avoiding him during their stay on Mt. Ghakis (e.g., due to Soldav’s protective enchantments and the roc’s protection). “Nevertheless," he says coldly, “such cowardice violated the rules of our game—and so I have come to collect your penalty."
+Upon locating them, he dismisses Beucephalus into the Ethereal Plane, then attempts to drive the players into the open or obtain an invitation into their resting place, as described in [[Арка R - Испытания горы#Strahd’s Greeting|The Tyrant’s First Trial]]. If he successfully does so, Strahd congratulates the players for avoiding him during their stay on Mt. Ghakis (e.g., due to Soldav’s protective enchantments and the roc’s protection). “Nevertheless," he says coldly, “such cowardice violated the rules of our game—and so I have come to collect your penalty."
 
 Strahd informs the players that, for each night they escaped his “game," he will claim one of them as a vampire spawn—tonight. (For example, if the players spent two nights in Soldav and were protected by the roc of Mt. Ghakis for an additional night, Strahd intends to claim three players as vampire spawn tonight.)
 
-Strahd then attempts to repeat the voting game described in [[Arc R - Trials of the Mountain#Strahd’s Game|Arc R - Trials of the Mountain]], with one change: Each player must vote for a number of victims equal to those Strahd will claim. (For example, if Strahd intends to claim three players as vampire spawn, Strahd commands the players to “pick three among you to join my court this night.")
+Strahd then attempts to repeat the voting game described in [[Арка R - Испытания горы#Strahd’s Game|Arc R - Trials of the Mountain]], with one change: Each player must vote for a number of victims equal to those Strahd will claim. (For example, if Strahd intends to claim three players as vampire spawn, Strahd commands the players to “pick three among you to join my court this night.")
 
 If the players attack, refuse to play his game, or refuse to allow Strahd to drink from the chosen targets, Strahd attacks, intending to knock the entire party unconscious, then take his chosen targets back to Ravenloft to be turned into vampire spawn.
 

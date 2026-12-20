@@ -167,13 +167,13 @@ Q13
 
 ### Что известно Годфри
 
-At the players’ request, Godfrey can share the following information regarding the Order of the Silver Dragon and his current predicament.
+По просьбе игроков Годфри может поделиться следующей информацией об Ордене Серебряного Дракона и своём нынешнем положении:
 
-* Long ago, before the Mists descended upon the valley, the Order of the Silver Dragon was an order of knights dedicated to justice and the protection of the weak. The order was founded by Lord Argynvost—a man of great wealth, kindness, and valor. Only Godfrey and the remainder of Argynvost’s most trusted knights knew Argynvost’s deepest secret: that he was, in truth, a **silver dragon** in disguise.
-* Not ten years after the Order first settled at Argynvostholt, Strahd von Zarovich brought war to the lands surrounding the valley. The Order ranged far afield to defend against Zarovich’s invading armies and shelter those made refugees by the violence, but ultimately found itself driven back to the valley and, ultimately, the mansion of Argynvostholt.
+* Давным-давно, прежде чем Туманы опустились на долину, Орден Серебряного Дракона был орденом рыцарей, посвящённым правосудию и защите слабых. Орден был основан лордом Аргинвостом — человеком огромного богатства, доброты и доблести. Только Годфри и остальные самые доверенные рыцари Аргинвоста знали глубочайшую тайну Аргинвоста: что он на самом деле был **серебряным драконом** под маскировкой
+* Не прошло и десяти лет после того, как Орден впервые обосновался в Аргинвостхольте, как Страд вон Зарович принёс войну в земли, окружающие долину. Орден действовал далеко за пределами, чтобы защититься от вторгающихся армий Заровича и приютить тех, кого насилие сделало беженцами, но в конечном счёте оказался оттеснён обратно в долину и, в конце концов, к особняку Аргинвостхольт
 
-> [!abstract]+ **The Dragon's Scale**
-> If a player in possession of the [[Character Creation#Inheritance—The Dragon's Scale|Dragon's Scale]] reveals it to Godfrey, the knight is briefly overcome with emotion and asks, hoarsely, to be allowed to see it more closely. He recognizes it aloud as one of Argynvost's own scales, and asks the player how they came upon it. If the player treats Argynvost's scale and legacy with reverence and respect, they have advantage on Charisma checks made toward Godfrey unless he becomes hostile to them.
+> [!abstract]+ **Чешуя дракона**
+> Если игрок, владеющий [[Прокачка персонажа/Создание персонажа#Наследие — Чешуя Дракона|Чешуёй Дракона]], показывает её Годфри, рыцарь на мгновение охвачен эмоциями и хрипло просит позволения рассмотреть её поближе. Он вслух признаёт её одной из собственных чешуй Аргинвоста и спрашивает игрока, как тот её заполучил. Если игрок относится к чешуе и наследию Аргинвоста с почтением и уважением, он получает преимущество на проверки Харизмы в отношении Годфри, если только тот не станет ему враждебен.
 
 Godfrey then asks the players whether they would seek to betray and abandon their comrades if forced to fight a hopeless battle, or if they would fight alongside them to the death. If he is satisfied that any of the players would choose loyalty over selfishness, he gently chides any who would do the opposite, then proceeds:
 
