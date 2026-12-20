@@ -229,16 +229,16 @@ Q13
 
 Годфри отмечает, что этих воинственных духов нельзя отговорить от их безумного крестового похода, и что мало оружия или заклинаний способны повредить их бесплотные формы. ***«Из всех существ в этом особняке*** — замечает он — ***только паукообразные, что обитают в Эфирном плане, заставляют их помедлить»***. (Годфри имеет в виду спаренную пару **фазовых пауков**, обитающих в [[#M4c. Бальный зал пауков]].) Он добавляет, что даже если бы игроки были способны навредить духам особняка, все они при жизни были грозными воинами. Только воины великой силы, делится он, могут суметь их одолеть
 
-> [!abstract]+ **Harming the Incorporeal**
-> A player who attempts to recall information about harming spirits and succeeds on a DC 16 Intelligence (Arcana) check learns the following information:
+> [!abstract]+ **Вред нематериальному**
+> Игрок, пытающийся вспомнить информацию о том, как вредить духам, и преуспевший в **проверке Магии Сл 16**, узнаёт следующее:
 > 
-> * Spirits and other incorporeal undead are generally immune to elemental and natural forces, including acid, cold, fire, lightning, thunder, and poison damage, as well as bludgeoning, piercing, and slashing damage dealt by nonmagical attacks.
-> * Such spirits lose these damage immunities upon entering the Ethereal Plane, where they exist as corporeal beings.
-> * Some creatures have developed natural means of counteracting these immunities. For example, the fangs and venom of a **phase spider** are capable of harming spirits on both the Material and Ethereal Plane. 
-> * A spellcaster can deal damage to an incorporeal spirit normally by using a phase spider's fang as an additional material component to cast their spells. (The fang isn't consumed when used in this way.)
-> * A martial combatant can also deal damage to an incorporeal spirit normally by coating one weapon or up to three pieces of ammunition with phase spider venom or *holy water*. When applied in this way, the venom or *holy water* acts as a contact poison that nullifies the spirit's immunity to the coated weapon, except the coating remains potent for 10 minutes and isn't rendered impotent by touching an incorporeal creature.
+> - Духи и другая бесплотная нежить, как правило, **невосприимчивы** к элементальным и природным силам, включая **урон кислотой**, **холодом**, **огнём**, **электричеством**, **звуком** и **ядом**, а также к **дробящему**, **колющему** и **рубящему урону** от немагических атак
+> - Такие духи **теряют иммунитет** к урону при входе на **Эфирный план**, где они существуют как телесные существа
+> - Некоторые существа выработали естественные средства противодействия этому иммунитету. Например, **клыки и яд фазового паука** способны вредить духам как на Материальном, так и на Эфирном плане
+> - Заклинатель может **наносить урон бесплотному духу обычным образом**, используя **клык фазового паука** в качестве **дополнительного материального компонента** для сотворения своих заклинаний. (**Клык не расходуется** при таком использовании)
+> - Воин также может **наносить урон бесплотному духу обычным образом**, покрыв **1 оружие** или до **3 боеприпасов ядом фазового паука** или **святой водой**. При таком нанесении **яд** или **святая вода** действуют как контактный яд, нейтрализующий иммунитет духа к покрытому оружию, за исключением того, что покрытие сохраняет силу в течение **10 минут** и не теряет действенности от прикосновения к бесплотному существу
 >   
-> The players can also learn this information automatically by consulting the book *Ethereal Entities* (see [[Arc E - The Missing Vistana]] or [[Arc H - The Lost Soul]]), by asking Dr. Rudolph van Richten after revealing his true identity (see [[Arc E - The Missing Vistana]]), or by asking Ezmerelda d'Avenir after recruiting her (see [[Arc K - The Fallen Abbey]]).
+> Игроки также могут узнать эту информацию автоматически, обратившись к книге *Эфирные сущности* (смотрите [[Арка E - Пропавшая Вистана]] или [[Арка H - Потерянная Душа]]), спросив доктора Рудольфа ван Рихтена после раскрытия его истинной личности (смотрите [[Арка E - Пропавшая Вистана]]) или спросив Эсмеральду д'Авенир после её вербовки (смотрите [[Арка K - Павшее Аббатство]])
 
 Godfrey notes, however, that these hostile spirits *can* be deceived. If the players feel they need protection from the manor's hostile spirits, Sir Godfrey advises them to travel south from the Luna River Crossroads, to a point where the Luna River briefly becomes a small lake with an island.
 
