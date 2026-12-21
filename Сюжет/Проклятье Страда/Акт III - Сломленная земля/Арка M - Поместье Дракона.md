@@ -407,27 +407,26 @@ Q13
 > |-|-|-|-|-|
 > | Ghouls | 4 | 4 | 5 | 6 |
 
+Когда начинается бой, если игроки защитили лютого лося от Венсенции, тайно бросьте инициативу за **рух горы Гхакис** тоже. В свой ход **рух бонусным действием** принимает свою громадную форму **рух**, прежде чем **действием схватить** одного из **гулей** своей атакой **когтями** и улететь. Прочитайте:
 
+>[!read]
+> Внезапный порыв ветра ревёт в ваших ушах, туман яростно клубится вокруг вас. Чудовищный силуэт, выше деревьев Сваличского леса и с размахом крыльев вдвое шире, спускается с неба над головой — и столь же громадный набор когтей вырывается из тумана к одному из гулей, словно пальцы мстительного божества
+>
+> Прежде чем гуль успевает среагировать, когти, достаточно крупные, чтобы вырвать слона из земли, обхватывают его, без усилий поднимая в небо. Единственный вопль вырывается из горла гуля — и затем теневой исполин исчезает, растворяясь в туманной бездне наверху
 
-When combat begins, if the players protected the dire elk from Wensencia, secretly roll initiative for the **roc of Mount Ghakis** as well. On its turn, the roc uses a bonus action to assume its gargantuan **roc** form before using its action to grapple one of the **ghouls** with its **talons** attack and departing. Read:
+Когда 3 гулей убиты, четвёртый бросается на землю, кланяясь перед игроками и бормоча о пощаде на ломаном Общем от ***«добрых, милых хозяев»*** в обмен на информацию. Гуль, называющий себя Ним, обещает, что ***«Ним знает много вещей — много секретов!»***
 
-<div class="description">
-<p>A sudden gale of wind roars in your ears, the fog swirling violently around you. A monstrous silhouette, taller than the trees of the Svalich Wood and with a wingspan twice as wide, descends from the sky above—and so too does a gargantuan set of talons, emerging from the fog toward one of the ghouls like the fingers of a vengeful deity.</p>
-<p>Before the ghoul can even react, claws large enough to pluck an elephant from the earth have lashed around it, lifting it effortlessly into the sky. A single shriek bursts from the ghoul's throat—and then the shadowed behemoth is gone, vanishing into the foggy abyss overhead.</p>
-</div>
+Ним, который время от времени голодно косится на мясистые конечности игроков, должен вызывать у игроков беспокойство, дискомфорт или мрачное веселье, а чаще всего чувствует голод, одержимость, хныканье, паранойю или ярость. Ним готов поделиться следующей информацией, если игроки позволят ему уйти с миром:
 
-When four of the ghouls have been slain, the fifth throws itself to the ground, bowing before the players and babbling for mercy in broken Common from the "nice, kind masters" in exchange for information. The ghoul, which refers to itself as Nim, promises that "Nim knows many things—many secrets!"
+- Давным-давно ***«шипящая вода»*** была гораздо меньше, а ***«утопленная земля»*** здесь — сухой и прекрасной
+- Тогда, как и сейчас, старый круг камней стоял на дальнем берегу ***«шипящей воды»*** у деревни, отмеченный сигилом паука. Хотя Ним сам этого не видел, кто-то однажды сказал ему, что «Тёмный Хозяин» забрал камни у их старого хозяина. Если спросить, как, Ним делится, что «Тёмный Хозяин» забрал камни с помощью ***«лесных людей, их рогов и когтей»***. (Ним имеет в виду Лесной народ, что помог Страду впервые осквернить Святилище Болота. Хотя Ним этого не помнит, Ним — тогда деревенский житель Береза по имени Нимира — узнал эту историю от своей бабушки, которая подглядывала за первой встречей друидов со Страдом у Святилища)
+* В ***«день, когда земля утонула»***, круг камней задрожал, и великая волна вырвалась из гор через реку. ***«Ним убежал*** — шипит Ним — ***Тёмные вещи в воде. Не осмелился остаться»***. Она добавляет, рыдая: ***«Но как же голодно»***. (Игрок с **пассивной Проницательностью 8** или выше замечает, что слёзы Нима фальшивы и что Ним косится на плоть игроков сквозь пальцы с хитрым, полным надежды интересом)
+* Недавно «Тёмный Хозяин» снова начал навещать круг камней — и каждый раз, когда он это делает, круг дрожит, хотя и тише, чем давным-давно. ***«Болотная женщина»*** — Баба Лисяга — тоже начала его навещать, и Ним наблюдал странные огни и звуки каждый раз, когда она это делает. (Ним не знает, что Баба Лисяга там делает)
 
-Nim, who occasionally eyes the players' fleshy extremities with hungry interest, should make the players feel disturbed, uncomfortable, or darkly amused, and most often feels hungry, obsessed, sniveling, paranoid, or enraged. Nim is willing to share the following information if the players allow it to leave in peace:
+Если **рух** появился во время боя, Ним может опознать его как ***«Великого Ворона»***, что обитает на вершине ***«холодной горы»***. Ним не уверен, зачем тот мог напасть
 
-* Long ago, the "hissing water" was much smaller, and the "drowned earth" near here dry and beautiful.
-* Then, as now, an old circle of stones stood on the far bank of the "hissing water" by the village, marked with the sigil of the spider. Though Nim didn't see it itself, someone once told it that "the Dark Master" had claimed the stones from their old master. If asked how, Nim shares that the "Dark Master" claimed the stones with the aid of "the wood-people, and their horns and claws." (Nim is referring to the Forest Folk who helped Strahd first desecrate the Swamp Fane. Although Nim doesn't remember it, Nim—then a villager of Berez called Nimira—learned the story from its grandmother, who spied upon the druids' first meeting with Strahd at the Fane.)
-*  On "the day the earth drowned," the circle of stones shook, and a great wave burst from the mountains across the river. "Nim ran away," Nim hisses. "Dark things in the water. Didn't dare stay." She adds, weeping, "But so *hungry*." (A player with a passive Wisdom (Insight) score of 8 or more then notices that Nim's tears are false, and that Nim is eyeing the players' flesh through its fingers with conniving, hopeful interest.)
-* Recently, the "Dark Master" has begun to visit the circle of stones once again—and each time he does, the circle trembles, though more quietly than it did long ago. The "swamp woman"—Baba Lysaga—has begun visiting it as well, and Nim has observed strange lights and sounds each time she does. (Nim doesn't know what Baba Lysaga is doing there.)
+Если ему позволяют уйти, Ним радостно шипит и удирает на четвереньках, исчезая в тумане
 
-If the **roc** appeared during the fight, Nim can identify it as "the Great Raven," which dwells atop the "cold mountain." Nim isn't sure why it might have attacked.
-
-If allowed to depart, Nim hisses gleefully and scampers off on all fours, vanishing into the mist.
 # M4. The First Floor
 ## M4a. Кладбище
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q15 and Q16.</em></span>
