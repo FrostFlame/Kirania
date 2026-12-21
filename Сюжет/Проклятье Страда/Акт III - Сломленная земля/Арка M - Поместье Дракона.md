@@ -488,14 +488,14 @@ Q10
 > - Температура в текущей комнате игроков возвращается к норме, а температура в новом укрытии Зори резко падает
 > - Ощущения веселья и восторга угасают, сменяясь приглушёнными ощущениями предвкушения и возбуждения
 
-If a player moves within reach of the iron pot, read:
+Если игрок оказывается в пределах досягаемости железного чайника, прочитайте:
 
-<div class="description">
-<p>The iron pot suddenly begins to tremble, rattling on its hook and bobbing up and down as though something is inside it. The alien emotions intensify to a nervous, yet excitable giddiness.</p>
-</div>
+>[!read]
+> Железный чайник внезапно начинает дрожать, бряцая на крюке и подпрыгивая вверх и вниз, словно внутри что-то есть. Чуждые эмоции усиливаются до нервной, но возбуждённой игривости
 
-If a player removes the pot’s lid, Zorya—in the form of a wisp of silvery mist—bursts forth from the pot’s interior with a sound like chiming crystal and flees into [[#Servants’ Quarters]]. When she does, the players feel a muted sense of hopeful longing in addition to any other emotions.
-### Servants’ Quarters
+Если игрок снимает крышку чайника, Зоря — в форме струйки серебристого тумана — вырывается из его внутренностей со звуком, похожим на звон хрусталя, и убегает в [[#Комнаты прислуги]]. Когда она это делает, игроки чувствуют приглушённое чувство исполненной надеждой тоски в дополнение к любым другим эмоциям
+
+### Комнаты прислуги
 <span class="citation"><em>This scene takes place in Chapter 7, Area Q9.</em></span>
 
 This area is as described in <span class="citation">Q9. Servants’ Quarters (p. 133).</span> 
