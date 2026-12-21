@@ -624,9 +624,11 @@ Q4
 > [!item]+ **Флакон яда фазового паука**
 > Вы можете использовать яд из этого флакона, чтобы покрыть **1 оружие** или до **3 боеприпасов**. Нанесение яда требует **действия**. Урон, наносимый **бесплотной нежити** покрытым оружием или боеприпасом, **игнорирует иммунитет** к этому урону. После нанесения яд сохраняет действенность **10 минут**, прежде чем высохнуть
 
-A player who succeeds on a DC 14 Wisdom (Perception) check in this room notices an old leather satchel encased in webbing in the upper northwest corner of the room, near the ceiling. (A player who takes one minute to survey the room spots the satchel automatically.)
+Игрок, преуспевший в **проверке Восприятия Сл 14** в этой комнате, замечает старую кожаную сумку, завёрнутую в паутину в верхнем северо-западном углу комнаты, близ потолка. (Игрок, который тратит **1 минуту** на осмотр комнаты, замечает сумку автоматически)
 
-The satchel, which appears to have had its leather strap forcibly torn off, contains two vials of *holy water* and a book titled *The Oath Celestial*, which is as described in <span class="citation">Q40. Argynvost’s Study (p. 140)</span>. A simple leather bookmark engraved with the sigil of the Morninglord—a rising sun—marks the place of a passage within the book titled *Prayer for the Departed.* It reads as follows:
+Сумка, кожаный ремень которой, по-видимому, был сорван силой, содержит **2 флакона *святой воды*** и книгу под названием *Небесная Клятва*, описанную в разделе Q40. Кабинет Аргинвоста (стр. 140). Простая кожаная закладка с выгравированным сигилом Утреннего Владыки — восходящим солнцем — отмечает место с отрывком в книге под названием *Молитва об Ушедших*. Он гласит следующее:
+
+
 
 <div class="description">
 <p>Blessed Morninglord, bringer of dawn, we honor those who have journeyed beyond into your kingdom of everlasting radiance. In your light, grant them peace, from this until the end of days.</p>
