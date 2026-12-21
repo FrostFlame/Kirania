@@ -557,22 +557,25 @@ Q6
 > Если спросить, какую дверь отпирает ключ, Зоря с радостью проводит игроков к [[#Комнаты рыцарей|Комнатам рыцарей]], хотя реагирует с явным расстройством и удивлением, если **призрачные воины** там нападут
 
 ### Винный погреб
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q11.</em></span>
 
-This area is largely as described in <span class="citation">Q11. Wine Storage (p. 133).</span> However, the dusk elf Savid is not present. Instead, add the following text to the end of this area’s description:
+Q11
 
-<div class="description">
-<p>An old purple stain covers much of the far half of the stone floor, faded and discolored with age. A rusted crowbar sits against the wall not far away.</p>
-</div> 
+>[!read]
+> 5 бочек лежат в деревянных скобах вдоль стен этого тёмного, затхлого склада. Старое фиолетовое пятно покрывает большую часть дальней половины каменного пола, выцветшее и обесцвеченное от времени. Проржавевший лом лежит у стены неподалёку
 
-A player who inspects the stain and succeeds on a DC 12 Intelligence (Investigation) check determines that it appears to have originated from the northeastern barrel.
+Вино в бочках превратилось в уксус и испарилось давным-давно. На боках бочек написано название винодельни, Винный Волшебник, и название вина, Шампань дю ле Стомп
 
-The northeastern barrel appears to be empty. However, a player who uses the crowbar or another tool to open the barrel finds a small pouch crafted of chainmail sitting inside. The pouch contains two silver rings. Each ring is a plain silver band with the words “From this until the end of days" engraved around the inside of the ring.
+Секретную дверь у северного конца западной стены можно толкнуть, чтобы пройти в [[#Логово Дракона|логово (область Q6)]]
 
-> [!lore]+ **The Rings**
-> The two rings are wedding rings, and belonged to Vladimir Horngaard and Sir Godfrey Gwilym. Vladimir and Godfrey hid these rings here on the night before their deaths, unwilling to allow Strahd to loot them and vowing to return to retrieve them if victorious. However, undeath has robbed both men of their memory of the rings, as well as the love they shared in life. 
+Игрок, осматривающий пятно и преуспевший в **проверке Расследования Сл 12**, определяет, что оно, по-видимому, произошло из северо-восточной бочки
+
+Северо-восточная бочка кажется пустой. Однако игрок, использующий лом или другой инструмент, чтобы открыть бочку, находит внутри маленький мешочек, изготовленный из кольчуги. Мешочек содержит **2 серебряных кольца**. Каждое кольцо — простое серебряное обручальное кольцо с выгравированными по внутренней стороне словами ***«Отныне и до конца дней»***
+
+> [!lore]+ **Кольца**
+> Два кольца — это обручальные кольца, и принадлежали они Владимиру Хорнгаарду и сэру Годфри Гвилиму. Владимир и Годфри спрятали эти кольца здесь в ночь перед своей смертью, не желая позволить Страду разграбить их и поклявшись вернуться за ними в случае победы. Однако нежизнь лишила обоих мужчин памяти об этих кольцах, а также о любви, которую они разделяли при жизни
 > 
-> If shown the rings, Godfrey notes only, with mild interest, that the rings' engraving appears to be excerpted from the oath of the Order of the Silver Dragon, which is described further in [[#Knights of the Order]].
+> Если ему показать кольца, Годфри замечает лишь с лёгким интересом, что гравировка на кольцах, по-видимому, взята из клятвы Ордена Серебряного Дракона, которая подробнее описана в [[#Рыцари Ордена|Рыцарях Ордена]]
+
 ## M4c. Бальный зал пауков
 <span class="citation"><em>This scene takes place in Chapter 7, Area Q4.</em></span>
 
@@ -755,7 +758,7 @@ These areas are as described in <span class="citation">Q14. Chapel Staircases (p
 
 # M6. Third Floor
 ## M6a. Halls of the Order
-#### Knights of the Order
+#### Рыцари Ордена
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q37 and Q38 (p. 139).</em></span>
 
 These areas are largely as described in <span class="citation">Q37 Knights of the Order (p. 139)</span> and <span class="citation">Q38. Closet (p. 139)</span>. However, remove the final sentence of the area’s description. (No **revenants** sit in the chairs around the table.) Instead, add the following to the end of this area’s description:
