@@ -366,23 +366,22 @@ Q13
 
 #### Братская могила
 
-When the players depart the stone slab for the grave site, read:
+Когда игроки покидают каменную плиту и направляются к месту захоронения, прочитайте:
 
-<div class="description">
-<p>You proceed west from the peninsula, treading across soft, loamy soil and through tall, yellowed grasses that whisper against your boots. As you count your paces, it's not long before a wide, grey-brown boulder emerges from the mist, its edges worn smooth from water and wind. It stands alone atop the grassland, a silent sentinel amidst the fog.</p>
-</div>
+>[!read]
+> Вы идёте на запад от полуострова, ступая по мягкой, плодородной почве и сквозь высокие, пожелтевшие травы, что шепчут у ваших сапог. Считая шаги, вы вскоре замечаете, как из тумана выступает широкий, серо-коричневый валун, его края отшлифованы водой и ветром. Он стоит один на вершине луга, безмолвный страж среди тумана
 
-The soldiers' remains are located in a one-hundred foot radius area of earth around the boulder, buried an average of five feet beneath the surface. For each thirty minutes the players dig, roll on the table below to determine what they uncover:
+Останки солдат находятся в области земли радиусом 100 футов вокруг валуна, захороненные в среднем на глубине 5 футов под поверхностью. За каждые 30 минут, что игроки копают, бросайте по таблице ниже, чтобы определить, что они находят:
 
-| 1d20 | Remains |
-| :--: | ---- |
-| 1-7 | Old, scattered bones |
-| 8-10 | A full or partial human skeleton |
-| 11-15 | An iron shield engraved with the sigil of the Order of the Silver Dragon |
-| 16-17 | An iron helm engraved with the sigil of the Order of the Silver Dragon |
-| 18 | A silver medallion engraved with the sigil of the Order of the Silver Dragon |
-| 19 | A breastplate engraved with the sigil of the Order of the Silver Dragon |
-| 20 | Roll twice, ignoring a result of 20. |
+| 1к20  | Останки                                                                  |
+| :---: | ------------------------------------------------------------------------ |
+|  1-7  | Старые кости                                                             |
+| 8-10  | Полный или частичный скелет человека                                     |
+| 11-15 | Железный щит с выгравированным сигилом Ордена Серебряного Дракона        |
+| 16-17 | Железный шлем с выгравированным сигилом Ордена Серебряного Дракона       |
+|  18   | Серебряный медальон с выгравированным сигилом Ордена Серебряного Дракона |
+|  19   | Нагрудник с выгравированным сигилом Ордена Серебряного Дракона           |
+|  20   | Бросьте дважды, игнорируя результат 20                                   |
 
 When the players have uncovered—but not yet retrieved—the final piece of gear necessary to disguise themselves from the hostile spirits of Argynvostholt, read:
 
