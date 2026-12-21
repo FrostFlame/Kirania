@@ -619,10 +619,10 @@ Q4
 > - **Сл 18.** 3 флакона
 
 > [!item]+ **Клык фазового паука**
-> While using this fang as an additional material component for your spells, acid, cold, fire, lightning, thunder, or poison damage your spells deal to incorporeal undead ignores immunity to that damage. (The fang isn't consumed when used in this way.)
+> Используя этот **клык** в качестве **дополнительного материального компонента** для ваших заклинаний, **урон кислотой**, **холодом**, **огнём**, **электричеством**, **звуком** или **ядом**, который ваши заклинания наносят **бесплотной нежити**, **игнорирует иммунитет** к этому урону. (**Клык не расходуется** при таком использовании)
 
-> [!item]+ **Vial of Phase Spider Venom**
-> You can use the venom in this vial to coat one weapon or up to three pieces of ammunition. Applying the venom takes an action. Damage dealt to incorporeal undead by a coated weapon or piece of ammunition to ignores immunity to that damage. Once applied, the venom retains potency for 10 minutes before drying.
+> [!item]+ **Флакон яда фазового паука**
+> Вы можете использовать яд из этого флакона, чтобы покрыть **1 оружие** или до **3 боеприпасов**. Нанесение яда требует **действия**. Урон, наносимый **бесплотной нежити** покрытым оружием или боеприпасом, **игнорирует иммунитет** к этому урону. После нанесения яд сохраняет действенность **10 минут**, прежде чем высохнуть
 
 A player who succeeds on a DC 14 Wisdom (Perception) check in this room notices an old leather satchel encased in webbing in the upper northwest corner of the room, near the ceiling. (A player who takes one minute to survey the room spots the satchel automatically.)
 
