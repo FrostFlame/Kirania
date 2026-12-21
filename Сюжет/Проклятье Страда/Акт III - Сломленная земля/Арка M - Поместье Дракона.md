@@ -464,19 +464,20 @@ Q15 и Q16
 
 ## M4b. Крыло управляющего
 ### Кухня
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q10.</em></span>
 
-This area is largely as described in <span class="citation">Q10. Kitchen (p. 133).</span> However, the iron pot has a lid and isn’t rattling when the players first enter the room. Instead, the room is noticeably colder than the surrounding rooms, though not quite freezing.
+Q10
 
-If a player approaches or crosses in front of the fireplace, read:
+>[!read]
+> Кухня была разграблена, столы перевёрнуты. Пол усыпан ржавой кухонной утварью и разбитой посудой. Узкие окна находятся по бокам камина и выходят на кладбище. Железный чайник с крышкой висит на крюке в почерневшем камине. Комната ощущается заметно холоднее окружающих комнат, хотя и не морозной
 
-<div class="description">
-<p>An alien sense of anticipation and childlike excitement suddenly grips you. It’s only after a moment that you realize that the sensation isn’t coming from you, but from something brushing against your mind.</p>
-</div>
+Если игрок приближается или проходит перед камином, прочитайте:
 
-The emotions are a telepathic communication sent by the spirit of Zorya, Argynvost’s deceased **pseudodragon** familiar, which is hiding in the pot over the fireplace instead of a bat. The sensations fade if the player moves away from the fireplace, and grow stronger if the player moves closer.
+>[!read]
+> Чужое чувство предвкушения и детского возбуждения внезапно охватывает вас. Лишь мгновение спустя вы осознаёте, что это ощущение исходит не от вас, а от чего-то, что касается вашего разума
 
-> [!lore]+ **Argynvost’s Familiar**
+Эмоции — это телепатическое сообщение, посланное духом Зори, покойного **псевдодракона**-фамильяра Аргинвоста, который прячется в чайнике над камином вместо летучей мыши. Ощущения угасают, если игрок отходит от камина, и усиливаются, если игрок приближается
+
+> [!lore]+ **Фамильяр Аргинвоста**
 >
 > When he came to Barovia, Argynvost brought with him Zorya, a rare silver-scaled **pseudodragon** he had found in the forests of a distant land. An intelligent, if mischievous creature, Zorya served as Argynvost’s loyal companion until her death on the day of Argynvostholt’s fall. In death, she is a shy, if playful spirit, though she mourns Argynvost’s death and subsequent silence.
 >
