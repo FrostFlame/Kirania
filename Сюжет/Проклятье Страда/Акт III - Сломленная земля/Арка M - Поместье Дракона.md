@@ -5,6 +5,8 @@
 
 - [ ] Венсенция?
 - [ ] Лютый волк?
+- [ ] 6 гигантских пауков
+- [ ] 2 фазовых паука
 
 # Введение
 
@@ -577,9 +579,13 @@ Q11
 > Если ему показать кольца, Годфри замечает лишь с лёгким интересом, что гравировка на кольцах, по-видимому, взята из клятвы Ордена Серебряного Дракона, которая подробнее описана в [[#Рыцари Ордена|Рыцарях Ордена]]
 
 ## M4c. Бальный зал пауков
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q4.</em></span>
 
-This area is largely as described in <span class="citation">Q4. Spider's Ballroom (p. 132).</span> However, replace two of the **giant spiders** with a pair of **phase spiders** lurking in the Ethereal Plane, which emerge into the Material Plane and attack when all **giant spiders** have been defeated.
+Q4
+
+>[!read]
+> Обломки разбросаны по большей части этой обширной комнаты, что вызвано частичным разрушением крыши над ней. На полу из розового мрамора упавшие люстры лежат среди сломанных кресел и другой мебели. Толстая паутина простирается от стены до стены, и по ним двигается так много гигантских пауков, что их трудно посчитать!
+
+Пара **6 гиганстких пауков** и **2 фазовых паука** гнездятся здесь, скрываясь в Эфирном плане. Фазовые пауки появляются после смерти обычных
 
 > [!combat]- **Combat - The Spiders' Ballroom**  
 > **Combat Level**: Bruising (first wave), Mild (second wave)
@@ -603,16 +609,16 @@ This area is largely as described in <span class="citation">Q4. Spider's Ballroo
 > | 4 | Reduce the number of giant spiders in the first wave to six. |
 > | 6 | Increase the number of giant spiders in the first wave to eight. |
 
-> [!info]+ **Phase Spider Harvesting**
-> A single adult **phase spider** possesses two large fangs, each of which can produce up to three vials of venom. A character can harvest a single fang successfully by succeeding on a DC 12 Dexterity (Nature) check. (On a failure, the fang is cracked and unusable.)
+> [!info]+ **Добыча фазовых пауков**
+> Один взрослый **фазовый паук** обладает двумя большими клыками, каждый из которых может дать до 3 флаконов яда. Персонаж может успешно добыть 1 клык, преуспев в **проверке Природы Сл 12**. (При **провале** клык треснул и непригоден)
 > 
-> If a glass vial or similar nonreactive material is available, a character can harvest one or more vials of venom by succeeding on a Dexterity (Nature) check and meeting one of the following DCs:
+> Если доступен стеклянный флакон или подобный нереактивный материал, персонаж может добыть один или несколько **флаконов яда**, преуспев в **проверке Природы** и достигнув 1 из следующих **Сл**:
 > 
-> * **DC 14.** The character harvests one vial of venom.
-> * **DC 16.** The character harvests two vials of venom.
-> * **DC 18.** The character harvests three vials of venom.
+> - **Сл 14.** 1 флакон
+> - **Сл 16.** 2 флакона
+> - **Сл 18.** 3 флакона
 
-> [!item]+ **Phase Spider Fang**
+> [!item]+ **Клык фазового паука**
 > While using this fang as an additional material component for your spells, acid, cold, fire, lightning, thunder, or poison damage your spells deal to incorporeal undead ignores immunity to that damage. (The fang isn't consumed when used in this way.)
 
 > [!item]+ **Vial of Phase Spider Venom**
