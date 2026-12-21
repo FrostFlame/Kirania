@@ -536,81 +536,25 @@ Q6
 
 Секретную дверь у северного края восточной стены можно толкнуть, чтобы открыть [[#Винный погреб|винный погреб (область Q11)]]
 
-However, the living fire doesn't appear as they approach the fireplace.
+Если игроки ранее встречали Зорю в [[#Гостиная|Гостиной]], температура в комнате заметно ниже, чем в соседних помещениях, и Зоря прячется внутри саркофага-винного шкафа, укрывшись в графине из матового стекла.
 
-If the players have previously encountered Zorya in the [[#Parlor]], the room’s temperature is noticeably lower than the nearby rooms and Zorya is hiding within the wine-cabinet sarcophagus, concealed within a decanter made of frosted glass.
+Если игрок оказывается в пределах досягаемости графина Зори, игрок с **пассивным Восприятием 15** или выше замечает маленькую крылатую тень, нетерпеливо ёрзающую за стеклом, а ощущения предвкушения и возбуждения усиливаются в разуме игрока. (Игрок, осматривающий графин Зори, замечает движущуюся тень автоматически)
 
-If a player moves within reach of Zorya’s decanter, a player with a passive Wisdom (Perception) score of 15 or greater notices a small, winged shadow fidgeting impatiently behind the glass, the sensations of anticipation and excitement intensifying in the player’s mind. (A player who checks Zorya’s decanter notices the moving shadow automatically.)
+Если игрок откупоривает графин, чтобы раскрыть укрытие Зори, она вырывается с трелью восторга и ныряет в камин. Прочитайте:
 
-If a player unstops the decanter to reveal Zorya’s hiding place, she bursts forth with a trill of delight and plunges into the fireplace. Read:
-
-<div class="description">
-<p>A fire of silver flames erupts in the dead hearth and assumes a draconic form. It hisses and crackles - and then yawns, stretches, and unfurls its smoky wings as a familiar sound like chiming crystal pours forth from its tiny throat.</p>
-</div>
+>[!read]
+> Огонь из серебряного пламени вспыхивает в мёртвом очаге и принимает драконий облик. Он шипит и потрескивает — а затем зевает, потягивается и расправляет свои дымчатые крылья, пока знакомый звук, похожий на звон хрусталя, льётся из его крошечного горла
 
 ![[Zorya.png]]
-<span class="credit">"Zorya" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
 
-If the players don’t immediately respond, Zorya chirps happily and flutters up into the air before attempting to settle on the shoulder of whichever player most befriended her during the game. (Though made of fire, Zorya’s body is cold to the touch, not hot.) 
+Если игроки не отвечают немедленно, Зоря радостно чирикает и вспархивает в воздух, прежде чем попытаться усесться на плечо того игрока, который больше всех подружился с ней во время игры. (Хотя она состоит из огня, тело Зори холодно на ощупь, а не горячо)
 
-Once befriended in this way, Zorya remains with the players while they remain within Argynvostholt unless driven away. The revenants and spirits of Argynvostholt won’t attack Zorya, though she aids the players in battle where possible.
+Подружившись таким образом, Зоря остаётся с игроками, пока они находятся в Аргинвостхольте, если её не прогонят. Ревенанты и духи Аргинвостхольта не нападут на Зорю, хотя она помогает игрокам в бою, где возможно
 
-> [!abstract]+ **Zorya's Assistance**
-> If the players convey to Zorya their intent to seek out the insight of other spirits in the mansion, Zorya guides the players beneath one of the den's rotted divans, where a small brass key has fallen between one of the divan's legs and the wall. (The key unlocks the doors to the [[#Knights’ Quarters]].)
+> [!abstract]+ **Помощь Зори**
+> Если игроки сообщают Зоре о своём намерении искать прозрения других духов в особняке, [[Зоря|Зоря]] ведёт игроков под один из сгнивших диванов логова, где между ножкой дивана и стеной упал маленький латунный ключ. (Ключ отпирает двери в [[#Комнаты рыцарей]])
 > 
-> If asked which door the key unlocks, Zorya is happy to guide the players to the [[#Knights’ Quarters]], though she responds with obvious distress and surprise should the **phantom warriors** there attack.
-
-<div class="statblock">
-<h2>Zorya, Pseudodragon Spirit</h2>
-<em>Tiny Undead, Neutral Good</em>
-<hr>
-<strong>Armor Class</strong> 13
-<br>
-<strong>Hit Points</strong> 7 (2d4 + 2)
-<br>
-<strong>Speed</strong> 15 ft., fly (hover) 60 ft.
-<hr>
-<table class="ability-table">
-  <thead>
-    <tr>
-      <th>STR</th>
-      <th>DEX</th>
-      <th>CON</th>
-      <th>INT</th>
-      <th>WIS</th>
-      <th>CHA</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>1 (-5)</td>
-      <td>15 (+2)</td>
-      <td>13 (+1)</td>
-      <td>10 (0)</td>
-      <td>12 (+1)</td>
-      <td>10 (0)</td>
-    </tr>
-  </tbody>
-</table>
-<hr>
-<strong>Skills</strong> Perception +3, Stealth +4<br>
-<strong>Damage Immunities</strong> acid, cold, fire, lightning, thunder, poison; bludgeoning, piercing, and slashing damage from nonmagical attacks<br>
-<strong>Condition Immunities</strong> charmed, exhaustion, frightened, grappled, paralyzed, petrified, poisoned, prone, restrained<br>
-<strong>Senses</strong> blindsight 10 ft., darkvision 60 ft., passive Perception 13<br>
-<strong>Languages</strong> understands Common and Draconic but can't speak<br>
-<strong>Challenge</strong> 1/4<br>
-<hr>
-<p><strong><em>Keen Senses.</em></strong> Zorya has advantage on Wisdom (Perception) checks that rely on sight, hearing, or smell.</p>
-<p><strong><em>Limited Telepathy.</em></strong> Zorya can magically communicate simple ideas, emotions, and images telepathically with any creature within 100 feet of it that can understand a language.</p>
-<p><strong><em>Magic Resistance.</em></strong> Zorya has advantage on saving throws against spells and other magical effects.</p>
-<p><strong><em>Incorporeal Movement.</em></strong> Zorya can move through other creatures and objects as if they were difficult terrain. She takes 5 (1d10) force damage if she ends her turn inside an object.</p>
-<p><strong><em>Ghostfire.</em></strong> Any damage Zorya deals with her <strong><em>breath weapon</em></strong> to incorporeal creatures ignores immunity to cold damage.</p>
-<p><strong><em>Ethereal Escape (1/day)</em></strong>. If Zorya would be reduced to 0 hit points, she is instead reduced to 1 hit point and flees into the Ethereal Plane, returning to the Material Plane after 1 minute.</p>
-<h3>Actions</h3>
-<p><strong><em>Breath Weapon (Recharge 5-6).</em></strong> Zorya exhales an icy blast of silver fire in a 10-foot cone. Each creature in that area must make a DC 11 Constitution saving throw, taking 5 (2d4) cold damage on a failed save, or half as much damage on a successful one.</p>
-<h3>Reactions</h3>
-<p><strong><em>Misty Step.</em></strong> In response to Zorya or a creature within 5 feet of her being hit or missed by an attack, Zorya casts <em>misty step</em>, bringing along up to one willing creature within 5 feet of her. A creature teleported in this way takes half damage from the triggering attack.</p>
-</div>
+> Если спросить, какую дверь отпирает ключ, Зоря с радостью проводит игроков к [[#Комнаты рыцарей|Комнатам рыцарей]], хотя реагирует с явным расстройством и удивлением, если **призрачные воины** там нападут
 
 ### Винный погреб
 <span class="citation"><em>This scene takes place in Chapter 7, Area Q11.</em></span>
@@ -738,7 +682,7 @@ On initiative count 20 of the first round of combat, if the players freed any of
 In battle, the **phantom warriors** shout “Death to the invaders!", “For Argynvost!", and “Remember Horngaard!" The phantom warriors are spirits of soldiers who fell defending the mansion against Strahd’s armies. Cursed to relive the memory of that day while Vladimir Horngaard’s hatred binds them to Barovia, they can’t be stopped or reasoned with.
 
 When the **phantom warriors** are defeated, any surviving **specters** warmly nod to the players, then vanish. The temperature in the corridor then returns to normal.
-### Knights’ Quarters
+### Комнаты рыцарей
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q27 and Q28.</em></span>
 
 These areas are largely as described in <span class="citation">Q27. Knights’ Quarters (p. 136)</span> and <span class="citation">Q28. Knights’ Quarters (p. 136)</span>. However, the four *potions of invulnerability* in <span class="citation">Q28. Knights’ Quarters (p. 136)</span> are instead *potions of greater healing* (<span class="citation">Dungeon Master’s Guide, p. 187</span>).
