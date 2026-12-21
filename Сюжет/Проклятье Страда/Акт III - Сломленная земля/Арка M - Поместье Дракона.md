@@ -514,14 +514,18 @@ Q9
 
 Q7
 
-This area is as described in <span class="citation">Q7. Parlor (p. 133).</span>
+>[!read]
+> Порванные бархатные портьеры закрывают высокие, тонкие окна, идущие по кругу в гостиной. Мебель покрыта пылью и паутиной и лежит в беспорядке. Повреждённая латунная люстра свисает с потолка, покрытая поблёкшей росписью, изображающей металлических драконов и пёстрых птиц, летающих под белыми облаками
 
-If the players have previously encountered Zorya in the [[#Servants’ Quarters]], the room’s temperature is noticeably lower than the nearby rooms and Zorya is hiding behind the drapes of the western window.
+Время и запустение повредили мебель, не оставив здесь ничего ценного
 
-If a player moves within reach of Zorya’s window, a player with a passive Wisdom (Perception) score of 15 or greater notices the tattered drapes shift and rustle quietly, the sensations of anticipation and excitement intensifying in the player’s mind. (A player who checks Zorya’s window notices the moving drapes automatically.)
+Если игроки ранее встречали Зорю в [[#Комнаты прислуги|Комнатах прислуги]], температура в комнате заметно ниже, чем в соседних помещениях, и Зоря прячется за портьерами западного окна
 
-If a player moves the drapes to reveal Zorya’s hiding place, Zorya—again in the form of a cloud of silvery mist with noticeably reptilian features—bursts forth with a sound like chiming crystal and flees into [[#Dragon’s Den]]. When she does, the players feel a swelling sense of satisfaction in addition to any other emotions.
-### Dragon’s Den
+Если игрок оказывается в пределах досягаемости окна Зори, игрок с **пассивным Восприятием 15** или выше замечает, что потрёпанные портьеры тихо сдвигаются и шелестят, а ощущения предвкушения и возбуждения усиливаются в разуме игрока. (Игрок, осматривающий окно Зори, замечает движущиеся портьеры автоматически)
+
+Если игрок отодвигает портьеры, чтобы раскрыть укрытие Зори, Зоря — вновь в форме облачка серебристого тумана с заметно рептильными чертами — вырывается со звуком, похожим на звон хрусталя, и убегает в [[#Логово Дракона]]. Когда она это делает, игроки чувствуют нарастающее чувство удовлетворения в дополнение к любым другим эмоциям
+
+### Логово Дракона
 <span class="citation"><em>This scene takes place in Chapter 7, Area Q6.</em></span>
 
 This area is largely as described in <span class="citation">Q6. Dragon’s Den (p. 132).</span> However, the living fire doesn't appear as they approach the fireplace.
