@@ -462,8 +462,8 @@ Q15 и Q16
 > *Аргинвоста — лорда Аргинвостхольта и*
 > *основателя Ордена Серебряного Дракона*
 
-## M4b. Steward’s Wing
-### Kitchen
+## M4b. Крыло управляющего
+### Кухня
 <span class="citation"><em>This scene takes place in Chapter 7, Area Q10.</em></span>
 
 This area is largely as described in <span class="citation">Q10. Kitchen (p. 133).</span> However, the iron pot has a lid and isn’t rattling when the players first enter the room. Instead, the room is noticeably colder than the surrounding rooms, though not quite freezing.
