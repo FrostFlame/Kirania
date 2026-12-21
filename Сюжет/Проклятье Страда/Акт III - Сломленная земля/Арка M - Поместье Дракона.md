@@ -383,19 +383,17 @@ Q13
 |  19   | Нагрудник с выгравированным сигилом Ордена Серебряного Дракона           |
 |  20   | Бросьте дважды, игнорируя результат 20                                   |
 
-When the players have uncovered—but not yet retrieved—the final piece of gear necessary to disguise themselves from the hostile spirits of Argynvostholt, read:
+Когда игроки обнаружили — но ещё не извлекли — последний предмет снаряжения, необходимый, чтобы замаскироваться от враждебных духов Аргинвостхольта, прочитайте:
 
-<div class="description">
-<p>A damp, easterly wind stirs the swirling fog—bringing with it the thick, rotting stench of death.</p>
-</div>
+>[!read]
+> Влажный восточный ветер колышет клубящийся туман, принося с собой густой, гнилостный запах смерти
 
-A player with a passive Wisdom (Perception) score of 13 or greater also notices several hunched silhouettes skulking toward their location—two from the east and three from the west.
+Игрок с **пассивным Восприятием 13** или выше также замечает несколько сгорбленных силуэтов, крадущихся к их местоположению — 2 с востока и 2 с запада
 
-The stench and silhouettes belong to a pack of five **ghouls**, which smelled the scent of overturned grave-dirt and came lumbering in search of its source. If the players linger or attempt to flee, the ghouls attack. Read:
+Запах и силуэты принадлежат стае из **4 гулей**, которые учуяли запах разрытой могильной земли и приковыляли в поисках его источника. Если игроки задерживаются или пытаются бежать, гули нападают. Прочитайте:
 
-<div class="description">
-<p>Five emaciated, humanoid creatures dressed in rags come hurtling out of the fog, their bloodstained claws outstretched and yellowed, jagged teeth bared in desperate hunger.</p>
-</div>
+>[!read]
+> 5 измождённых человекоподобных существ в лохмотьях вылетают из тумана, их окровавленные когти растопырены, а пожелтевшие, зазубренные зубы обнажены в отчаянном голоде
 
 > [!combat]- **Combat - The Mass Grave**  
 > **Combat Level**: Bruising
@@ -408,6 +406,8 @@ The stench and silhouettes belong to a pack of five **ghouls**, which smelled th
 > | |3 Players | 4 Players | 5 Players | 6 Players |
 > |-|-|-|-|-|
 > | Ghouls | 4 | 4 | 5 | 6 |
+
+
 
 When combat begins, if the players protected the dire elk from Wensencia, secretly roll initiative for the **roc of Mount Ghakis** as well. On its turn, the roc uses a bonus action to assume its gargantuan **roc** form before using its action to grapple one of the **ghouls** with its **talons** attack and departing. Read:
 
