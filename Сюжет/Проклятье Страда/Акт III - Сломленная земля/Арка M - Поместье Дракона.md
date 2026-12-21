@@ -479,14 +479,14 @@ Q10
 
 > [!lore]+ **Фамильяр Аргинвоста**
 >
-> When he came to Barovia, Argynvost brought with him Zorya, a rare silver-scaled **pseudodragon** he had found in the forests of a distant land. An intelligent, if mischievous creature, Zorya served as Argynvost’s loyal companion until her death on the day of Argynvostholt’s fall. In death, she is a shy, if playful spirit, though she mourns Argynvost’s death and subsequent silence.
+> Когда Аргинвост пришёл в Баровию, он привёл с собой Зорю — редкого серебряночешуйчатого псевдодракона, которого нашёл в лесах далёкой земли. Разумное, хоть и озорное создание, Зоря служила верной спутницей Аргинвоста до своей смерти в день падения Аргинвостхольта. После смерти она — застенчивый, хоть и игривый дух, хотя скорбит о смерти Аргинвоста и его последующем молчании
 >
-> If found by the players, Zorya attempts to engage them in her favorite game—hide-and-seek—using her ***limited telepathy*** feature to communicate basic emotions, images, and ideas as the game unfolds. Each time the players find her, the following events occur unless the players prevent them:
+> Если игроки найдут её, Зоря попытается вовлечь их в свою любимую игру — прятки, — используя свою **ограниченную телепатию**, чтобы передавать базовые эмоции, образы и идеи по ходу игры. Каждый раз, когда игроки находят её, происходят следующие события, если игроки их не предотвратят:
 >
-> * Any sensations of anticipation and excitement vanish, to be replaced by sensations of amusement and delight. 
-> * Zorya flees into the next chamber and hides herself there.
-> * The temperature in the players’ current room returns to normal, and the temperature in Zorya’s new hiding place plummets.
-> * The sensations of amusement and delight fade, to be replaced by muted sensations of anticipation and excitement.
+> - Ощущения предвкушения и возбуждения исчезают, сменяясь ощущениями веселья и восторга
+> - Зоря убегает в следующую комнату и прячется там
+> - Температура в текущей комнате игроков возвращается к норме, а температура в новом укрытии Зори резко падает
+> - Ощущения веселья и восторга угасают, сменяясь приглушёнными ощущениями предвкушения и возбуждения
 
 If a player moves within reach of the iron pot, read:
 
