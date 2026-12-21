@@ -496,17 +496,23 @@ Q10
 Если игрок снимает крышку чайника, Зоря — в форме струйки серебристого тумана — вырывается из его внутренностей со звуком, похожим на звон хрусталя, и убегает в [[#Комнаты прислуги]]. Когда она это делает, игроки чувствуют приглушённое чувство исполненной надеждой тоски в дополнение к любым другим эмоциям
 
 ### Комнаты прислуги
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q9.</em></span>
 
-This area is as described in <span class="citation">Q9. Servants’ Quarters (p. 133).</span> 
+Q9
 
-If the players have previously encountered Zorya in the [[#Kitchen]], the room’s temperature is noticeably lower than the nearby rooms and Zorya is hiding beneath the frame of the northeastern bed.
+>[!read]
+> Порванные коричневые занавески закрывают окна этой круглой комнаты, и тяжёлая портьера висит в арочном проходе к югу. По полу разбросаны обломки дюжины кроватей и других предметов мебели
 
-If a player moves within reach of Zorya’s bed, a player with a passive Wisdom (Perception) score of 15 or greater notices the motheaten bed skirts beneath its frame begin to leap and tremble excitedly, the sensations of anticipation and excitement intensifying in the player’s mind. (A player who checks Zorya’s bed notices the moving bed skirts automatically.)
+Домашние слуги лорда Аргинвоста когда-то спали здесь. В комнате нет ничего ценного. За портьерой находится [[#Кухня|кухня (область Q10)]]
 
-If a player moves the bed skirts to reveal Zorya’s hiding place, Zorya—in the form of a cloud of silvery mist with noticeably reptilian features—bursts forth with a sound like chiming crystal and flees into [[#Parlor]]. When she does, the players feel a diminished sense of longing and a small sense of satisfaction in addition to any other emotions.
-### Parlor
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q7.</em></span>
+Если игроки ранее встречали Зорю в [[#Кухня|Кухне]], температура в комнате заметно ниже, чем в соседних помещениях, и Зоря прячется под каркасом северо-восточной кровати
+
+Если игрок оказывается в пределах досягаемости кровати Зори, игрок с **пассивным Восприятием 15** или выше замечает, что изъеденные молью подзоры кровати под её каркасом начинают возбуждённо подпрыгивать и дрожать, а ощущения предвкушения и возбуждения усиливаются в разуме игрока. (Игрок, осматривающий кровать Зори, замечает движущиеся подзоры автоматически)
+
+Если игрок приподнимает подзоры кровати, чтобы раскрыть укрытие Зори, Зоря — в форме облачка серебристого тумана с заметно рептильными чертами — вырывается со звуком, похожим на звон хрусталя, и убегает в [[#Гостиная|Гостиную]]. Когда она это делает, игроки чувствуют ослабленное чувство тоски и небольшое чувство удовлетворения в дополнение к любым другим эмоциям.
+
+### Гостиная
+
+Q7
 
 This area is as described in <span class="citation">Q7. Parlor (p. 133).</span>
 
