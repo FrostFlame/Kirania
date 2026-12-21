@@ -526,9 +526,17 @@ Q7
 Если игрок отодвигает портьеры, чтобы раскрыть укрытие Зори, Зоря — вновь в форме облачка серебристого тумана с заметно рептильными чертами — вырывается со звуком, похожим на звон хрусталя, и убегает в [[#Логово Дракона]]. Когда она это делает, игроки чувствуют нарастающее чувство удовлетворения в дополнение к любым другим эмоциям
 
 ### Логово Дракона
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q6.</em></span>
 
-This area is largely as described in <span class="citation">Q6. Dragon’s Den (p. 132).</span> However, the living fire doesn't appear as they approach the fireplace.
+Q6
+
+>[!read]
+> Это логово, обшитое деревянными панелями, было разграблено, а мебель разбросана во все стороны. Холодный, тёмный очаг занимает почти всё пространство на западной стене между двумя узкими окнами. К северной стене стоя прислонён саркофаг из чёрного дерева с изображением королевы, вырезанным на крышке
+
+Аргинвост превратил пустой саркофаг в винный шкаф. Теперь на полках можно найти только разбитые винные бокалы и графины. Остальная мебель логова включает в себя сгнившие диваны, сломанные стулья, опрокинутые подставки для ног и разбитые масляные лампы
+
+Секретную дверь у северного края восточной стены можно толкнуть, чтобы открыть [[#Винный погреб|винный погреб (область Q11)]]
+
+However, the living fire doesn't appear as they approach the fireplace.
 
 If the players have previously encountered Zorya in the [[#Parlor]], the room’s temperature is noticeably lower than the nearby rooms and Zorya is hiding within the wine-cabinet sarcophagus, concealed within a decanter made of frosted glass.
 
@@ -604,7 +612,7 @@ Once befriended in this way, Zorya remains with the players while they remain wi
 <p><strong><em>Misty Step.</em></strong> In response to Zorya or a creature within 5 feet of her being hit or missed by an attack, Zorya casts <em>misty step</em>, bringing along up to one willing creature within 5 feet of her. A creature teleported in this way takes half damage from the triggering attack.</p>
 </div>
 
-### Wine Storage
+### Винный погреб
 <span class="citation"><em>This scene takes place in Chapter 7, Area Q11.</em></span>
 
 This area is largely as described in <span class="citation">Q11. Wine Storage (p. 133).</span> However, the dusk elf Savid is not present. Instead, add the following text to the end of this area’s description:
