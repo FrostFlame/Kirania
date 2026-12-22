@@ -643,13 +643,24 @@ Q5 и Q8
  >
  > Пролёты каменных ступеней, поднимающиеся на 10 футов к западу и востоку от арки, ведут к площадкам и дверям, открывающим доступ к [[#Гостиная|Гостиной]] и [[#Комнаты прислуги|Комнатам прислуги]]
  
-# M5. Second Floor
-## M5a. Central Hall
-<span class="citation"><em>This scene takes place in Chapter 7, Areas Q17, Q18, Q20, Q21, Q22, and Q23.</em></span>
+# M5. Второй этаж
+## M5a. Центрнальный зал
 
-The west staircases, balconies, south alcove, north alcove, bathroom, and storage room are largely as described in <span class="citation">Q17. West Staircases (p. 135)</span>, <span class="citation">Q18. Balconies (p. 135)</span>, <span class="citation">Q20. South Alcove (p. 135)</span>, <span class="citation">Q21. North Alcove (p. 135)</span>, <span class="citation">Q22. Bathroom (p. 135)</span>, and <span class="citation">Q23. Storage Room (p. 135)</span>.
+Q17, Q18, Q20, Q21, Q22 и Q23
+
+### Западные лестницы
+
+Q17
+
+> Узкие окна освещают эти пыльные лестницы, ширина которых около 5 футов
+
+Эти лестницы соединяют [[#Балконы|балконы]] на втором этаже с зонами Q30 (Лестница за занавесью) и [[#M6b. Обрушившийся потолок и Зал совещаний|Q36 (Зал совещаний)]] на третьем этаже
+
+balconies, south alcove, north alcove, bathroom, and storage room are largely as described in <span class="citation">Q17. West Staircases (p. 135)</span>, <span class="citation">Q18. Balconies (p. 135)</span>, <span class="citation">Q20. South Alcove (p. 135)</span>, <span class="citation">Q21. North Alcove (p. 135)</span>, <span class="citation">Q22. Bathroom (p. 135)</span>, and <span class="citation">Q23. Storage Room (p. 135)</span>.
 
 ### Балконы
+
+Q18
 
 However, no illusion appears in <span class="citation">Q20. South Alcove (p. 135)</span>. Additionally, instead of an alabaster bust of a human, the cloth covers an alabaster sculpture of a dragon wyrmling holding a brazier filled with alabaster “fire."
 ## M5b. Northern Chambers
@@ -891,7 +902,7 @@ This area is largely as described in <span class="citation">Q42. Argynvost’s B
 
 > [!lore]+ **The Empty Shelves**
 > These empty shelves once held a few dozen trinkets, oddities, and valuables that Argynvost found particularly interesting or endearing. All were looted long ago.
-## M6b. Collapsed Ceiling & Audience Hall
+## M6b. Обрушившийся потолок и Зал совещаний 
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q33 and Q36.</em></span>
 
 These areas are largely as described in <span class="citation">Q33. Collapsed Ceiling (p. 138)</span> and <span class="citation">Q36. Dragon’s Audience Hall (p. 138)</span>. However, Vladimir Horngaard is not in the throne in <span class="citation">Q36. Dragon’s Audience Hall</span>, and no **phantom warriors** linger there.
