@@ -716,17 +716,23 @@ Q26 и Q29
 
 На портрете изображён серебряный дракон Аргинвост в своём человеческом облике дворянина Лорда Аргинвоста
 
-### Trapped Hallway
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q25.</em></span>
+### Коридор с ловушками
 
-This area is largely as described in <span class="citation">Q25. Trapped Hallway (p. 136)</span>. However, the hallway is noticeably colder than the surrounding areas.  In addition, no **phantom warriors** reside within <span class="citation">Q27. Knights’ Quarters (p. 136)</span> and <span class="citation">Q28. Knights’ Quarters (p. 136)</span>, whose doors remain locked. Finally, there is no *wall of stone* trap.
+Q25
 
-Instead, when the players first attempt to open one of the doors leading to <span class="citation">Q27. Knights’ Quarters (p. 136)</span> or <span class="citation">Q.28 Knights’ Quarters (p. 136)</span>, five **phantom warriors** use their ***etherealness*** feature to emerge from the Ethereal Plane, three rising from beneath the floor behind the players, and two passing through the surface of the door the players attempted to enter. Modify the phantom warriors' statistics as follows:
+>[!read]
+> Этот Т-образный зал разветвляется на запад, на восток и на юг. Три арочных окна в северной стене открывают вид на затянутую туманом землю. Здесь значительно холоднее, чем в соседних помещениях
 
-* Increase each **phantom warrior**'s hit points to 75 (10d8 + 30).
-* Each **phantom warrior** gains a fly (hover) speed of 30 feet.
-* Each **phantom warrior** has immunity to acid, cold, fire, lightning, thunder, and poison damage, as well as bludgeoning, piercing, and slashing damage from nonmagical attacks. (The warrior doesn't have immunity to necrotic damage.)
-* Each **phantom warrior** gains the following feature: ***Etherbound.*** While in the Ethereal Plane, the phantom warrior loses its damage resistances and can't use its ***incorporeal movement*** feature.
+Высота коридора составляет **20 футов**. Деревянные двери в зоны [[#Комнаты рыцарей|Q27 и Q28 (Комнаты рыцарей)]] заперты, и чтобы выломать их, потребуется совершить успешную **проверку Силы Сл 20**
+
+**Каменная стена** пропадает спустя **10 минут**, и тогда ловушка обновляется. Персонажи, использующие заклинание **Обнаружение магии**, могут почувствовать слабые ауры **магии воплощения** перед дверьми
+
+Когда игроки впервые пытаются открыть одну из дверей, ведущих в **Q27** или **Q28**, **4 призрачных воинов** используют свою особенность ***эфирность***, чтобы выйти с Эфирного плана: **2** поднимаются из-под пола позади игроков, а **2** проходят сквозь поверхность двери, которую игроки попытались открыть. Измените характеристики **призрачных воинов** следующим образом:
+
+* 75 хитов (10к8 + 30)
+* Полёт (парит) 30 футов
+* Каждый **призрачный воин** имеет **иммунитет** к **урону кислотой**, **холодом**, **огнём**, **электричеством**, **звуком** и **ядом**, а также к **дробящему**, **колющему** и **рубящему урону** от немагических атак. (У воина нет иммунитета к некротическому урону)
+* Каждый **призрачный воин** получает следующую особенность: _**Эфирная Привязь.**_ Находясь на Эфирном плане, призрачный воин теряет свои сопротивления урону и не может использовать свою особенность _**бесплотное передвижение**_
   
 > [!combat]- **Combat - The Trapped Hallway**  
 > **Combat Level**: Bloody
