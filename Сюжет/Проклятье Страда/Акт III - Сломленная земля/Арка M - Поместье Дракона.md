@@ -727,8 +727,6 @@ Q25
 
 Высота коридора составляет **20 футов**. Деревянные двери в зоны [[#Комнаты рыцарей|Q27 и Q28 (Комнаты рыцарей)]] заперты, и чтобы выломать их, потребуется совершить успешную **проверку Силы Сл 20**
 
-**Каменная стена** пропадает спустя **10 минут**, и тогда ловушка обновляется. Персонажи, использующие заклинание **Обнаружение магии**, могут почувствовать слабые ауры **магии воплощения** перед дверьми
-
 Когда игроки впервые пытаются открыть одну из дверей, ведущих в **Q27** или **Q28**, **4 призрачных воинов** используют свою особенность ***эфирность***, чтобы выйти с Эфирного плана: **2** поднимаются из-под пола позади игроков, а **2** проходят сквозь поверхность двери, которую игроки попытались открыть. Измените характеристики **призрачных воинов** следующим образом:
 
 * 75 хитов (10к8 + 30)
@@ -767,51 +765,60 @@ Q25
 Когда **призрачные воины** побеждены, любые выжившие **призраки** тепло кивают игрокам, а затем исчезают. Температура в коридоре затем возвращается к норме
 
 ### Комнаты рыцарей
-<span class="citation"><em>This scene takes place in Chapter 7, Areas Q27 and Q28.</em></span>
 
-These areas are largely as described in <span class="citation">Q27. Knights’ Quarters (p. 136)</span> and <span class="citation">Q28. Knights’ Quarters (p. 136)</span>. However, the four *potions of invulnerability* in <span class="citation">Q28. Knights’ Quarters (p. 136)</span> are instead *potions of greater healing* (<span class="citation">Dungeon Master’s Guide, p. 187</span>).
+Q27 и Q28
 
-In addition, <span class="citation">Q27. Knights’ Quarters (p. 136)</span> is haunted by the spirit of Minodora Taltos, a **poltergeist** that once served as a clerk to the Order of the Silver Dragon in the war against Strahd. When the players first enter this room, read:
+>[!Q27]
+> В этой комнате лежат обломки древних двухъярусных кроватей. Через 5 грязных окон в неё проникает приятный свет, меж окнами стоят 4 пустых набора доспехов. В стенах множество пустых держателей факелов
 
-<div class="description">
-<p>The temperature plummets unnaturally beyond the threshold, your breath puffing out in small clouds of fog that linger momentarily before dissipating. A thin layer of frost dims the grey light filtering through the old, cracked windows, and a deep chill seems to pervade the room.</p>
-</div>
+Q27. Комната рыцарей населена духом ***Минодоры Талтос***, **полтергейстом**, некогда служившей писарем Ордена Серебряного Дракона в войне против Страда. Когда игроки впервые входят в эту комнату, прочитайте:
 
-When one or more players fully enter this room for the first time, read:
+>[!read]
+> Температура неестественно падает за порогом, ваше дыхание вырывается небольшими облачками тумана, что задерживаются на мгновение, прежде чем рассеяться. Тонкий слой инея приглушает серый свет, проникающий сквозь старые, треснувшие окна, и глубокий холод, кажется, пронизывает комнату
 
-<div class="description">
-<p>Four of the room’s five windows abruptly slam open, and a cold wind howls through the room. Large letters begin to emerge in the frost on the still-closed eastern window, each one meticulously and neatly formed: “IF YOU BE SERVANTS OF THE DEVIL, BEGONE."</p>
-</div>
+Когда один или несколько игроков полностью входят в эту комнату в первый раз, прочитайте:
 
-The words are a warning sent by Minodora. The players can convince her that they aren’t Strahd’s soldiers with a successful DC 5 Charisma (Persuasion) check, succeeding automatically if they inform her of their relationship with Sir Godfrey or their purpose in the mansion.
+>[!read]
+> 4 из 5 окон комнаты внезапно распахиваются, и холодный ветер воет по комнате. На замёрзшем стекле всё ещё закрытого восточного окна начинают проступать крупные буквы, каждая тщательно и аккуратно выведенная: ***«ЕСЛИ ВЫ СЛУГИ ДЬЯВОЛА, УБИРАЙТЕСЬ»***
 
-Minodora is a solemn, if black-humored spirit. If befriended by the players, she can share the following information via frost-shaped words on the eastern window:
+Слова — это предупреждение, посланное Минодорой. Игроки могут убедить её, что они не солдаты Страда, успешной **проверкой Убеждения Сл 5**, преуспевая автоматически, если сообщат ей о своей связи с сэром Годфри или о своей цели в особняке
 
-* In life, she served as a clerk to the Order of the Silver Dragon during the wars against Strahd. She died on the day Strahd’s forces broke into Argynvostholt, just a day after Commander Vladimir Horngaard and Sir Godfrey Gwilym perished in an assault on Strahd’s camp.
-* The **phantom warriors** in the mansion are the spirits of soldiers who died to Strahd’s attack, cursed to relive their memories of that day for eternity. (Minodora doesn’t know why they’re cursed.)
-* She doesn’t know anything about Argynvost’s whisperings. However, she knows that the spirit of Brother Marek, the Order’s former chaplain, keeps an ear and eye out for everything that happens in the spiritual realm of Argynvostholt.
+Минодора — торжественный, хоть и с чёрным юмором, дух. Если игроки подружатся с ней, она может поделиться следующей информацией посредством слов, сформированных из инея на восточном окне:
 
-> [!info]+ **Roleplaying Minodora**
-> Minodora prefers to use short, sparse messages of one to four words each wherever possible, and won't volunteer information unless specifically asked for it. For example, she might begin a conversation with the players as follows:
+* При жизни она служила писарем Ордена Серебряного Дракона во время войн со Страдом. Она погибла в тот день, когда силы Страда ворвались в Аргинвостхольт, всего через день после того, как командир Владимир Хорнгаард и сэр Годфри Гвилим погибли в штурме лагеря Страда
+* **Призрачные воины** в особняке — духи солдат, погибших при атаке Страда, проклятые вновь и вновь переживать свои воспоминания о том дне вечность. (Минодора не знает, почему они прокляты)
+* Она ничего не знает о шёпоте Аргинвоста. Однако она знает, что дух брата Марека, бывшего капеллана Ордена, держит ухо востро и следит за всем, что происходит в духовном царстве Аргинвостхольта
+
+> [!info]+ **Отыгрыш Минодоры**
+> Минодора предпочитает использовать короткие, скупые сообщения от одного до четырёх слов каждое, где это возможно, и не станет делиться информацией добровольно, если её специально не спросят. Например, она может начать разговор с игроками так:
 > 
-> **Q. Who are you?**
-> A. Minodora.
+> **Q. Кто ты?**
+> A. Минодора
 > 
-> **Q. Who were you in life? Were you a member of the Order of the Silver Dragon?**
-> A. Somewhat.
+> **Q. Кем ты была при жизни? Ты была членом Ордена Серебряного Дракона?**
+> A. Отчасти
 > 
-> **Q. Were you a knight?**
-> A. No.
+> **Q. Ты была рыцарем?**
+> A. Нет
 > 
-> **Q. What did you do with the Order?**
-> A. I was a clerk.
+> **Q. Чем ты занималась в Ордене?**
+> A. Я была писарем
 > 
-> **Q. How did you die?**
-> A. Invaders.
+> **Q. Как ты умерла?**
+> A. Захватчики
 
-Minodora is glad to provide the players with directions to Brother Marek’s preferred haunting place, <span class="citation">Q35. Upstairs Gallery (p. 138)</span>. She warns them, however, that Brother Marek prefers to remain within the Ethereal Plane wherever possible. To draw his attention, she advises, the players might wish to retrieve his holy book—which he kept in a leather satchel in his bedroom in the western chamber of <span class="citation">Q19. Ruined Bedchambers (p. 135)</span>—and read aloud one of the prayers contained therein.
-## M5c. Southern Chambers
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q19.</em></span>
+Минодора рада указать игрокам дорогу к излюбленному месту обитания брата Марека — [[#Верхняя галерея|Q35. Верхняя галерея]]. Однако она предупреждает их, что брат Марек предпочитает оставаться на Эфирном плане, где это возможно. Чтобы привлечь его внимание, советует она, игрокам, возможно, стоит забрать его святую книгу — которую он хранил в кожаном мешочке в своей спальне в западной комнате [[#M5c. Южные покои|Q19. Разваленные спальни]] — и прочитать вслух одну из содержащихся в ней молитв
+
+>[!Q28]
+> Рваные и выцветшие шторы закрывают окно этой круглой комнаты, на стенах множество пустых держателей факелов. По полу разбросаны обломки двухъярусных кроватей и части доспехов
+
+>[!Сокровища]
+> Под обломками погребён деревянный сундучок, в котором лежат [[Зелье лечения|4 зелья большого лечения]]. Обыск комнаты позволит их обнаружить.
+
+
+## M5c. Южные покои
+
+Q19
 
 This area is largely as described in <span class="citation">Q19. Ruined Bedchambers (p. 135)</span>. However, add the following text to the end of the western room’s description:
 
@@ -977,8 +984,9 @@ This area replaces <span class="citation">Q34. Ruined Bathroom (p. 138)</span>. 
 <p>This room has a wooden floor warped and scuffed with age. Rusted blades hang between torn banners bearing the emblem of a silver dragon, the dragon's eyes seeming to gaze mournfully upon the broken furnishings below. A torn curtain hangs in an open doorway in the center of the east wall.</p>
 </div>
 
-### Upstairs Gallery
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q35.</em></span>
+### Верхняя галерея
+
+Q35
 
 This area is largely as described in <span class="citation">Q35. Upstairs Gallery (p. 138)</span>. However, add the following text to the end of this area’s description:
 
