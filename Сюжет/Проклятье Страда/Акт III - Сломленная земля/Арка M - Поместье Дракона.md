@@ -7,6 +7,8 @@
 - [ ] Лютый волк?
 - [ ] 6 гигантских пауков
 - [ ] 2 фазовых паука
+- [ ] 4 призрачных воина
+- [ ] 2 призрака
 
 # Введение
 
@@ -746,23 +748,24 @@ Q25
 > |-|-|-|-|-|
 > | Phantom Warrior | 4 | 4 | 5 | 6 |
 
-Note that, in combat, a **phantom warrior** can attack from above a player using its fly (hover) speed, but can't attack through walls.
+Учтите, что в бою **призрачный воин** может атаковать сверху над игроком, используя свою скорость полёта (парения), но не может атаковать сквозь стены
 
-If all players appear to be wearing garments or gear bearing the insignia of the Order of the Silver Dragon, either illusory or obtained from [[#The Mass Grave]], the warriors silently nod and vanish once more into the Ethereal Plane, allowing the players to pass in peace.
+Если все игроки видимо носят одежды или снаряжение с сигилом Ордена Серебряного Дракона, будь то иллюзорные или добытые из [[#Братская могила|Братской могилы]], воины молча кивают и вновь исчезают на Эфирном плане, позволяя игрокам пройти с миром
 
-If some, but not all of the players appear to be wearing garments or gear bearing the insignia of the Order of the Silver Dragon, one of the phantom warriors tightens her grip upon her sword and asks the players to explain why they have allowed outsiders to enter Argynvostholt. "The Devil's forces are at our gates," the spirit growls. "Do you not understand that a single infiltrator could bring our resistance to its knees?" 
+Если некоторые, но не все игроки, по-видимому, носят одежды или снаряжение с сигилом Ордена Серебряного Дракона, 1 из **призрачных воинов** крепче сжимает меч и просит игроков объяснить, почему они позволили чужакам войти в Аргинвостхольт. ***«Силы Дьявола у наших врат*** — рычит дух — ***Неужели вы не понимаете, что один лазутчик может поставить нашу оборону на колени?»***
 
-The players can convince the spirit to allow any "outsiders" to pass with a successful DC 20 Charisma (Persuasion or Deception) check. Otherwise, the phantom warriors deem the players potential traitors and attack.
+Игроки могут убедить духа позволить любым «чужакам» пройти успешной **проверкой Убеждения** или **Обмана Сл 20**. В противном случае **призрачные воины** сочтут игроков потенциальными предателями и нападут
 
-If none of the players appear to be wearing garments or gear bearing the insignia of the Order of the Silver Dragon, the phantom warriors immediately attack. 
+Если ни один из игроков видимо не носит одежды или снаряжения с сигилом Ордена Серебряного Дракона, призрачные воины немедленно нападают
 
-On initiative count 20 of the first round of combat, if the players freed any of the trapped spirits of Strahd’s soldiers in [[#M3c. Chapel of Morning]], up to two of those spirits manifest as **specters** bearing spears and horned helmets to defend the players in gratitude. Instead of their ***life drain***, each specter gains the following attack:
+На счёте **инициативы 20** 1-го раунда боя, если игроки освободили каких-либо из заточённых духов солдат Страда в [[#M3c. Часовня Утра|M3c. Часовне Утра]], до **2** из этих духов проявляются как **призраки** с копьями и рогатыми шлемами, чтобы защитить игроков из благодарности. Вместо своего ***вытягивания жизни*** каждый призрак получает следующую атаку:
 
-* ***Spectral Spear.*** *Melee Weapon Attack:* +4 to hit, reach 5 ft., one target. *Hit:* 5 (1d6 + 2) force damage.
+* ***Призрачное Копьё.*** *Рукопашная Атака Оружием:* **+4** к попаданию, досягаемость **5 футов**, 1 цель. *Попадание:* **5 (1к6 + 2) силового урона**
 
-In battle, the **phantom warriors** shout “Death to the invaders!", “For Argynvost!", and “Remember Horngaard!" The phantom warriors are spirits of soldiers who fell defending the mansion against Strahd’s armies. Cursed to relive the memory of that day while Vladimir Horngaard’s hatred binds them to Barovia, they can’t be stopped or reasoned with.
+В бою **призрачные воины** кричат: ***«Смерть захватчикам!»***, ***«За Аргинвоста!»*** и ***«Помните Хорнгаарда!»*** Призрачные воины — духи солдат, павших, защищая особняк от армий Страда. Проклятые вновь и вновь переживать память того дня, пока ненависть Владимира Хорнгаарда привязывает их к Баровии, они не могут быть остановлены и не поддаются уговорам
 
-When the **phantom warriors** are defeated, any surviving **specters** warmly nod to the players, then vanish. The temperature in the corridor then returns to normal.
+Когда **призрачные воины** побеждены, любые выжившие **призраки** тепло кивают игрокам, а затем исчезают. Температура в коридоре затем возвращается к норме
+
 ### Комнаты рыцарей
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q27 and Q28.</em></span>
 
