@@ -820,21 +820,22 @@ Q27. Комната рыцарей населена духом ***Минодор
 
 Q19
 
-This area is largely as described in <span class="citation">Q19. Ruined Bedchambers (p. 135)</span>. However, add the following text to the end of the western room’s description:
+Здесь 2 таких комнаты
 
-<div class="description">
-<p>Long, thick webs stretch from the eastern wall, down past the collapsed floor to the space below. Something seems to be protruding from the wall behind the webbing.</p>
-</div>
+>[!read]
+> Южный край этой комнаты обрушился, из-за чего вся она подверглась разрушительному влиянию погоды. Несколько сломанных балок лежат под упавшими обломками верхнего этажа. Длинные, толстые сети паутины тянутся от восточной стены вниз, мимо обрушившегося пола, в пространство внизу. Что-то, кажется, выступает из стены за паутиной
 
-If the players haven't yet defeated the spiders in [[#M4c. Spiders’ Ballroom]], add the following text to the end of each room’s description:
+Деревянный пол скрипит под ногами. Несмотря на то что ходить по нему безопасно, это привлекает **гигантских пауков** из области [[#M4c. Бальный зал пауков|Q4]]. Пауки заползут в комнату и нападут. Пол находится на высоте **20 футов** от пола бального зала
 
-<div class="description">
-<p>As you survey the room, you hear a faint, irregular clicking from the space beneath the floor, followed by the soft scratching of something unseen.</p>
-</div>
+Если игроки ещё не победили пауков в [[#M4c. Бальный зал пауков|M4c. Бальном зале пауков]], добавьте следующий текст в конец описания каждой комнаты:
 
-The object protruding from the wall in the western room is a rusted iron hook bearing a torn leather strap. (The strap once belonged to the leather satchel in [[#M4c. Spiders’ Ballroom]], but was torn off when a **giant spider** took the satchel and its contents as a trophy.) Both the hook and strap are strewn with thick webs and can’t be identified without approaching.
+>[!read]
+> Осматривая комнату, вы слышите слабое, непостоянное пощёлкивание из пространства под полом, за которым следует тихий скрежет чего-то невидимого
 
-A creature must succeed on a DC 11 Dexterity (Stealth) check, made with disadvantage due to the creaking floor, to walk across the floor without alerting the spiders below. A creature that fails this check, or which cuts, damages, or otherwise disturbs the webbing attracts a single **giant spider** from [[#M4c. Spiders’ Ballroom]], which crawls up into the room and attacks. (The other six **giant spiders** remain in the ballroom below.)
+Предмет, выступающий из стены в западной комнате — проржавевший железный крюк с оторванным кожаным ремешком. (Ремешок некогда принадлежал кожаному мешочку из [[#M4c. Бальный зал пауков|M4c. Бального зала пауков]], но был оторван, когда **гигантский паук** забрал мешочек и его содержимое как трофей) И крюк, и ремешок покрыты толстой паутиной и не могут быть опознаны без приближения
+
+Существо должно преуспеть в **проверке Скрытности Сл 11**, совершаемой с помехой из-за скрипящего пола, чтобы пройти по полу, не потревожив пауков внизу. Существо, **провалившее проверку** или разрезающее, повреждающее или иным образом потревожившее паутину, привлекает **1 гигантского паука** из [[#M4c. Бальный зал пауков|M4c. Бального зала пауков]], который вползает в комнату и нападает. (Остальные **5 гигантских пауков** остаются в бальном зале внизу)
+
 ## M5d. Upper Chapel
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q14 and Q24.</em></span>
 
