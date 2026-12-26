@@ -13,6 +13,7 @@
 - [ ] Дневник Агринвоста
 - [ ] [[Браслет оберега]]
 - [ ] [[Осенённый луной меч]]
+- [ ] Письмо Андрала Аргинвосту
 
 # Введение
 
@@ -913,6 +914,9 @@ Q40 и Q41
 
 Солдаты Страда выломали эту дверь, которая некогда запирала хранилище Аргинвоста (область Q41). Также они забрали все книги из библиотеки. (Многие из книг, унесённых отсюда, можно найти в библиотеке Страда в замке Рэйвенлофт)
 
+>[!Хранилище]
+> Стены этой комнаты обиты свинцом. Пустые сундуки и разбитые вазы лежат на полу, их содержимое разграблено
+
 Когда персонажи будут идти по этой комнате, прочитайте:
 
 >[!read]
@@ -947,47 +951,49 @@ Q40 и Q41
 >
 > Изучение с помощью заклинания опознание раскрывает лишь, что блок — ключ какого-то рода, но не от чего
 
+Серебряная табличка, несущая копию клятвы Ордена Серебряного Дракона, гласит следующее:
+
+>[!read]
+> Я торжественно клянусь соблюдать добродетели Ордена Серебряного Дракона, с честью в качестве щита и правдой в качестве проводника
+>
+> В тени зла я буду светом, перед лицом отчаяния — маяком надежды. Никакое испытание не поколеблет мою решимость, никакое поражение не сломит моё сердце. С мечом и отвагой я встану против тьмы и выкую более светлый рассвет
+>
+> Так клянусь я именем Серебряного Дракона отныне и до конца дней
+
+Когда игрок осматривает знамя, прочитайте:
+
+>[!read]
+> Серебряные кисти обрамляют края этого тёмного знамени, ткань — насыщенная лазурь, отражающая сумеречное небо. В центре господствует прекрасно детализированный серебряный дракон, обведённый замысловатой серебряной нитью, его крылья расправлены в полёте
+
+Свиток — это письмо, и он гласит следующее:
+
+>[!read]
+> Лорду Аргинвосту, Защитнику Гор Балинок и Основателю Ордена Серебряного Дракона,
+>
+> Вы стояли оплотом против тьмы — сияющим примером праведности и мужества. Однако я пишу вам сегодня с тяжёлым сердцем и обременённой душой, опасаясь, что совет Марковии поведёт ваш Орден по пути, что заканчивается тьмой и опустошением
+>
+> Я признаю, что лорд вон Зарович несовершенен, как неизбежно несовершенны все люди. Однако его правление принесло стабильность и порядок земле, охваченной хаосом, и вернуло песни молитв в залы, некогда преданные безумию
+>
+> Поэтому с великим смирением и уважением я умоляю вас и ваших рыцарей сложить оружие и заключить мир. Дальнейшее кровопролитие разорвёт эту землю на части, принеся страдания и невинным, и виновным. Но с помощью вашей мудрости и благодати я не сомневаюсь, что мы вместе сможем выковать более светлый рассвет
+>
+> С искренним уважением,
+>
+> Андрал
 
 
-The tablet, which bears a copy of the oath of the Order of the Silver Dragon, reads as follows:
 
-<div class="description">
-<p>I solemnly vow to uphold the virtues of the Order of the Silver Dragon, with honor as my shield and truth as my guide.</p>
-<p>In the shadow of evil, I shall be the light; in the face of despair, the beacon of hope. No challenge shall shake my resolve; no defeat shall quell my heart. With sword and spirit, I shall stand against darkness and forge a brighter dawn.</p>
-<p>So do I swear in the name of the Silver Dragon, from this until the end of days.</p>
-</div>
-
-When a player inspects the banner, read:
-
-<div class="description">
-<p>Silver tassels fringe the edges of this dark-colored banner, the fabric a rich azure that mirrors the twilight sky. Dominating the center is a beautifully detailed silver dragon outlined in intricate silver thread, its wings unfurled in mid-flight.</p>
-</div>
-
-The scroll is a letter and reads as follows:
-
-<div class="description">
-<p>To Lord Argynvost, Protector of the Balinok Mountains and Founder of the Order of the Silver Dragon,</p>
-<p>You have stood as a bulwark against the darkness—a shining example of righteousness and courage. Yet I write to you today with a heavy heart and a burdened soul, fearful that Markovia's counsel will lead your Order down a path that ends in darkness and devastation.</p>
-<p>I confess that Lord Von Zarovich is imperfect, as all men inevitably are. Yet his leadership has brought stability and order to a land fraught with chaos, and restored songs of prayer to halls once consigned to madness.</p>
-<p>It is therefore with great humility and respect that I implore you and your knights to lay down their arms and make peace. Further bloodshed will tear this land asunder, bringing suffering to the innocent and guilty alike. But with the aid of your wisdom and grace, I do not doubt that we may together forge a brighter dawn.</p>
-<p>Faithfully yours,</p>
-<p>Andral</p>
-</div>
-<br>
-
-![[Andral_Scroll_RRL.jpg]]
-<span class="credit">"Saint Andral's Letter" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
 #### Спальня Аргинвоста
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q42.</em></span>
 
-This area is largely as described in <span class="citation">Q42. Argynvost’s Bedroom (p. 140)</span>. However, add the following text to the end of this area’s description:
+Q42
 
-<div class="description">
-<p>Several empty stone shelves dot the walls between the windows.</p>
-</div>
+>[!read]
+> Богатые шторы, выцветшие от времени и заброшенности, скрывают окна этой пустой комнаты. Несколько пустых каменных полок усеивают стены между окнами
 
-> [!lore]+ **The Empty Shelves**
-> These empty shelves once held a few dozen trinkets, oddities, and valuables that Argynvost found particularly interesting or endearing. All were looted long ago.
+Аргинвост предпочитал спать в форме дракона. Таким образом, мебели здесь нет
+
+> [!lore]+ **Пустые полки**
+> Эти пустые полки некогда держали несколько дюжин безделушек, диковин и ценностей, которые Аргинвост находил особенно интересными или милыми. Все они были разграблены давным-давно
+
 ## M6b. Обрушившийся потолок и Зал совещаний 
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q33 and Q36.</em></span>
 
