@@ -947,6 +947,8 @@ Q40 и Q41
 >
 > Изучение с помощью заклинания опознание раскрывает лишь, что блок — ключ какого-то рода, но не от чего
 
+
+
 The tablet, which bears a copy of the oath of the Order of the Silver Dragon, reads as follows:
 
 <div class="description">
