@@ -995,48 +995,57 @@ Q42
 > Эти пустые полки некогда держали несколько дюжин безделушек, диковин и ценностей, которые Аргинвост находил особенно интересными или милыми. Все они были разграблены давным-давно
 
 ## M6b. Обрушившийся потолок и Зал совещаний 
-<span class="citation"><em>This scene takes place in Chapter 7, Areas Q33 and Q36.</em></span>
 
-These areas are largely as described in <span class="citation">Q33. Collapsed Ceiling (p. 138)</span> and <span class="citation">Q36. Dragon’s Audience Hall (p. 138)</span>. However, Vladimir Horngaard is not in the throne in <span class="citation">Q36. Dragon’s Audience Hall</span>, and no **phantom warriors** linger there.
-## M6c. Upstairs Gallery
-### East Staircases
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q31.</em></span>
+Q33 и Q36
 
-This area is as described in <span class="citation">Q31. East Staircases.</span>
-### Ruined Antechamber
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q34 (p. 138).</em></span>
+>[!Обрушенный потолок]
+> Крыша над этой частью особняка обрушилась, создав зияющую дыру 20 футов в диаметре, которую пересекают сломанные балки. Тёмные грозовые тучи перекатываются в небе над головой. Пол усыпан камнями, обломками черепицы и балок, и другим мусором. Под обломками лежит просевший пол и лужи с дождевой водой
 
-This area replaces <span class="citation">Q34. Ruined Bathroom (p. 138)</span>. When the players enter this room, read:
+Потолок находится на высоте 20 футов от пола, а завалы считаются **труднопроходимой местностью**
 
-<div class="description">
-<p>This room has a wooden floor warped and scuffed with age. Rusted blades hang between torn banners bearing the emblem of a silver dragon, the dragon's eyes seeming to gaze mournfully upon the broken furnishings below. A torn curtain hangs in an open doorway in the center of the east wall.</p>
-</div>
+>[!Зал совещаний]
+> Этот зал длиной 50 футов и шириной 30 футов. Его западная стена разрушилась, и в ней зияет дыра, рядом с которой развалены обломки. Оружие и щиты, некогда висевшие на стенах, упали на пол и заржавели. Большой деревянный трон, формой напоминающий дракона с поднятыми крыльями, повёрнут в западную сторону, к трём высоким окнам
+
+## M6c. Верхняя галерея
+### Восточная лестница
+
+Q31
+
+Кругловерхая деревянная дверь ведет к винтовой лестнице с узкими окнами, вырезанными в стенах. Лестница соединяет третий этаж и крышу особняка
+
+### Разрушенный вестибюль
+
+Заменяет Q34
+
+>[!read]
+> В этой комнате деревянный пол, покоробленный и исцарапанный от времени. Проржавевшие клинки висят между изодранными знамёнами с эмблемой серебряного дракона, глаза дракона, кажется, скорбно взирают на сломанную мебель внизу. Изодранная портьера висит в открытом дверном проёме в центре восточной стены
 
 ### Верхняя галерея
 
 Q35
 
-This area is largely as described in <span class="citation">Q35. Upstairs Gallery (p. 138)</span>. However, add the following text to the end of this area’s description:
-
-<div class="description">
-<p>The left- and right-side windows depict two humans—an older man and a younger woman—kneeling in supplication, while the central window depicts a handsome male angel descending from the heavens between them. The man watches with reverent eyes as the angel bestows a small silver statuette upon the woman, whose eyes are closed in evident prayer. The statuette appears to glow with the same sunlight that encircles the angel’s head.</p>
-</div>
-
-Any player who’s previously met the Abbot of the Abbey of Saint Markovia recognizes an uncanny resemblance between the Abbot and the figure in the central window. A player with a passive Wisdom (Insight) score of 15 or greater notices that the man’s gaze appears to be envious, rather than reverent.
-
-> [!lore]+ **The Stained-Glass Windows**
-> The stained-glass windows portray the anointing of Saint Markovia as a prophet by Ithuriel, the **deva** of the Morninglord now known as the Abbot. The event was overseen by Saint Andral, the Moste High Priest of the Morninglord’s church at the time of Markovia’s selection, and Markovia’s envious competitor for the title of the Morninglord’s prophet.
+>[!read]
+> Стены этой комнаты обиты деревянными панелями высотой 3 фута от пола. Над панелями на стенах росписью изображены священники, исполняющие религиозные обряды. В центре западной стены расположен открытый дверной проём, занавешенный рваными шторами. Три высоких, тонких витража, находящихся в противоположной стене, изображают людей в белых робах с оранжевыми восходящими солнцами над головами
 >
-> The statuette is the *Icon of Dawn's Grace*, which appears as described in <span class="citation">Icon of Ravenloft (p. 222)</span>. The statuette’s glow is a symbolic representation of the shard of the Abbot’s divinity that dwells within.
+> Левое и правое окна изображают двух людей — пожилого мужчину и молодую женщину — преклонивших колени в мольбе, в то время как центральное окно изображает красивого ангела мужского пола, спускающегося с небес между ними. Мужчина смотрит благоговейными глазами, как ангел дарует женщине маленькую серебряную статуэтку, чьи глаза закрыты в явной молитве. Статуэтка, кажется, светится тем же солнечным светом, что окружает голову ангела.
 
-If the players are accompanied by the **pseudodragon** spirit Zorya, Zorya breathes silver fire upon two ancient torches flanking the stained-glass windows, setting them alight with cold silver flames that bathe the room in a chill, ethereal light.
+В порядке с севера к югу на витражных окнах изображены Святой Андрал, Утренний Владыка и Святая Марковия
 
-If the players read aloud a prayer from [[#M4c. Spiders’ Ballroom|The Oath Celestial]], the spirit of Brother Marek speaks to them through the stained-glass form of Saint Andral. Read:
+Любой игрок, ранее встречавший Аббата Аббатства Святой Марковии, узнаёт сверхъестественное сходство между Аббатом и фигурой в центральном окне. Игрок с **пассивной Проницательностью 15** или выше замечает, что взгляд мужчины кажется завистливым, а не благоговейным
 
-<div class="description">
-<p>The figure in the left stained-glass window begins to stir, hues of orange and azure tracing the lines of its form. The man’s arms raise, the glass of his fingers seeming to flex and twitch within the confines of the window. He slowly rises to his feet, his gaze turning to meet yours with a quiet, somber solemnity.</p>
-<p>When the stained-glass man speaks, his voice is distant and echoing, and the window’s glass seems to rattle and tremble in resonance. “This husk is as cold as I recall," he murmurs. “Why do you fill its broken halls with benedictions it forsook?"</p>
-</div>
+> [!lore]+ **Витражные окна**
+> Витражные окна изображают помазание Святой Марковии как пророка Итуриэлем, дэвом Утреннего Владыки, ныне известным как Аббат. Событие проходило под наблюдением Святого Андрала, Верховного Жреца церкви Утреннего Владыки во время избрания Марковии и завистливого соперника Марковии за титул пророка Утреннего Владыки
+>
+> Статуэтка — это Икона Благодати Рассвета, которая выглядит так, как стоящий на коленях священнослужитель. Свечение статуэтки — символическое изображение частицы божественности Аббата, что обитает внутри неё
+
+Если игроков сопровождает дух **псевдодракона** Зоря, Зоря выдыхает серебряный огонь на два древних факела, обрамляющих витражные окна, зажигая их холодным серебряным пламенем, что заливает комнату студёным, эфирным светом
+
+Если игроки читают вслух молитву из [[#M4c. Бальный зал пауков|Клятвы Небесной]], дух брата Марека говорит с ними через витражную фигуру Святого Андрала. Прочитайте:
+
+>[!read]
+> Фигура в левом витражном окне начинает шевелиться, оттенки оранжевого и лазурного обводят линии её формы. Руки мужчины поднимаются, стекло его пальцев, кажется, сгибается и подёргивается в пределах окна. Он медленно встаёт на ноги, его взгляд обращается к вам с тихой, мрачной торжественностью
+>
+> Когда стеклянный человек говорит, его голос далёк и звучит эхом, а стекло окна, кажется, дребезжит и дрожит в резонансе. ***«Эта оболочка холодна, как я и помню*** — бормочет он — ***Зачем вы наполняете её разрушенные залы благословениями, от которых она отреклась?»***
 
 > [!profile]+ **Brother Marek**
 > In death, Brother Marek is a cold, apathetic shell of a man. His once-jovial cheer has wizened to a dry, sarcastic cynicism, and he views the Order’s fates as damnation for their failures. However, he is not without compassion, and truly wishes the players nothing but the best—so long as they abandon their foolish efforts to stir up the spirits of Argynvostholt. Brother Marek’s spirit should make the players feel irritated, insulted, and sympathetic, and most often feels melancholy, annoyed, skeptical, bitter, resigned, bemused, or disapproving.
