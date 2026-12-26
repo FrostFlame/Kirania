@@ -10,6 +10,7 @@
 - [ ] 2 фазовых паука
 - [ ] 4 призрачных воина
 - [ ] 2 призрака
+- [ ] Дневник Агринвоста
 
 # Введение
 
@@ -903,23 +904,37 @@ Q39
 
 #### Библиотека Аргинвоста
 
-<span class="citation"><em>This scene takes place in Chapter 7, Areas Q40 and Q41.</em></span>
+Q40 и Q41
 
-These areas are largely as described in <span class="citation">Q40. Argynvost’s Study (p. 140)</span> and <span class="citation">Q41. Dragon’s Vault (p. 140)</span>. However, the copy of *The Oath Celestial* is no longer present. In addition, the slashed picture is nonmagical, and repairing it has no additional effect.
+>[!read]
+> Эта комната наполнена пылью и паутиной. Три узких окна позволяют серебряному свету освещать пустые дубовые полки вдоль стен и рваный, мягкий стул, находящийся возле камина. Картина над камином была разрезана, её нижняя половина свисает под рамкой, как оторванный кусок плоти. На одной петле висит железная дверь, расположенная в южном углу западной стены
 
-Revise Argynvost’s journal page to read as follows:
+Солдаты Страда выломали эту дверь, которая некогда запирала хранилище Аргинвоста (область Q41). Также они забрали все книги из библиотеки. (Многие из книг, унесённых отсюда, можно найти в библиотеке Страда в замке Рэйвенлофт)
 
-<div class="description">
-<p>My knights have fallen, and this land is lost. The armies of my enemy will not be stopped by sword or spell, claw or fang. Today I will die, not avenging those who have fallen, but defending that which I love—this valley, this home, and the ideals of the Order of the Silver Dragon.</p>
-<p>The evil surrounds me. The time has come to throw off this guise and show these heathens my true fearsome form. Let it spark terror in their hearts! Let them tell their stories of dark triumph against the protector of the Balinok Mountains! Let Argynvost be remembered as a dragon of honor and valor.</p>
-<p>I do not fear death. I have laid down my trappings beneath the tower's watchful gaze, so that others may carry my legacy in my stead. Though my body will die, my spirit will live on where the oath and fire of the Silver Dragon survive. Let it serve as a beacon of light against the darkness. Let it bring hope to a land fraught with despair.</p>
-<p>Now, to battle!</p>
-<p>A</p>
-</div>
-<br>
+Когда персонажи будут идти по этой комнате, прочитайте:
 
-![[Argynvost_Journal_RRL.jpg]]
-<span class="credit">"Argynvost's Journal" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+>[!read]
+> Вы слышите тихий звук хлопков крыльев, но не можете определить его источник. Кусок пергамента сдувает с верхней полки книжного шкафа, он медленно кружится спиралью в воздухе и мягко приземляется у ваших ног
+
+Этот лист пергамента — последняя страница дневника Аргинвоста, остальная часть которого была уничтожена. Если персонажи станут изучать вырванную страницу, покажите игрокам «Дневник Аргинвоста»
+
+>[!read]
+> Мои рыцари пали, и эта земля потеряна. Армии моего врага не остановить ни мечом, ни заклинанием, ни когтем, ни клыком. Сегодня я умру, не отмщая павшим, но защищая то, что люблю — эту долину, этот дом и идеалы Ордена Серебряного Дракона
+>
+> Зло окружает меня. Пришло время сбросить эту личину и показать этим варварам мой истинный грозный облик. Пусть это зажжёт ужас в их сердцах! Пусть они рассказывают свои истории о тёмном триумфе над защитником Гор Балинок! Пусть Аргинвоста помнят как дракона чести и доблести
+>
+> Я не боюсь смерти. Я сложил свои регалии под бдительным взором башни, чтобы другие могли нести моё наследие вместо меня. Хотя моё тело умрёт, мой дух будет жить там, где живы клятва и огонь Серебряного Дракона. Пусть он служит маяком света против тьмы. Пусть он принесёт надежду земле, охваченной отчаянием
+>
+> Теперь — в бой!
+>
+> А
+
+Если персонажи будут досконально изучать картину над камином, прочитайте:
+
+>[!read]
+> На рисунке изображён особняк в его лучшие дни, под ясным зимним небом на фоне заснеженных гор. Верхняя часть часовни в башне светится как серебряный маяк
+
+
 
 If the players inspect the slashed picture, revise the first sentence of its description to read as follows:
 
