@@ -1047,49 +1047,55 @@ Q35
 >
 > Когда стеклянный человек говорит, его голос далёк и звучит эхом, а стекло окна, кажется, дребезжит и дрожит в резонансе. ***«Эта оболочка холодна, как я и помню*** — бормочет он — ***Зачем вы наполняете её разрушенные залы благословениями, от которых она отреклась?»***
 
-> [!profile]+ **Brother Marek**
-> In death, Brother Marek is a cold, apathetic shell of a man. His once-jovial cheer has wizened to a dry, sarcastic cynicism, and he views the Order’s fates as damnation for their failures. However, he is not without compassion, and truly wishes the players nothing but the best—so long as they abandon their foolish efforts to stir up the spirits of Argynvostholt. Brother Marek’s spirit should make the players feel irritated, insulted, and sympathetic, and most often feels melancholy, annoyed, skeptical, bitter, resigned, bemused, or disapproving.
+> [!profile]+ **Брат Марек**
+> В смерти брат Марек — холодная, апатичная оболочка человека. Его некогда весёлая бодрость иссохла до сухого, саркастичного цинизма, и он рассматривает судьбы Ордена как проклятие за их провалы. Однако он не лишён сострадания и искренне желает игрокам только лучшего — если они оставят свои глупые попытки расшевелить духов Аргинвостхольта. Дух брата Марека должен вызывать у игроков раздражение, обиду и сочувствие, а чаще всего чувствует меланхолию, досаду, скептицизм, горечь, смирение, недоумение или неодобрение
 
-The stained-glass man can identify himself as the spirit of Brother Marek. He can share the following information if asked:
+Стеклянный человек может назваться духом брата Марека. Он может поделиться следующей информацией, если его спросят:
 
-* In life, he was the chaplain of the Order of the Silver Dragon. He perished defending the third-floor corridor when the forces of Strahd von Zarovich assaulted the mansion on the final day of the war.
-* The stained-glass figure he is possessing is a depiction of Saint Andral, once the Moste High Priest of the Church of the Morninglord. The other two stained-glass figures are the angel Ithuriel and Saint Markovia, respectively. The stained-glass windows depict Saint Markovia’s anointment as a prophet of the Morninglord, in which Ithuriel placed a shard of his divinity in the icon he bestowed upon her. 
-* If the players note Saint Andral’s apparent envy, Brother Marek agrees that many rumors once suggested that Saint Andral, who reinvigorated the Church’s power and reach after bestowing the crown of Old Zarovia upon King Barov von Zarovich II, was not pleased with the Morninglord’s decision to anoint Markovia instead of himself. (If asked, Brother Marek can share that King Barov von Zarovich II was named for King Barov I, the ancient founder of the kingdom of Old Zarovia, and that Strahd von Zarovich was the son of King Barov II.)
+* При жизни он был капелланом Ордена Серебряного Дракона. Он погиб, защищая коридор третьего этажа, когда силы Страда вон Заровича штурмовали особняк в последний день войны
+* Стеклянная фигура, которой он управляет — изображение Святого Андрала, некогда Верховного Жреца Церкви Утреннего Владыки. Две другие стеклянные фигуры — ангел Итуриэль и Святая Марковия соответственно. Витражные окна изображают помазание Святой Марковии как пророка Утреннего Владыки, в ходе которого Итуриэль вложил частицу своей божественности в икону, которую даровал ей
+* Если игроки отмечают явную зависть Святого Андрала, брат Марек соглашается, что многие слухи некогда предполагали, что Святой Андрал, укрепивший власть и влияние Церкви после дарования короны Старой Заровии королю Барову вон Заровичу II, был недоволен решением Утреннего Владыки помазать Марковию вместо него самого. (Если спросить, брат Марек может поделиться, что король Баров вон Зарович II был назван в честь короля Барова I, древнего основателя королевства Старая Заровия, и что Страд вон Зарович был сыном короля Барова II)
 
-Brother Marek is reluctant to share information regarding Argynvost’s spirit with the players, believing that the old dragon has “earned his rest," and that further contact with the living will only torment his ghost.
+Брат Марек неохотно делится информацией о духе Аргинвоста с игроками, полагая, что старый дракон ***«заслужил свой покой»*** и что дальнейший контакт с живыми лишь будет терзать его призрак
 
-Brother Marek is glad to share his belief that the Order’s fate is damnation for their failure to defend the valley from evil—Strahd’s invasion—and that no force can ever return light and hope to the valley. If the players push back, he replies, bitterly and intensely: “I have stood knee deep in mud and bone, and filled my lungs with pyres’ ash. I have seen knights of valor fall, oaths shattered with their bodies and blades. I have dug trenches for the refugees; I have prayed for their deliverance, and waited for salvation that never came. Hope? Hope is but a lie on the wind—a worm that devours the hearts of men. There is no escape from this Hell while Strahd von Zarovich yet lives."[^1]
+Брат Марек рад поделиться своим убеждением, что судьба Ордена — проклятие за их провал в защите долины от зла — вторжения Страда — и что никакая сила не сможет вернуть свет и надежду в долину. Если игроки возражают, он отвечает горько и яростно: ***«Я стоял по колено в грязи и костях и наполнял лёгкие пеплом погребальных костров. Я видел, как доблестные рыцари падали, а клятвы разбивались вместе с их телами и клинками. Я рыл траншеи для беженцев, я молился об их избавлении и ждал спасения, которое так и не пришло. Надежда? Надежда — лишь ложь на ветру, червь, что пожирает сердца людей. Нет спасения от этого Ада, пока Страд вон Зарович жив»***
 
-[^1]: Inspired by *Amnesia: A Machine for Pigs*
+Если игроки настаивают, что намерены уничтожить Страда вон Заровича, брат Марек горько смеётся. ***«Лучшие воины, чем вы, шли на замок Рэйвенлофт*** — замечает он — ***и всё же их труд лишь приумножил ряды мёртвых, пока вампир всё так же правит из своих затенённых башен. Когда мёртвые Ордена шли на замок Рэйвенлофт четыре века назад, провидица мадам Ева сказала им, что эта земля стала вечной темницей, навсегда связанной Туманами. Какая надежда есть у вас там, где столь многие потерпели неудачу?»***
 
-If the players insist that they intend to destroy Strahd von Zarovich, Brother Marek barks a bitter laugh. “Better warriors than you have marched on Castle Ravenloft," he remarks, “and yet their work has only swelled the ranks of the dead, while the vampire still rules from his shadowed towers. When the Order’s dead marched on Castle Ravenloft four centuries ago, the seer Madam Eva told them that this land had become an eternal prison, forever bound in the Mists. What hope have you, where so many have failed?"
+Игроки могут убедить брата Марека дать им возможность поговорить с Аргинвостом, преуспев в **проверке Убеждения Сл 15**, **с преимуществом**, если упомянут просьбу Годфри или свою победу над Волентой Попофски в [[Арка D - Пир Святого Андрала]] или Людмиллой Вилисевич в [[Арка J - Похищенный Самоцвет]]. **Проверка** также **автоматически успешна**, если игроки сошлются на любую часть чтения Таррокки мадам Евы, например, на владение *Томом Страда* или на предсказание мадам Евы о *Солнечном Мече* и его местоположении
 
-The players can convince Brother Marek to give them an opportunity to speak with Argynvost by making a successful DC 15 Charisma (Persuasion) check, with advantage if they mention Godfrey's request or their defeat of Volenta Popofsky in [[Arc D - St. Andral's Feast]] or Ludmilla Vilisevic in [[Arc J - The Stolen Gem]]. The check also succeeds automatically if the players reference any part of Madam Eva’s Tarokka reading, such as their possession of the *Tome of Strahd* or Madam Eva’s foretelling of the *Sunsword* and its location.
-
-> [!abstract]+ **Legacy of the Sunsword**
-> If told of the *Sunsword*’s foretelling, Brother Marek stirs in shock. He can inform the players that he once heard of a similar sword—King Barov II’s *Brightblade*, an enchanted sword that glowed with the light of the sun. “Strahd von Zarovich never wielded it in battle against us," he says, thoughtfully. “I had heard rumors that it had been passed down to Barov’s younger son, then rumors it had been destroyed. If it still exists, it may be one of the only weapons capable of destroying the beast that Zarovich has become."
+> [!abstract]+ **Наследие Солнечного меча**
+> Если ему рассказать о предсказании Солнечного Меча, брат Марек вздрагивает от потрясения. Он может сообщить игрокам, что однажды слышал о похожем мече — Светлоклине короля Барова II, зачарованном мече, что светился светом солнца. ***«Страд вон Зарович никогда не орудовал им в бою против нас*** — говорит он задумчиво — ***Я слышал слухи, что он был передан младшему сыну Барова, затем слухи, что он был уничтожен. Если он всё ещё существует, он может быть одним из немногих оружий, способных уничтожить зверя, которым стал Зарович»***
 >
-> If told of the “amber doors" referenced in the *Sunsword*’s foretelling, Brother Marek’s eyes widen. The players can convince him to share the existence of the Amber Temple with a DC 15 Charisma (Persuasion) check, though Brother Marek—who never visited the temple himself—knows only that it once served as a prison for terrible evils, and that it can be found somewhere on Mount Ghakis. He doesn’t know how the *Sunsword* may have arrived there, nor where it may be found within.
-#### Marek is Convinced
-If convinced by the players to aid them in speaking with Argynvost, Brother Marek advises them: “Seek out the younger of the twin dragons above. Reignite the silver flame it once wielded, and remind it of the oath it once served. Do this, and the memory of the Silver Dragon may return to fill it once more." He then bids the players farewell and good luck and returns the stained-glass figure to its original kneeling position. Brother Marek’s spirit then departs, freezing the figure in place.
+> Если ему рассказать о «янтарных дверях», упомянутых в предсказании Солнечного Меча, глаза брата Марека расширяются. Игроки могут убедить его поделиться существованием Янтарного Храма **проверкой Убеждения Сл 15**, хотя брат Марек — который сам никогда не посещал храм — знает лишь, что тот некогда служил темницей для ужасных зол и что его можно найти где-то на горе Гхакис. Он не знает, как Солнечный Меч мог попасть туда и где именно внутри его можно найти
 
-> [!abstract]+ **Zorya's Flames**
-> If the players are unaccompanied by Argynvost's familiar, the ghostly **pseudodragon** Zorya, modify Brother Marek's first sentence to read: "Seek out the silver dragon's shadow below, and the younger of the twin dragons above."
+#### Марек убеждён
 
-> [!info]+ **The Younger Dragon**
-> Marek's mention of "twin dragons" refers to the dragon gargoyles that overlook the roof of the manor, one of which can now be found in <span class="citation">Q53. Beacon of Argynvostholt (p. 142)</span>. 
-#### Marek is Unconvinced
-If the players fail to convince Brother Marek to allow them to speak with Argynvost, he scoffs, but offers to provide them a final chance. "Lord Argynvost's tomb lies empty in the graveyard below," he informs them. "Should he hear your words, he may grant you a token of his favor. Bring me proof of that favor, and I shall give you the guidance you seek."
+Если игроки убедили его помочь им в разговоре с Аргинвостом, брат Марек советует им: ***«Разыщите младшего из двух драконов наверху. Разожгите серебряное пламя, которым он некогда владел, и напомните ему о клятве, которой он некогда служил. Сделайте это, и память о Серебряном Драконе может вернуться, чтобы вновь наполнить его»***. Затем он прощается с игроками и желает им удачи и возвращает стеклянную фигуру в её изначальное положение на коленях. Дух брата Марека затем уходит, замораживая фигуру на месте
 
-If the players subsequently descend to <span class="citation">Q16. Dragon’s Mausoleum (p. 134)</span>, it is as described in [[#M4a. Cemetery]] above. To obtain a token of Argynvost's favor, one or more players must deliver a courageous, truthful, and honorable speech regarding their intention to defeat Strahd and free Barovia. To encourage them to do so, Argynvost's spirit kindles the torches within the mausoleum as follows:
+> [!abstract]+ **Пламя Зори**
+> Если игроков не сопровождает фамильяр Аргинвоста, призрачный **псевдодракон** Зоря, измените первое предложение брата Марека так: ***«Разыщите тень серебряного дракона внизу и младшего из двух драконов наверху»***
 
-* **Argynvost Somewhat Approves.** The torches briefly flicker with cold silver embers, which are swiftly extinguished.
-* **Argynvost Approves.** The torches briefly flare with cold silver fire, which then dwindles into nothingness.
-* **Argynvost Strongly Approves.** The torches ignite with cold, roaring silver fire and gain the effects of a _continual flame_ spell.
+> [!info]+ **Молодой дракон**
+> Упоминание Марека о «двух драконах» относится к горгульям-драконам, что возвышаются над крышей особняка, одна из которых теперь находится в [[#M7b. Маяк|Q53. Маяк Аргинвостхольта]]
 
-Each torch can be easily removed from its mount. If the players return to the [[#Upstairs Gallery]] and show an ignited torch to Brother Marek, he emerges once more from his stained-glass window to provide them with the guidance in [[#Marek is Convinced]] above before disappearing.
-## M6d. Southern Chambers
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q32.</em></span>
+#### Марек не убеждён
+
+Если игрокам не удаётся убедить брата Марека позволить им поговорить с Аргинвостом, он насмехается, но предлагает им последний шанс. ***«Гробница лорда Аргинвоста пустует на кладбище внизу*** — сообщает он — ***Если он услышит ваши слова, то может даровать вам знак своей благосклонности. Принесите мне доказательство этой благосклонности, и я дам вам руководство, которое вы ищете»***
+
+Если игроки затем спускаются к [[#M4a. Кладбище|Q16. Мавзолею Дракона]]. Чтобы получить знак благосклонности Аргинвоста, 1 или несколько игроков должны произнести мужественную, правдивую и благородную речь о своём намерении победить Страда и освободить Баровию. Чтобы побудить их к этому, дух Аргинвоста разжигает факелы в мавзолее следующим образом:
+
+* **Аргинвост Отчасти Одобряет.** Факелы ненадолго мерцают холодными серебряными угольками, которые быстро гаснут
+* **Аргинвост Одобряет.** Факелы ненадолго вспыхивают холодным серебряным огнём, который затем угасает в ничто
+* **Аргинвост Сильно Одобряет.** Факелы воспламеняются холодным, ревущим серебряным огнём и получают эффекты заклинания ***Вечный огонь***
+
+Каждый факел можно легко снять с крепления. Если игроки возвращаются в [[#Верхнюю галерею]] и показывают зажжённый факел брату Мареку, он вновь появляется из своего витражного окна, чтобы дать им руководство, указанное в разделе [[#Марек убеждён|Марек убеждён]] выше, прежде чем исчезнуть
+
+## M6d. Южные покои
+
+Q32
+
+
 
 These areas are as described in <span class="citation">Q32. Ruined Bedchambers (p. 138)</span>.
 # M7. Fourth Floor
@@ -1119,8 +1125,9 @@ In addition, if any characters successfully enter the tower, the **phantom warri
 * ***Pivot.*** In response to an enemy missing an attack against it, the phantom warrior moves up to 10 feet away without triggering opportunity attacks.
 
 As they fight in melee, the phantom warriors shout: “Begone, soldiers of the Devil!", “We will die proudly," and “Argynvostholt will never be yours."
-## M7b. Beacon
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q53.</em></span>
+## M7b. Маяк
+
+Q53
 
 This area is largely as described in <span class="citation">Q53. Beacon of Argynvostholt (p. 142)</span>. However, remove the sentence describing the ravens from the area’s description. (No ravens roost here.) Instead, add the following text to the end of the area’s description:
 
