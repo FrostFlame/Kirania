@@ -886,23 +886,23 @@ Q37 и Q38
 
 Q39
 
-This area is largely as described in <span class="citation">Q39. Vladimir’s Bedroom (p. 140)</span>. However, remove the four sentences describing the bear, the dire wolf, and the empty chest. Instead, add the following text to the end of the area’s description:
+>[!read]
+> Свет попадает в эту круглую комнату через 5 треснувших окон. Свет падает на большую, покрытую пылью кровать в центре комнаты, её опоры увенчаны резными деревянными драконами. На стене над кроватью висит старый портрет
 
-<div class="description">
-<p>An old portrait hangs on the wall above the bed.</p>
-</div>
+Эта комната когда-то служила спальней для сэра Владимира Хорнгаарда и сэра Годфри Гвилима
 
-If a player inspects the portrait, read:
+Если игрок осматривает портрет, прочитайте:
 
-<div class="description">
-<p>The portrait, its once-vibrant canvas faded and tearing, depicts two men in fine clothes standing side-by-side. Gleaming longswords hang from their hips, and their gloved hands are tightly clasped together. One man is tall and silver-haired, the other dark-haired and stocky, but both of their faces are featureless, bearing only smooth, unblemished skin.</p>
-</div>
+>[!read]
+> Портрет, его некогда яркое полотно выцвело и рвётся, изображает двух мужчин в изысканных одеждах, стоящих бок о бок. Сверкающие длинные мечи висят у них на бёдрах, а их руки в перчатках крепко сжаты вместе. Один мужчина высокий и сереброволосый, другой темноволосый и коренастый, но оба их лица лишены черт, неся лишь гладкую, безупречную кожу
 
-A player who studies the portrait and succeeds on a DC 15 Wisdom (Perception) check recognizes that the men’s builds are recognizably similar to those of Sir Godfrey Gwilym and (if they have met him) Commander Vladimir Horngaard.
+Игрок, изучающий портрет и преуспевший в **проверке Восприятия Сл 15**, узнаёт, что телосложение мужчин узнаваемо похоже на телосложение сэра Годфри Гвилима и (если они встречали его) командира Владимира Хорнгаарда
 
-> [!lore]+ **The Portrait**
-> The portrait once depicted Commander Vladimir Horngaard and his husband, Sir Godfrey Gwilym. However, their faces vanished from the portrait after the Order’s resurrection, Vladimir’s blinding hatred for Strahd causing both knights to forget the love they shared in life.
-#### Argynvost’s Study
+> [!lore]+ **Портрет**
+> Портрет некогда изображал командира Владимира Хорнгаарда и его мужа, сэра Годфри Гвилима. Однако их лица исчезли с портрета после воскрешения Ордена: ослепляющая ненависть Владимира к Страду заставила обоих рыцарей забыть любовь, которую они разделяли при жизни
+
+#### Библиотека Аргинвоста
+
 <span class="citation"><em>This scene takes place in Chapter 7, Areas Q40 and Q41.</em></span>
 
 These areas are largely as described in <span class="citation">Q40. Argynvost’s Study (p. 140)</span> and <span class="citation">Q41. Dragon’s Vault (p. 140)</span>. However, the copy of *The Oath Celestial* is no longer present. In addition, the slashed picture is nonmagical, and repairing it has no additional effect.
