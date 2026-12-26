@@ -859,27 +859,32 @@ Q24
 
 Двери за троном ведут в [[#Южный альков|Q20 Южный]] и [[#Северный альков|Q21 Северный альковы]]. Деревянные перила окружают балкон, находящийся на высоте 20 футов от пола [[#M3c. Часовня Утра|часовни (область Q13)]]
 
-# M6. Third Floor
-## M6a. Halls of the Order
+# M6. Третий этаж
+## M6a. Залы Ордена
 #### Рыцари Ордена
-<span class="citation"><em>This scene takes place in Chapter 7, Areas Q37 and Q38 (p. 139).</em></span>
 
-These areas are largely as described in <span class="citation">Q37 Knights of the Order (p. 139)</span> and <span class="citation">Q38. Closet (p. 139)</span>. However, remove the final sentence of the area’s description. (No **revenants** sit in the chairs around the table.) Instead, add the following to the end of this area’s description:
+Q37 и Q38
 
-<div class="description">
-<p>An inscription appears to be carved into the wood around the circumference of the table.</p>
-</div>
+>[!Уборная]
+> Эта пыльная уборная имеет узкое окно, установленное в северной стене. Помимо этого, комната пуста
 
-The inscription is written in elegant calligraphy and interwoven with aged, intricate carvings of dragons and knights. It reads as follows:
+Главы Ордена Серебряного Дракона устраивали здесь собрания
 
-<div class="description">
-<p>I solemnly vow to uphold the virtues of the Order of the Silver Dragon, with honor as my shield and truth as my guide.</p>
-<p>In the shadow of evil, I shall be the light; in the face of despair, the beacon of hope. No challenge shall shake my resolve; no defeat shall quell my heart. With sword and spirit, I shall stand against darkness and forge a brighter dawn.</p>
-<p>So do I swear in the name of the Silver Dragon, from this until the end of days.</p>
-</div>
+>[!read]
+> Через пыль и паутину вы видите выцветшие знамёна, украшающие стены просторной комнаты, в центре которой стоит массивный деревянный стол. Железный канделябр висит над столом, окружённым шестью стульями с высокими спинками, на вершине каждой из которых сидят деревянные драконы. По окружности стола в дереве вырезана надпись
 
-#### Vladimir’s Bedroom
-<span class="citation"><em>This scene takes place in Chapter 7, Area Q39.</em></span>
+Надпись выполнена изящной каллиграфией и переплетена со старинной, замысловатой резьбой драконов и рыцарей. Она гласит следующее:
+
+>[!read]
+> Я торжественно клянусь соблюдать добродетели Ордена Серебряного Дракона, с честью в качестве щита и правдой в качестве проводника
+>
+> В тени зла я буду светом, перед лицом отчаяния — маяком надежды. Никакое испытание не поколеблет мою решимость, никакое поражение не сломит моё сердце. С мечом и отвагой я встану против тьмы и выкую более светлый рассвет
+>
+> Так клянусь я именем Серебряного Дракона отныне и до конца дней
+
+#### Спальня Владимира
+
+Q39
 
 This area is largely as described in <span class="citation">Q39. Vladimir’s Bedroom (p. 140)</span>. However, remove the four sentences describing the bear, the dire wolf, and the empty chest. Instead, add the following text to the end of the area’s description:
 
