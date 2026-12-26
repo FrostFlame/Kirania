@@ -11,6 +11,8 @@
 - [ ] 4 призрачных воина
 - [ ] 2 призрака
 - [ ] Дневник Агринвоста
+- [ ] [[Браслет оберега]]
+- [ ] [[Осенённый луной меч]]
 
 # Введение
 
@@ -932,35 +934,18 @@ Q40 и Q41
 Если персонажи будут досконально изучать картину над камином, прочитайте:
 
 >[!read]
-> На рисунке изображён особняк в его лучшие дни, под ясным зимним небом на фоне заснеженных гор. Верхняя часть часовни в башне светится как серебряный маяк
+> Картина висит криво на своём месте на стене. На ней изображён особняк в лучшие дни, под ясным зимним небом на фоне заснеженных гор. Верхняя часть часовни в башне светится как серебряный маяк
 
+Пространство за изображением часовни на картине излучает **3 магические ауры** под пристальным взглядом заклинания ***Обнаружение магии***. 2 из аур принадлежат **школе Ограждения**. (Третья аура не имеет школы магии)
 
+Снятие картины со стены открывает скрытую каменную нишу, содержащую пергаментный свиток, серебряный браслет, небольшой блок белого камня, серебряную табличку и знамя. Кроме того, серебряная рукоять рапиры прижата к небольшому отверстию в растворе в задней части отделения, хотя клинок, по-видимому, скрыт внутри стены
 
-If the players inspect the slashed picture, revise the first sentence of its description to read as follows:
+Браслет вырезан в форме дракона, кусающего свой хвост, и является [[Браслет оберега|Браслетом оберега]]. Блок белого камня, несущий резьбу драконьей головы и подвешенный на кожаном шнурке — это *амулет рыцарского прохода*. Рапира, имеющая посеребрённый клинок и рукоять, вырезанную с изображениями крошечных драконов, обладает свойствами [[Осенённый луной меч|Осенённого луной меча]]
 
-<div class="description">
-<p>The picture hangs askew in its place on the wall. It shows the mansion in better days, under clear winter skies with snow-capped mountains in the background.</p>
-</div>
-
-The space behind the image of the chapel in the picture radiates three magical auras under the scrutiny of a *detect magic* spell. Two of the auras belong to the school of abjuration. (The third aura has no school of magic.)
-
-Removing the picture from the wall reveals a hidden stone shelf containing a parchment scroll, a silver bracelet, a small block of white stone, a silver tablet, and a banner.  In addition, the silver hilt of a rapier is nestled against a small hole in the mortar at the back of the compartment, though the blade appears to be concealed within the wall.
-
-The bracelet is carved to resemble a dragon biting its own tail, and is a *bracelet of warding*. The block of white stone, which bears the carving of a dragon’s head and is mounted on a leather cord, is an *amulet of knight’s passage*. The rapier, which has a silvered blade and a hilt carved with the images of tiny dragons, has the properties of a *moon-touched rapier* (<span class="citation">Xanathar's Guide to Everything, p. 138</span>)
-
-> [!item]+ **Bracelet of Warding**
-> *Wondrous item, rare*
+> [!item]+ **Амулет рыцарского прохода**
+> Этот вырезанный блок белого камня — ключ, позволяющий пройти через сторожевую башню на перевале Тсоленка. Если существо предъявляет камень к [[Арка R - Испытания горы#R4e. The Gatehouse|T3. Завесе Зелёного Пламени]], завеса подавляется на 1 минуту. Пока завеса подавлена таким образом, **окаменевшие вроки**, описанные в [[Арка R - Испытания горы#R4e. The Gatehouse|T2. Статуях Демонов]] (стр. 157), не оживают и не нападают
 >
-> This bracelet has 3 charges. While wearing it, you can use a bonus action to spend 1 of its charges to cast the *sanctuary* spell (DC 15), or 2 of its charges to cast the *warding bond* spell with a range of 30 feet.
->
-> You can cast one of these spells as a reaction in response to an enemy attacking a creature within range. If you do, you must spend an additional charge, and the spell must target the attacked creature. When cast in this way, the spell's effects end at the start of your next turn.
->
-> The bracelet regains 1 expended charge daily at dawn. If you expend the bracelet's last charge, roll a d20. On a 1, the bracelet loses its magical properties.
-
-> [!item]+ **Amulet of Knight’s Passage**
-> This carved block of white stone is a key that allows passage through the gatehouse at Tsolenka Pass. If a creature presents the stone to the <span class="citation">T3. Curtain of Green Flame (p. 157)</span>, the curtain is suppressed for 1 minute. While the curtain is suppressed in this way, the petrified **vrocks** described in <span class="citation">T2. Demon Statues (p. 157)</span> don’t animate or attack.
-> 
-> The scrutiny of an *identify* spell reveals only that the block is a key of some kind, though not what for.
+> Изучение с помощью заклинания опознание раскрывает лишь, что блок — ключ какого-то рода, но не от чего
 
 The tablet, which bears a copy of the oath of the Order of the Silver Dragon, reads as follows:
 
