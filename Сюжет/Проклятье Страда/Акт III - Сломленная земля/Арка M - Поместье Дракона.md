@@ -836,14 +836,21 @@ Q19
 
 Существо должно преуспеть в **проверке Скрытности Сл 11**, совершаемой с помехой из-за скрипящего пола, чтобы пройти по полу, не потревожив пауков внизу. Существо, **провалившее проверку** или разрезающее, повреждающее или иным образом потревожившее паутину, привлекает **1 гигантского паука** из [[#M4c. Бальный зал пауков|M4c. Бального зала пауков]], который вползает в комнату и нападает. (Остальные **5 гигантских пауков** остаются в бальном зале внизу)
 
-## M5d. Upper Chapel
-<span class="citation"><em>This scene takes place in Chapter 7, Areas Q14 and Q24.</em></span>
+## M5d. Верхняя часовня
 
-These areas are as described in <span class="citation">Q14. Chapel Staircases (p. 134)</span> and <span class="citation">Q24. Chapel Balcony (p. 136)</span>. However, the chapel below is as described in [[#M3c. Chapel of Morning]].
+Q14 и Q24
+
+These areas are as described in <span class="citation">Q14. Chapel Staircases (p. 134)</span> and <span class="citation">Q24. Chapel Balcony (p. 136)</span>. However, the chapel below is as described in [[#M3c. Часовня Утра]]
+
+### Лестницы в часовне
+
+Q14
+
+
 
 ### Балкон часовни
 
-### Лестницы в часовне
+Q24
 
 # M6. Third Floor
 ## M6a. Halls of the Order
