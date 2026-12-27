@@ -1238,20 +1238,20 @@ Q53
 
 > [!profile]+ **Профиль: Владимир Хорнгаард**
 > **Информация для отыгрыша**
-> ***Resonance.*** Vladimir should inspire unease and discomfort with his suspicion and paranoia, (restrained) anger with his apathy for the plight of the Barovian people, and pity for the ways in which his rage and pain have blinded him.
+> ***Резонанс.*** Владимир должен вызывать беспокойство и дискомфорт своей подозрительностью и паранойей, (сдерживаемый) гнев — своим безразличием к бедственному положению баровского народа, и жалость к тому, как его ярость и боль ослепили его
+>
+> _**Эмоции.**_ Владимир чаще всего чувствует подозрительность, ярость, раздражение, безмятежность, стоицизм или апатию
 > 
-> ***Emotions.*** Vladimir most often feels suspicious, enraged, irritated, placid, stoic, or apathetic.
+> _**Мотивации.**_ Владимир хочет сохранить темницу Страда в Туманах, чтобы отомстить за осквернение трупа Аргинвоста и уничтожение Ордена Серебряного Дракона
 > 
-> ***Motivations.*** Vladimir wants to preserve Strahd's prison in the Mists to avenge his desecration of Argynvost's corpse and the destruction of the Order of the Silver Dragon.
+> _**Вдохновения.**_ При отыгрыше Владимира ориентируйтесь на Станниса Баратеона (_«Игра престолов»_), Фрэнка Касла (_«Каратель»_) и Роршаха (_«Хранители»_)
 > 
-> ***Inspirations.*** When playing Vladimir, channel Stannis Baratheon (*Game of Thrones*), Frank Castle (*The Punisher*), and Rorschach (*Watchmen*).
+> **Информация о персонаже**
+> _**Персона.**_ Для мира Владимир — жестокое, апатичное и самодовольное создание, поглощённое местью и ненавистью
+>
+> _**Боевой дух.**_ В бою Владимир с радостью взялся бы за оружие против любого, кто оскорбил, ослушался или угрожал ему
 > 
-> **Character Information**
-> ***Persona.*** To the world, Vladimir is a cruel, apathetic, and self-righteous creature consumed by vengeance and hatred.
-> 
-> ***Morale.*** In a fight, Vladimir would gladly take up arms against any person that insulted, disobeyed, or threatened him.
-> 
-> ***Relationships.*** Vladimir is the commander of the Order of the Silver Dragon, the source of the other revenants' undeath (through the oath they swore him), and the husband of Sir Godfrey Gwilym (whose relationship to him Vladimir has forgotten).
+> _**Отношения.**_ Владимир — командир Ордена Серебряного Дракона, источник нежизни остальных ревенантов (через клятву, которую они ему принесли), и муж сэра Годфри Гвилима (чьи отношения с ним Владимир забыл)
 
 Vladimir aims to interrogate the players sufficiently to confirm their purpose and uncover any inconsistencies or holes in their story. Ultimately, the players can convince Vladimir that they are neither thieves nor assassins with a successful DC 10 Charisma (Persuasion) check or DC 14 Charisma (Deception) check, automatically succeeding on a Charisma (Persuasion) check if they truthfully inform Vladimir that they are investigating the stirrings of Argynvost’s spirit. On a failure, Vladimir warns them that they have one opportunity to flee the mansion before he slays them. If the players fail to plead their case or depart, Vladimir attacks.
 
