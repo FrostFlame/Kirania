@@ -1262,14 +1262,12 @@ Q53
 >
 > ***«Не воры и не убийцы — и всё же вы здесь»***. Он сужает глаза, и клинок его двуручного меча опасно блестит. ***«Скажите же, зачем живые пришли тревожить мёртвых»***
 
+Если спросить, Владимир может поделиться следующей информацией:
 
-
-If asked, Vladimir can share the following information:
-
-* His name is Vladimir Horngaard. In life, he was the commander of the Order of the Silver Dragon, the “valiant order" to which he devoted his life. He perished defending this valley from evil over four centuries ago; because of his failure, he is forever doomed.
-* There is no monster Vladimir hates more than Strahd von Zarovich, an invader and tyrant who slew Argynvost and destroyed the Order of the Silver Dragon.
-* Vladimir has forbidden his knights from killing Strahd or aiding his defeat because he believes Strahd must suffer eternally for his sins in a hell of his own creation, from which Strahd can never escape. “He sacrificed everything for his empire—faith, love, and youth," Vladimir growls. “Now, everything he ever wanted and everything he ever won is locked away beyond the mists, leaving him trapped in this land of ghosts." (Vladimir doesn’t know who or what the Dark Powers are, but believes that “dark powers" far greater than Strahd have seen fit to punish him for his crimes—a sentence that Vladimir is proud to uphold.)
-* Because Strahd, a conqueror, craves adversaries to overcome, Vladimir has also forbidden his knights from slaying Strahd’s minions and creatures, a decision he believes will drive Strahd mad with boredom and despair. (If challenged with the suffering of the Barovian people, Vladimir snarls:  “I would let a thousand nations burn if Strahd von Zarovich would choke on the ashes.")
+* Его зовут Владимир Хорнгаард. При жизни он был командиром Ордена Серебряного Дракона, ***«доблестного ордена»***, которому посвятил свою жизнь. Он погиб, защищая эту долину от зла более четырёх веков назад. Из-за своего провала он навеки обречён
+* Нет монстра, которого Владимир ненавидит больше, чем Страда вон Заровича — захватчика и тирана, что убил Аргинвоста и уничтожил Орден Серебряного Дракона
+* Владимир запретил своим рыцарям убивать Страда или помогать его поражению, ибо верит, что Страд должен страдать вечно за свои грехи в аду, созданном им самим, из которого Страд никогда не сможет вырваться. ***«Он пожертвовал всем ради своей империи — верой, любовью и молодостью*** — рычит Владимир — ***Теперь всё, чего он когда-либо хотел и что когда-либо завоевал, заперто за туманами, оставляя его в ловушке в этой земле призраков»***. (Владимир не знает, кто или что такое Тёмные Силы, но верит, что «тёмные силы», гораздо более могущественные, чем Страд, сочли нужным покарать его за преступления — приговор, который Владимир гордо поддерживает)
+* Поскольку Страд, завоеватель, жаждет противников, которых можно одолеть, Владимир также запретил своим рыцарям убивать прислужников и созданий Страда — решение, которое, как он верит, сведёт Страда с ума от скуки и отчаяния. (Если спросить о страданиях баровского народа, Владимир рычит: ***«Я позволил бы сгореть тысяче народов, если бы Страд вон Зарович подавился пеплом»***)
 
 > [!abstract]+ **Vladimir & Godfrey**
 > Vladimir can’t remember the love he shared with Sir Godfrey Gwilym in life, and angrily denies any insinuations otherwise. If confronted with the rings from [[#Wine Storage]] or the portrait from [[#Vladimir’s Bedroom]], Vladimir is obviously disturbed and thrown off balance. However, he insists that such things prove nothing, and that the players mock him and the Order with their lies. “There is no room for love in the war we fight," he snarls. “We are knights, born only to die in the battle against evil. This is how it has always been, and how it will always be."
