@@ -1110,7 +1110,7 @@ Q32
 >[!read]
 > Когда старая деревянная дверь со скрипом открывается, серый свет заливает тёмную площадку — и мерцающая эфирная стрела вонзается в каменный пол перед вами. Ваш взгляд прослеживает её траекторию вверх и ловит проблеск призрачной фигуры в окне верхней башни — прежде чем та пригибается и исчезает из виду
 
-Башня — одна из [[#Маяки башни|Q52. Маяков башни]]. Призрачная фигура — 1 из 2 **призрачных воинов**, что занимают башни
+Башня — одна из [[#Маяк башни|Q52. лестниц маяка башни]]. Призрачная фигура — 1 из 2 **призрачных воинов**, что занимают башни
 
 ### Дыра в крыше
 
@@ -1125,21 +1125,14 @@ Q44
 >[!read]
 > На крыше с видом на парапет восседает покрытая серебром горгулья в виде вирмлинга дракона
 
-Серебряная статуя вирмлинга дракона находится на 10 футов выше парапета, и на неё наложено заклинание ***Волшебные уста***. Когда персонаж проходит перед ним, заклинание активируется, и вирмлинг шепчет следующий короткий стих на Общем:
-
->[!read]
-> Когда дракон во сне витает
-> Внутри своей святой гробницы,
-> Его сиянье озаряет
-> Погрязшей в мгле земли границы
+Серебряная статуя вирмлинга дракона находится на 10 футов выше парапета
 
 ### Древняя баллиста
 
 Q45
 
 >[!read]
-> Древняя баллиста, сгнившая от времени и погоды,
-> оставившая позади сражения, стоит на крыше башни
+> Древняя баллиста, сгнившая от времени и погоды, оставившая позади сражения, стоит на крыше башни
 
 Баллиста разваливается, если ее тронуть
 
@@ -1148,9 +1141,11 @@ Q45
 Q46
 
 >[!read]
-> Усеянные обломки баллисты находятся на крыше перед лицевой частью особняка. По бокам от обломков стоят две каменные башни с коническими крышами и узкими дверями
+> Усеянные обломки баллисты находятся на крыше в лицевой части особняка. По бокам от обломков стоят две каменные башни с коническими крышами и узкими дверями
 
 Башни описаны в области [[#Бойницы башен|Q47]]
+
+Игрок, приближающийся к разрушенной баллисте или осматривающий её, замечает, что она, по-видимому, была нацелена на [[#Маяк башни|Q53. Маяк Аргинвостхольта]] до своего уничтожения. (Игрок, преуспевший в **проверке Восприятия Сл 15**, замечает, что каменная кладка башни, куда указывала разрушенная баллиста, сломана и раздавлена, словно изборождена огромным набором когтей)
 
 ### Бойницы башен
 
@@ -1177,49 +1172,69 @@ Q49
 >[!read]
 > Парапет сужается до 10 футов в ширину и оканчивается крепкой деревянной дверью в стене восточной башни
 
-Дверь перегорожена изнутри. Призрачные воины в бойницах башни (область [[#Маяки башни|Q52]]) совершают дальнобойные атаки против персонажей, пытающихся пробиться к башне. Эти призрачные защитники обладают [[ДМовские заметки#Укрытие на 3/4|укрытием на 3/4]], прячась за бойницами
+Дверь перегорожена изнутри. Призрачные воины в бойницах башни (область [[#Маяк башни|Q52]]) совершают дальнобойные атаки против персонажей, пытающихся пробиться к башне. Эти призрачные защитники обладают [[ДМовские заметки#Укрытие на 3/4|укрытием на 3/4]], прячась за бойницами
 
-### Маяки башни
+Если игроки, все носящие одежды или снаряжение с сигилом Ордена Серебряного Дракона, называют себя членами или солдатами Ордена и преуспевают в **проверке Обмана Сл 11**, **2 призрачных воина** в [[#Маяк башни|Q52. Башенных Маяках]] требуют, чтобы игроки назвали пароль командира Хорнгаарда, прежде чем позволить им приблизиться к [[#Дверь башни маяка|Q49. Двери Башни Маяка]]
+
+Если игроки не называют пароль (***«Отныне и до конца дней»***), или если кто-либо из видимых игроков не носит одежды или снаряжения с сигилом Ордена, призрачные воины атакуют игроков, совершая атаки ***призрачным длинным луком*** по любому живому персонажу в пределах их линии видимости. (У **призрачных воинов** Ловкость 16 (+3), и их атаки ***призрачным длинным луком*** имеют **+5** к попаданию и наносят **7 (1к8 + 3) силового урона** при попадании). Персонаж может укрыться от их линии видимости, спрятавшись за центральной крышей особняка, башнями, содержащими [[#Восточная лестница|Q31. Восточные Лестницы]], [[#Бойницы башен|Q47. бойницы башен]]
+
+### Маяк, нижний лестничный пролёт
+
+Q50
+
+>[!read]
+> Шаткая деревянная платформа с лестницей прикреплена к стенам этой башни. Лестница ведёт вверх к другой платформе двадцатью 20 выше, а пол часовни находится в 60 футах вниз
+
+Платформа и лестница скрипят и шатаются под ногами, но ходить по ним безопасно
+
+Если какие-либо персонажи успешно входят в башню, **призрачные воины** покидают бойница башен и вступают в бой с персонажами на лестнице, соединяющей Q50. Маяк, Нижняя Площадка и Q51. Маяк, Верхняя Площадка. При этом они получают следующую **дополнительную реакцию**, которую используют, чтобы заманить игроков на участок с ловушкой в Q51. Маяк, Верхняя Площадка:
+
+* ***Разворот.*** В ответ на то, что враг промахивается атакой по нему, призрачный воин перемещается на расстояние до 10 футов, не провоцируя атак
+
+Сражаясь в ближнем бою, призрачные воины кричат: ***«Прочь, солдаты Дьявола!»***, ***«Мы умрём с гордостью»*** и ***«Аргинвостхольт никогда не будет вашим»***
+
+### Маяк, верхний лестничный пролёт
+
+Q51
+
+>[!read]
+> Скрипящая лестница поднимается на деревянную площадку с тремя окнами, которые выходят на крышу особняка. К окнам примыкают 2 узкие деревянные двери
+
+Площадка скрипит и стонет под ногами, как в области [[#Маяк, нижний лестничный пролёт|Q50]], но здесь всё не так безопасно. 10-футовый участок, отмеченный T на карте, особенно слаб и разрушается под **25 кг** или более. Существо на этом участке площадки, когда она рушится, должно выполнить **спасбросок Ловкости Сл 15**, иначе упадёт на **20 футов** до площадки ниже (область [[#Маяк, нижний лестничный пролёт|Q50]]). Разрушение этого участка создаёт **10-футовый пролом** в площадке
+
+Двери ведут на крыши башен (область [[#Маяк башни|Q52]])
+
+### Маяк башни
 
 Q52
 
-
-The rooftop is largely as described in <span class="citation">Q43. Hole in Roof (p. 140)</span>, <span class="citation">Q44. Dragon Gargoyle (p. 141)</span>, <span class="citation">Q45. Ancient Ballista (p. 141)</span>, <span class="citation">Q46. Destroyed Ballista (p. 141)</span>, <span class="citation">Q47. Roof Turrets (p. 141)</span>, <span class="citation">Q48. Roof’s Edge (p. 141)</span>), and <span class="citation">Q49. Beacon Tower Door (p. 141)</span>. 
-
-However, the dragon gargoyle isn’t magical, and doesn’t whisper aloud when the players pass in front of it. In addition, a player who approaches or inspects <span class="citation">Q46. Destroyed Ballista (p. 141)</span> notices that it appears to have been pointed at <span class="citation">Q53. Beacon of Argynvostholt (p. 142)</span> before its destruction. (A player who succeeds on a DC 15 Wisdom (Perception) check notices that the tower stonework where the destroyed ballista is pointing is broken and crushed, as if gouged by an enormous set of claws.)
-
-If the players, while all are wearing garments or gear bearing the insignia of the Order of the Silver Dragon, identify themselves as members or soldiers of the Order and succeed on a DC 11 Charisma (Deception) check, the two **phantom warriors** in <span class="citation">Q52. Beacon Turrets (p. 141)</span> demand the players speak Commander Horngaard's password before allowing them to approach <span class="citation">Q49. Beacon Tower Door (p. 141)</span>. 
-
-If the players fail to speak the password ("From this until the end of days"), or if any of the visible players aren't wearing garments or gear bearing the Order's insignia, the phantom warriors attack the players on sight, making ***spectral longbow*** attacks against any living character within their line of sight. (The **phantom warriors** have 16 (+3) Dexterity, and their ***spectral longbow*** attacks have +5 to hit and deal 7 (1d8 + 3) force damage on a hit.) A character can escape their line of sight by taking cover behind the mansion’s central roof, the turrets containing <span class="citation">Q31. East Staircases (p. 138)</span>, <span class="citation">Q47. Roof Turrets (p. 141)</span>.
-
-The interior of the beacon’s tower is largely as described in <span class="citation">Q50. Beacon, Lower Landing (p. 141)</span>, <span class="citation">Q51. Beacon, Upper Landing (p. 141)</span>, and <span class="citation">Q52. Beacon Turrets (p. 141)</span>, except for the changes to the **phantom warriors** described above. 
-
-In addition, if any characters successfully enter the tower, the **phantom warriors** exit the beacon turrets and engage the characters on the stairs connecting  <span class="citation">Q50. Beacon, Lower Landing (p. 141)</span> and <span class="citation">Q51. Beacon, Upper Landing (p. 141)</span>. When they do, they gain the following additional reaction, which they use in an effort to lure the players onto the trapped landing on <span class="citation">Q51. Beacon, Upper Landing (p. 141)</span>:
-
-* ***Pivot.*** In response to an enemy missing an attack against it, the phantom warrior moves up to 10 feet away without triggering opportunity attacks.
-
-As they fight in melee, the phantom warriors shout: “Begone, soldiers of the Devil!", “We will die proudly," and “Argynvostholt will never be yours."
+>[!read]
+> К крыше башни примыкает каменная зубчатая стена. Спиральная лестница спускается на нижний уровень
 
 ## M7b. Маяк
 
 Q53
 
-This area is largely as described in <span class="citation">Q53. Beacon of Argynvostholt (p. 142)</span>. However, remove the sentence describing the ravens from the area’s description. (No ravens roost here.) Instead, add the following text to the end of the area’s description:
+>[!read]
+> Деревянные лестницы поднимаются на вершину башни, которая имеет каменный пол и 30-футовую покатую крышу. 10 футов высотой, 5 футов шириной арочные окна равномерно расположены вокруг стен. Каждое окно состоит из свинцовой решётки, оснащённой небольшими панелями из прозрачного стекла. Небольшая, покрытая серебром горгулья в форме вирмлинга дракона, держащая потускневшую жаровню в своих когтях, сидит на корточках на полу прямо у площадки лестницы, её крылья плотно прижаты к себе. Невдалеке рыцарь в старых, проржавевших доспехах стоит у западного окна, глядя на затянутый туманом пейзаж далеко внизу. Клинок высокого, сверкающего двуручного меча покоится на земле рядом с ним, а одна из проржавевших железных перчаток рыцаря лежит на его рукояти
 
-<div class="description">
-<p>A small, silver-plated gargoyle, shaped like a dragon wyrmling and holding a tarnished brazier in its claws, crouches on the floor just beside the staircase landing, its wings curled tightly toward itself. Not far away, a knight in old, rusted armor stands by the western window, looking out across the misted landscape far beyond. The blade of a tall, gleaming greatsword rests on the ground beside him, with one of the knight’s rusted iron gauntlets resting upon its hilt.</p>
-</div>
+Горгулья вдвое меньше [[#Гаргулья в виде дракона|Q44. Драконьей Горгульи]]. Рыцарь — это Владимир Хорнгаард, описанный в Q36. Приёмном Зале Дракона (стр. 138).
 
-The gargoyle is half the size of <span class="citation">Q44. Dragon Gargoyle (p. 141)</span>. The knight is Vladimir Horngaard, who is as described in <span class="citation">Q36. Dragon’s Audience Hall (p. 138)</span>.
-### Meeting Vladimir Horngaard
-The players must succeed on a DC 14 Dexterity (Stealth) check to ascend the staircase without alerting Vladimir to their presence. If the players don’t approach stealthily, fail their Dexterity (Stealth) check, approach the dragon gargoyle, or fought the **phantom warriors** in the turrets below, Vladimir is alerted. Read:
+Если персонажи смотрят в окна, можно использовать следующий текст для описания того, что они видят на расстоянии
 
-<div class="description">
-<p>The gauntleted hand tightens its grip around the greatsword’s hilt, and the knight’s deep, rasping voice pierces the silence. "Who goes there?" it commands. “Be warned—if you are thieves or assassins, know that you shall soon join your quarries in death."</p>
-</div>
+>[!read]
+> К северу и востоку лежит туманная долина с тёмными лесами, городок и одинокая ветряная мельница. К югу река течёт через туманное болото. К западу, между скалистыми холмами, вы видите аббатство, расположенное на заснеженном горном склоне за длинным отрезком сосен в тумане
+
+Городок — это Валлаки. Ветряная мельница — это Старая Костедробилка. Аббатство — это аббатство Святой Марковии в Крезке
+
+### Встреча с Владимиром Хорнгаардом
+
+Игроки должны преуспеть в **проверке Скрытности Сл 14**, чтобы подняться по лестнице, не оповестив Владимира о своём присутствии. Если игроки не приближаются скрытно, проваливают свою проверку Скрытности, приближаются к драконьей горгулье или сражались с **призрачными воинами** в турелях ниже, Владимир встревожен. Прочитайте:
+
+>[!read]
+> Рука в перчатке крепче сжимает рукоять двуручного меча, и глубокий, хриплый голос рыцаря прорезает тишину. ***«Кто идёт?»*** — требует он. ***«Предупреждаю: если вы воры или убийцы, знайте, что вы вскоре присоединитесь к своим жертвам в смерти»***
 
 ![[Vladimir Horngaard.png]]
-<span class="credit">"Commander Vladimir Horngaard" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
 
 > [!profile]+ **Profile: Vladimir Horngaard**
 > **Roleplaying Information**
