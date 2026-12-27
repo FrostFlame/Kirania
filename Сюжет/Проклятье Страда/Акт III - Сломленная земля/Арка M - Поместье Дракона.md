@@ -1339,19 +1339,26 @@ Q53
 
 Когда Владимир умирает, он хрипит: ***«Вы выиграли эту битву, но вы никогда не избавитесь от меня навсегда. Вы можете бежать от меня, даже одолеть меня в бою, но вы не сможете пережить меня. Спите — и знайте, что мы встретимся снова»***
 
-### The Gargoyle’s Prophecy
-The dragon gargoyle’s brazier is freezing cold to the touch, and extinguishes any hot flame—magical or nonmagical—placed inside of it. However, if lit by Zorya’s breath weapon or one of the torches from [[#M4a. Cemetery|Argynvost’s mausoleum]], the brazier alights with a cold silver fire.
+### Предсказание гаргульи
 
-The players can summon an aspect of Argynvost’s spirit to briefly animate the gargoyle by lighting the brazier and reading aloud the oath of the Order of the Silver Dragon. If they do, read:
+Жаровня драконьей горгульи ледяная на ощупь и гасит любое горячее пламя — магическое или немагическое — помещённое в неё. Однако если её зажечь дыхательным оружием Зори или одним из факелов из [[#M4a. Кладбище|мавзолея Аргинвоста]], жаровня загорается холодным серебряным огнём
 
-<div class="description">
-<p>A silver ember flickers within the metal wyrmling’s eyes. One of its claws twitches, then another. A low rumbling sound, like distant thunder, emanates from deep within it, as its silver wings flex and spread wide, the light in its eyes intensifying to a radiant, silver glow.</p>
-<p>Its mouth moves, its whispering hiss seeming to echo in the enclosed space.</p>
-</div>
+Игроки могут призвать аспект духа Аргинвоста, чтобы ненадолго оживить горгулью, зажечь жаровню и прочитать вслух клятву Ордена Серебряного Дракона. Если они это делают, прочитайте:
 
-The gargoyle then whispers the short verse described in <span class="citation">Q44. Dragon Gargoyle (p. 141)</span>.
+>[!read]
+> Серебряный уголёк мерцает в глазах металлического вирмлинга. Один из его когтей подёргивается, затем другой. Низкий рокочущий звук, словно далёкий гром, исходит из его глубины, пока его серебряные крылья сгибаются и широко расправляются, а свет в его глазах усиливается до лучезарного, серебряного сияния
+>
+> Его пасть шевелится, и шипящий шёпот, кажется, звучит эхом в замкнутом пространстве
 
-***Milestone.*** Receiving Argynvost’s quest completes a story milestone. When the players obtain the gargoyle’s prophecy, award each player 2,500 XP.
+Горгулья затем шепчет короткий стих
 
-> [!info]+ **Returning the Skull**
-> The players can return Argynvost's skull to his crypt in [[Arc Q - A Shining Beacon]], which takes place in the immediate aftermath of [[Arc P - Ravenloft Heist]].
+>[!read]
+> Когда дракон во сне витает
+> Внутри своей святой гробницы,
+> Его сиянье озаряет
+> Погрязшей в мгле земли границы
+
+***Веха.*** Получение задания Аргинвоста завершает сюжетную веху. Когда игроки получают пророчество горгульи, выдайте каждому игроку 2 500 ОП
+
+> [!info]+ **Возвращение черепа**
+> Игроки могут вернуть череп Аргинвоста в его склеп в [[Арка Q - Сияющий Маяк|Арке Q - Сияющий Маяк]], которая происходит сразу после [[Арка P - Ограбление Рэйвенлофта|Арки P - Ограбление Рэйвенлофта]]
