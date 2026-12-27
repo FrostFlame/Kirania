@@ -1253,14 +1253,16 @@ Q53
 > 
 > _**Отношения.**_ Владимир — командир Ордена Серебряного Дракона, источник нежизни остальных ревенантов (через клятву, которую они ему принесли), и муж сэра Годфри Гвилима (чьи отношения с ним Владимир забыл)
 
-Vladimir aims to interrogate the players sufficiently to confirm their purpose and uncover any inconsistencies or holes in their story. Ultimately, the players can convince Vladimir that they are neither thieves nor assassins with a successful DC 10 Charisma (Persuasion) check or DC 14 Charisma (Deception) check, automatically succeeding on a Charisma (Persuasion) check if they truthfully inform Vladimir that they are investigating the stirrings of Argynvost’s spirit. On a failure, Vladimir warns them that they have one opportunity to flee the mansion before he slays them. If the players fail to plead their case or depart, Vladimir attacks.
+Владимир намерен допросить игроков достаточно, чтобы подтвердить их цель и раскрыть любые несоответствия или пробелы в их истории. В конечном счёте игроки могут убедить Владимира, что они не воры и не убийцы, успешной **проверкой Убеждения Сл 10** или **Обмана Сл 14**, **автоматически преуспевая в проверке Убеждения**, если они правдиво сообщат Владимиру, что расследуют шевеление духа Аргинвоста. При **провале** Владимир предупреждает их, что у них есть 1 возможность бежать из особняка, прежде чем он убьёт их. Если игроки не оправдаются или не уйдут, Владимир нападает
 
-If the players convince Vladimir that they are neither thieves nor assassins, Vladimir turns to face them. Read:
+Если игроки убеждают Владимира, что они не воры и не убийцы, Владимир поворачивается к ним лицом. Прочитайте:
 
-<div class="description">
-<p>The terrible sound of scraping metal fills the air, and the knight turns to face you, revealing a pale-skinned corpse with burning red eyes in a sunken, skeletal face.</p>
-<p>"Neither thieves nor assassins—and yet, you are here." He narrows his eyes, and the blade of his greatsword glints dangerously. “Tell me, then, why the living have come to disturb the dead."
-</div>
+>[!read]
+> Ужасный звук скрежета металла наполняет воздух, и рыцарь поворачивается к вам лицом, открывая бледную кожу трупа с горящими красными глазами на впалом, скелетном лице
+>
+> ***«Не воры и не убийцы — и всё же вы здесь»***. Он сужает глаза, и клинок его двуручного меча опасно блестит. ***«Скажите же, зачем живые пришли тревожить мёртвых»***
+
+
 
 If asked, Vladimir can share the following information:
 
