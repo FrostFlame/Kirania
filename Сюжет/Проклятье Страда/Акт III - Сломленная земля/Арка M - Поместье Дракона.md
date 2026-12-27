@@ -1279,28 +1279,29 @@ Q53
 
 Если игроки рассказывают убедительную историю, не связанную с сэром Годфри или Аргинвостом, и преуспевают в **проверке Обмана Сл 14**, Владимир велит игрокам уйти, как только они удовлетворят своё любопытство. Затем он спускается по лестнице, чтобы вернуться в [[#M6b. Обрушившийся потолок и Зал совещаний|Q36. Приёмный Зал Дракона]]
 
-### Vladimir’s Anger
-If the players inform Vladimir that they came to Argynvostholt at Sir Godfrey’s invitation or have otherwise spoken with Sir Godfrey, he asks quietly whether they “seek to join that traitor in his accursed crusade against the lord of Castle Ravenloft." The players can convince Vladimir that they are no enemies of Strahd with a successful DC 14 Charisma (Deception) check. On a failure, or if the players confess to seeking Strahd’s destruction, read:
+### Гнев Владимира
 
-<div class="description">
-<p>The knight’s face curls into a terrible snarl, and the greatsword’s sharpened edge grinds against the broken stone floor. The temperature in the room seems to plummet, even as his red eyes burn with a haunting intensity.</p>
-<p>"Perhaps you have encountered the vampire Strahd von Zarovich," he rasps. “Now, you look upon his jailer. If you seek to end his torment, then I shall strike you down—unless you swear an oath to me, upon this cursed blade, to cast aside this foolish mission."</p>
-</div>
+Если игроки сообщают Владимиру, что пришли в Аргинвостхольт по приглашению сэра Годфри или иным образом говорили с сэром Годфри, он тихо спрашивает, не ***«желают ли они присоединиться к тому предателю в его проклятом крестовом походе против владыки замка Рэйвенлофт»***. Игроки могут убедить Владимира, что они не враги Страда, успешной **проверкой Обмана Сл 14**. При **провале** или если игроки признаются в стремлении уничтожить Страда, прочитайте:
 
-Once he believes the players seek Strahd’s destruction, Vladimir won’t allow them to leave peacefully unless each of them swears an oath upon his sword to raise no hand against Strahd von Zarovich. A character who does so is subject to the effects of Vladimir’s ***oathbind*** feature (see below).
+>[!read]
+> Лицо рыцаря скручивается в ужасный оскал, и заострённый край двуручного меча скрежещет по сломанному каменному полу. Температура в комнате, кажется, резко падает, даже пока его красные глаза горят неотступной интенсивностью
+>
+> ***«Возможно, вы встречали вампира Страда вон Заровича*** — хрипит он — ***Теперь же вы смотрите на его тюремщика. Если вы ищете способ положить конец его мучениям, то я сражу вас — если только вы не поклянётесь мне на этом проклятом клинке отбросить эту глупую затею»***
 
-If any of the players refuse to swear Vladimir’s oath, read:
+Как только Владимир уверуется, что игроки ищут уничтожения Страда, он не позволит им уйти с миром, если каждый из них не поклянётся на его мече не поднимать руку на Страда вон Заровича. Персонаж, сделавший это, подвергается эффектам особенности Владимира ***Связывание клятвой***
 
-<div class="description">
-<p>The undead knight raises his greatsword into the air and clasps it with both hands, the mighty blade glinting wickedly in the dim light. You see now that the hilt is sculpted to resemble silver dragon wings, its pommel shaped like a silver dragon’s head clutching a black opal between its teeth. Long, thin shadows emerge from the opal to entwine the blade, each shadow lined with the silhouettes of razor-sharp spikes.</p>
-<p>"If I cannot convince you to obey," he rasps, “then I shall compel you instead."</p>
-</div>
+Если кто-либо из игроков отказывается принести клятву Владимира, прочитайте:
 
-> [!info]+ **Oathbound**
-> If Vladimir uses his ***oathbind*** feature to subject a players to the effects of a *geas*, he whispers the following binding command: “You shall raise no hand against Strahd von Zarovich for as long as you live."
+>[!read]
+> Неживой рыцарь поднимает свой двуручный меч в воздух и сжимает его обеими руками, могучий клинок зловеще блестит в тусклом свете. Теперь вы видите, что рукоять вылеплена в форме серебряных драконьих крыльев, а её навершие имеет вид серебряной драконьей головы, сжимающей чёрный опал между зубов. Длинные, тонкие тени выходят из опала, чтобы обвить клинок, каждая тень окаймлена силуэтами острых как бритва шипов
+>
+> ***«Если я не могу убедить вас повиноваться***, — хрипит он — ***тогда я принужу вас силой»***
 
-> [!info]+ **Room Dimensions**
-> When preparing to run the fight with Vladimir, remember that each square on Argynvostholt’s grid is 10 feet across, and that <span class="citation">Q53. Beacon of Argynvostholt (p. 142)</span> is a full 30 feet across.
+> [!info]+ **Связывание клятвой**
+> Если Владимир использует свою особенность ***связывание клятвой***, чтобы подвергнуть игрока эффектам ***Обета***, он шепчет следующую связывающую команду: ***«Ты не поднимешь руку на Страда вон Заровича, пока жив»***
+
+> [!info]+ **Размеры комнаты**
+> Готовясь вести бой с Владимиром, помните, что каждая клетка на сетке Аргинвостхольта имеет сторону 10 футов, а Q53. Маяк Аргинвостхольта имеет полные **30 футов** в поперечнике
 
 > [!combat]- **Combat - The Commander**  
 > **Combat Level**: Bruising (first phase), Bruising (second phase)
@@ -1317,8 +1318,8 @@ If any of the players refuse to swear Vladimir’s oath, read:
 > | 4 | Reduce Vladimir’s hit points in each phase to 198. Reduce his Greatsword to a +1 greatsword (+11 to hit, 2d6+6 slashing damage), reduce the damage of his ***Conjure Phantoms*** to 1d8+2, reduce his ***Reaving Sweep*** to 7d4 slashing damage, reduce his ***Umbral Snare*** to 2d12 piercing initially and 1d12 piercing when attempting to escape the grapple. In his second phase, reduce his Greatsword to a +1 (+11 to hit, 2d6+6 slashing damage) and 1d4 additional piercing damage, reduce his ***Black Flames*** to 1d12 fire damage and 1d6 necrotic damage, reduce his ***Gravepyre*** to 2d8 fire and 2d8 necrotic damage, reduce his ***Destructive Wave*** to 2d8 thunder and 2d8 necrotic damage, and reduce his ***Vengeful Rush***’s initial damage to 1d12. |
 > | 6 | Increase Vladimir’s hit points in each phase to 258. Increase his Greatsword to a +3 greatsword (+13 to hit, 2d6+8 slashing damage), increase the damage of his ***Conjure Phantoms*** to 1d10+3, increase his ***Reaving Sweep*** to 4d10 slashing damage, increase his ***Umbral Snare*** to 6d4 piercing initially and 3d4 piercing when attempting to escape the grapple. In his second phase, increase his Greatsword to a +3 (+13 to hit, 2d6+8 slashing damage) and 1d6 additional piercing damage, increase his ***Black Flames*** to 3d4 fire damage and 1d6 necrotic damage, increase his Gravepyre to ***2d10*** fire and 2d10 necrotic damage, increase his ***Destructive Wave*** to 2d10 thunder and 2d10 necrotic damage, and increase his ***Vengeful Rush***’s initial damage to 3d4. |
 
-> [!abstract]+ **The Players Flee**
-> If any players attempt to flee down the stairs, Vladimir leaps from the beacon’s western window and lands on the rooftop beside <span class="citation">Q49. Beacon Tower Door (p. 141)</span> to block their escape.
+> [!abstract]+ **Игроки сбегают**
+> Если кто-либо из игроков пытается бежать вниз по лестнице, Владимир прыгает из западного окна маяка и приземляется на крышу рядом с Q49. Дверью Башни Маяка, чтобы преградить им путь к отступлению
 
 <div class="statblock">
 <h2>Vladimir Horngaard, Vengeful Revenant</h2>
