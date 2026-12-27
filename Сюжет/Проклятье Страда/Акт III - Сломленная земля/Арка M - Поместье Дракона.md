@@ -1236,8 +1236,8 @@ Q53
 
 ![[Vladimir Horngaard.png]]
 
-> [!profile]+ **Profile: Vladimir Horngaard**
-> **Roleplaying Information**
+> [!profile]+ **Профиль: Владимир Хорнгаард**
+> **Информация для отыгрыша**
 > ***Resonance.*** Vladimir should inspire unease and discomfort with his suspicion and paranoia, (restrained) anger with his apathy for the plight of the Barovian people, and pity for the ways in which his rage and pain have blinded him.
 > 
 > ***Emotions.*** Vladimir most often feels suspicious, enraged, irritated, placid, stoic, or apathetic.
