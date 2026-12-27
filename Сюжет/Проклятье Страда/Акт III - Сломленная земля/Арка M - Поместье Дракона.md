@@ -1321,26 +1321,24 @@ Q53
 > [!abstract]+ **Игроки сбегают**
 > Если кто-либо из игроков пытается бежать вниз по лестнице, Владимир прыгает из западного окна маяка и приземляется на крышу рядом с Q49. Дверью Башни Маяка, чтобы преградить им путь к отступлению
 
+Находясь во второй форме, Владимир пытается использовать свою ***реакцию Мстительный натиск***, чтобы толкнуть игроков в стены зала или через окна либо перила зала. Если Владимир пытается вытолкнуть игрока из окна или через перила, этот игрок совершает **спасбросок Силы Сл 18**, иначе вытолкнут за край. Затем на этого игрока действует 1 из следующих эффектов:
 
-While in his second form, Vladimir attempts to use his ***vengeful rush*** reaction to push players against the chamber’s walls or through the chamber’s windows or railings. If Vladimir attempts to push a player out of a window or over a railing, that player must succeed on an additional DC 18 Strength saving throw or be pushed over the edge. That player is then subject to one of the following effects:
-
-* If the player was pushed out of a window, they take 2 (1d4) slashing damage from jagged glass shards and must succeed on a DC 10 Dexterity saving throw. On a success, they catch themselves on a stone outcropping 10 feet below the window. On a failure, they fall to the ground or rooftop below, depending on their location.
-* If the player was pushed over a railing, they take any fall damage as normal, then must succeed on a DC 10 Dexterity saving throw. On a failure, they then fall to the bottom of the stairs, landing prone on <span class="citation">Q51. Beacon, Upper Landing (p. 141)</span> and taking 1d6 bludgeoning damage for each 10 feet of stairs fallen.
+* Если игрока **вытолкнули из окна**, он получает **2 (1к4) рубящего урона** от зазубренных осколков стекла и должен преуспеть в **спасброске Ловкости Сл 10**. При **успехе** он цепляется за каменный выступ в **10 футах** под окном. При **провале** он падает на землю или крышу внизу, в зависимости от своего местоположения
+* Если игрока **вытолкнули через перила**, он получает урон от падения как обычно, затем должен преуспеть в **спасброске Ловкости Сл 10**. При **провале** он затем падает к подножию лестницы, приземляясь ничком на [[#Маяк, верхний лестничный пролёт|Q51. Верхней Площадке]] и получая **1к6 дробящего урона за каждые 10 футов лестницы**, с которой упал
 
 > [!warning]+ **Failing Forward**
-> The fight with Vladimir will likely end in a TPK if the players have not yet reached 6th level or recruited Ezmerelda d’Avenir in [[Arc K - The Fallen Abbey]]. As such, make sure to use Vladimir’s ***oathbind*** ability to “double-tap" dying players whenever possible, stabilizing them and ensuring that a TPK does not cause the end of the campaign.
-> 
-> If Vladimir defeats the players, he strips them of their weapons and leaves their unconscious bodies on the Old Svalich Road by the path to Argynvostholt. He then buries their weapons in one of the open graves in <span class="citation">Q15. Cemetery (p. 134)</span> and returns to the throne in <span class="citation">Q36. Dragon’s Audience Hall</span>. 
-> 
-> The players can learn that their weapons have been buried in the cemetery by asking Sir Godfrey, and can locate the particular grave with a DC 5 Intelligence (Investigation) check, or by digging up all of the graves in the cemetery. Sir Godfrey apologizes deeply for Vladimir's violence, but shares that Vladimir has recently returned to his audience hall, clearing the way should the players wish to continue exploring the upper reaches of the manor.
-> 
-> Once he returns to the audience hall after successfully ***oathbinding*** the players, Vladimir doesn’t attack them again until after they retrieve Argynvost's skull in [[Arc P - Ravenloft Heist]].
+> Бой с Владимиром, вероятно, закончится полной гибелью группы, если игроки ещё не достигли 6-го уровня или не завербовали Эсмеральду д'Авенир в [[Арка K - Павшее Аббатство|Арке K - Павшее Аббатство]]. Поэтому обязательно используйте умение Владимира ***связывание клятвой***, чтобы «добивать» умирающих игроков, когда это возможно, стабилизируя их и гарантируя, что полная гибель группы не приведёт к концу кампании
+>
+> Если Владимир побеждает игроков, он снимает с них оружие и оставляет их бессознательные тела на Старой Сваличской дороге у тропы к Аргинвостхольту. Затем он закапывает их оружие в одной из открытых могил в [[#M4a. Кладбище|Q15. Кладбище]] и возвращается к трону в [[#M6b. Обрушившийся потолок и Зал совещаний|Q36. Приёмном Зале Дракона]]
+>
+> Игроки могут узнать, что их оружие закопано на кладбище, спросив сэра Годфри, и могут найти конкретную могилу **проверкой Расследования Сл 5** или раскопав все могилы на кладбище. Сэр Годфри глубоко извиняется за насилие Владимира, но делится, что Владимир недавно вернулся в свой приёмный зал, расчистив путь, если игроки пожелают продолжить исследование верхних пределов особняка
+>
+> Как только он возвращается в приёмный зал после успешного ***связывания клятвой*** игроков, Владимир больше не атакует их, пока они не заберут череп Аргинвоста в [[Арка P - Ограбление Рэйвенлофта|Арке P - Ограбление Рэйвенлофта]]
 
-The first time Vladimir’s second form is reduced to 50 hit points or fewer, he snarls: “If you destroy this body, my spirit will find a new corpse to inhabit, and I will hunt you down."
+В первый раз, когда хиты второй формы Владимира опускаются до **50** или меньше, он рычит: ***«Если вы уничтожите это тело, мой дух найдёт новый труп, чтобы вселиться, и я буду преследовать вас»***
 
-When Vladimir dies, he rasps, “You have won this battle, but you shall never win forever. You can outrun me, even outfight me, but you cannot outlast me. Sleep—and know that we will meet again." 
+Когда Владимир умирает, он хрипит: ***«Вы выиграли эту битву, но вы никогда не избавитесь от меня навсегда. Вы можете бежать от меня, даже одолеть меня в бою, но вы не сможете пережить меня. Спите — и знайте, что мы встретимся снова»***
 
-As Vladimir dies, his features fade, leaving behind the unrecognizable corpse of an unremarkable Barovian. So too do his armor and *+2 greatsword* melt away, vanishing into mist.
 ### The Gargoyle’s Prophecy
 The dragon gargoyle’s brazier is freezing cold to the touch, and extinguishes any hot flame—magical or nonmagical—placed inside of it. However, if lit by Zorya’s breath weapon or one of the torches from [[#M4a. Cemetery|Argynvost’s mausoleum]], the brazier alights with a cold silver fire.
 
