@@ -14,17 +14,21 @@
 
 После экскурсии по замку и проверки способности игроков к насилию случайный удар молнии выводит из строя подъёмный мост замка, вынуждая игроков остаться в замке Рэйвенлофт на ночь посреди мощной бури. Однако после восхождения в свою комнату призрак Варушки, бывшей служанки замка Рэйвенлофт, уносит игроков в многослойный кошмар, вынуждая их противостоять кровавому прошлому замка Рэйвенлофт — или никогда не проснуться...
 
-# O1. The Invitation
-At dusk on the night immediately after the full moon, Strahd—using information gleaned from his spies and a location assessed from his *scrying* spell—sends Rahadin, his chamberlain, to deliver them a letter.
+# O1. Приглашение
 
-> [!info]+ **When Does the Invitation Arrive?**
-> Strahd sends the invitation on the night immediately after the full moon or as described in [[Arc D - St. Andral's Feast#D6a. The Invitation|Arc D - St. Andral's Feast]], whichever happens first.
+На закате в ночь сразу после полнолуния Страд — используя сведения, добытые его шпионами, и местоположение, определённое его заклинанием ***Ясновидение*** — посылает Рахадина, своего камергера, доставить им письмо
 
-Rahadin, riding his _phantom steed_—an ash-gray horse with dull, shadowed eyes—makes the journey to Vallaki in a little over an hour. Whether Lady Wachter or the Baron rules in Vallaki, the guards at the gates are too terrified to bar entry to Strahd’s chamberlain and herald. 
+> [!info]+ **Когда прибывает приглашение?**
+> Страд посылает приглашение в ночь сразу после полнолуния или как описано в [[Арка D - Пир Святого Андрала#D6a. Приглашение|Арке D - Пир Святого Андрала]], в зависимости от того, что произойдёт раньше
 
-Rahadin then makes his way to the players’ current location before dismounting from his horse and entering. If the players are in the Blue Water Inn, the entire taproom falls silent upon his entrance.
+Рахадин, едущий на своём *призрачном скакуне* — пепельно-сером коне с тусклыми, теневыми глазами, — добирается до Валлаки чуть более чем за час. Правит ли в Валлаки леди Вахтер или барон, стража у ворот слишком напугана, чтобы преградить вход камергеру и герольду Страда
 
-When the players first see Rahadin, read:
+Затем Рахадин направляется к текущему местоположению игроков, прежде чем спешиться с коня и войти. Если игроки находятся в таверне «Синяя Вода», вся зала мгновенно затихает при его появлении
+
+Когда игроки впервые видят Рахадина, прочитайте:
+
+>[!read]
+> 
 
 <div class="description">
 <p>You see a tall, lithe man of dusky complexion, with long, black hair that falls past his neck. A light cloak is draped across his shoulders, its edge rimmed with thick, white fur, and gloves of supple black leather cover his hands. A deep blue tunic trimmed with bronze is visible beneath a layer of tough, yet flexible leather armor, and a curved saber hangs from a sheath at his belt, with a pair of scimitars strapped to his back above it.</p>
