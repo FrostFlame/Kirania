@@ -28,19 +28,22 @@
 Когда игроки впервые видят Рахадина, прочитайте:
 
 >[!read]
-> 
+> Вы видите высокого, стройного мужчину со смуглой кожей и длинными чёрными волосами, спадающими ниже шеи. Лёгкий плащ накинут на его плечи, его край оторочен густым белым мехом, а руки покрыты перчатками из мягкой чёрной кожи. Тёмно-синяя туника с бронзовой отделкой видна под слоем прочного, но гибкого кожаного доспеха, а изогнутая сабля висит в ножнах у его пояса, с парой скимитаров, пристёгнутых к спине над ней
+>
+> Его уши резко заостряются вверх до эльфийских кончиков, а тёмные карие глаза хранят тихую осведомлённость и небрежный, почти хищный взгляд, медленно скользящий по окружению. Длинный, зловещий шрам пересекает его лоб прямо над тем местом, где морщины начали отмечать его лицо, а губы стянуты в тонкую, вечную хмурость
 
-<div class="description">
-<p>You see a tall, lithe man of dusky complexion, with long, black hair that falls past his neck. A light cloak is draped across his shoulders, its edge rimmed with thick, white fur, and gloves of supple black leather cover his hands. A deep blue tunic trimmed with bronze is visible beneath a layer of tough, yet flexible leather armor, and a curved saber hangs from a sheath at his belt, with a pair of scimitars strapped to his back above it.</p>
-<p>His ears taper sharply upward to elven points, and his dark, brown eyes bear a quiet awareness and a casual, almost predatory gaze as they shift slowly across his surroundings. A long, wicked scar cuts across his forehead, just above where lines have begun to mark his face with age, and his lips are pulled back into a thin, perpetual frown.</p>
-</div>
+Когда Рахадин приближается к игрокам (или наоборот), игроки могут слышать звуки его ***криков мёртвых***. Прочитайте:
 
-As Rahadin approaches the players (or vice—versa), the players can hear the sounds of his ***screams of the dead.*** Read:
+>[!read]
+> Всё начинается с глухого гула — покалывания на краю вашего сознания, словно шум океана о берег. Однако по мере приближения мужчины приглушённый звук становится всё более настойчивым, усиливаясь и наслаиваясь сам на себя, пока не разрешается из почти безобидного звука, похожего на волны, в поток криков
+>
+> Ваши уши наполняются какофонией тысячи голосов — умоляющих, страдающих, умирающих: психический натиск, что обрушивается на ваш разум со всех сторон, не оставляя места для мысли. Мужчина, однако, остаётся невозмутимым — казалось бы, не потревоженным симфонией криков, что его окружает
 
-<div class="description">
-<p>It begins with a dull roar—a prickle at the edge of your awareness, like the washing of the ocean against the shore. As the man grows closer, however, the muffled sound grows ever—more insistent, amplifying and building upon itself—until it resolves from a more innocuous sound, almost like waves, into a torrent of screams.</p>
-<p>Your ears fill with a cacophony of a thousand voices, pleading, suffering, dying: a psychic onslaught that crashes against your mind from every direction, leaving little room for thought. The man, however, remains unflinching—seemingly undisturbed by the symphony of screams that surrounds him.</p>
-</div>
+Игроки могут заметить, что любые другие баровцы в пределах 10 футов от Рахадина выглядят так же встревоженными. (Любые баровцы за пределами 10-футового радиуса не слышат криков) Когда Рахадин говорит, крики несколько приглушаются — достаточно, чтобы его и других можно было услышать — но приобретают заметный оттенок страха
+
+Рахадин приветствует игроков и сообщает им, что пришёл доставить им приглашение от своего «господина». Затем он достаёт конверт, запечатанный багровым воском и несущий герб Вон Заровичей: ворона с расправленными крыльями на высоком щите, обвитом знаменем и несущем изображение замка на его вершине
+
+Если конверт открыть, он гласит следующее, начиная со списка имён игроков и заполняя пропуск числом дней до ночи перед следующим новолунием. (Из-за сокращённого лунного календаря Баровии следующее новолуние наступает через семь дней после первого полнолуния игроков в Баровии)
 
 The players can notice that any other Barovians within ten feet of Rahadin appear to be similarly disturbed. (Any Barovians beyond the ten—foot radius can’t hear the screams.) When Rahadin speaks, the screams somewhat recede—enough to allow him and others to be heard—but gain a notable accent of fear.
 
