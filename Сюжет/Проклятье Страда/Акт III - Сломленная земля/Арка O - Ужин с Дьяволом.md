@@ -1,12 +1,19 @@
-_An adventure for five 6th-level characters._
+Приключение для 5 персонажей 6-го уровня
 
-In this arc, after receiving an invitation to dine with Strahd on Neyavr 14—the last night before the new moon—the players journey east to Castle Ravenloft. Along the way, they might re-encounter Arrigal, who directs them to locate a traitor in Strahd's court; Father Donavich and the **vampire spawn** Doru, who have journeyed to Vallaki to seek Doru's betrothed, Gertruda; and the skeletal rider, which can lead the players to a mysterious locket hidden away in the Svalich Woods.
+# Заготовки
 
-Upon reaching the castle crossroads, the players are met by Strahd's black carriage, which carries gifts and can escort them to the keep. At the castle, the players are met by Rahadin and Strahd's third favored bride, Anastrasya Karelova, as well as Strahd's additional vampiric consorts: Escher (Strahd's most recent consort) and Sasha Ivliskova (Strahd's eldest bride, and the traitor Arrigal referred to).
+- [ ] 
 
-As they partake in the festivities, the players must investigate Sasha's true loyalties while avoiding conflicts with Strahd's other brides. After dining with Strahd himself, the players have an opportunity to interrogate Sasha regarding the castle's secrets—and learn that Strahd will be away from Castle Ravenloft the very next night.
+# Введение
 
-Following a tour of the castle and a test of the players' capacity for violence, a freak lightning strike disables the castle drawbridge, forcing the players to stay in Castle Ravenloft overnight in the middle of a powerful storm. After ascending to their room, however, the ghost of Varushka, a former servant of Castle Ravenloft, spirits the players away to a multi-layered nightmare, forcing them to confront Castle Ravenloft's bloody past—or never wake again . . . 
+В этой арке, получив приглашение отужинать со Страдом 14 Ноября — в последнюю ночь перед новолунием — игроки отправляются на восток к замку Рэйвенлофт. По пути они могут снова встретить Арригала, который направляет их найти предателя при дворе Страда, отца Донавича и **порождение вампира** Дору, которые отправились в Валлаки в поисках невесты Дору, Гертруды, и скелетного всадника, который может привести игроков к таинственному медальону, спрятанному в Сваличском лесу
+
+Достигнув перекрёстка у замка, игроков встречает чёрная карета Страда, которая везёт дары и может доставить их к крепости. В замке игроков встречают Рахадин и третья любимая невеста Страда Анастрасья Карелова, а также дополнительные вампирские консорты Страда: Эшер (самый недавний консорт Страда) и Саша Ивлискова (старшая невеста Страда и предатель, о котором говорил Арригал)
+
+Пока они участвуют в празднестве, игроки должны расследовать истинную верность Саши, избегая конфликтов с другими невестами Страда. После ужина с самим Страдом у игроков появляется возможность допросить Сашу о тайнах замка — и узнать, что Страд будет отсутствовать в замке Рэйвенлофт уже на следующую ночь
+
+После экскурсии по замку и проверки способности игроков к насилию случайный удар молнии выводит из строя подъёмный мост замка, вынуждая игроков остаться в замке Рэйвенлофт на ночь посреди мощной бури. Однако после восхождения в свою комнату призрак Варушки, бывшей служанки замка Рэйвенлофт, уносит игроков в многослойный кошмар, вынуждая их противостоять кровавому прошлому замка Рэйвенлофт — или никогда не проснуться...
+
 # O1. The Invitation
 At dusk on the night immediately after the full moon, Strahd—using information gleaned from his spies and a location assessed from his *scrying* spell—sends Rahadin, his chamberlain, to deliver them a letter.
 
