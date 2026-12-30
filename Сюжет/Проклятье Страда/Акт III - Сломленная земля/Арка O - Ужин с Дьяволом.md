@@ -57,13 +57,15 @@
 > Ваш хозяин,  
 > Страд фон Зарович
 
-Rahadin declines to depart until the players have read Strahd’s invitation and confirmed their attendance. If the players accept Strahd’s invitation, Rahadin inclines his head and notes that he will expect them at Castle Ravenloft promptly at dusk on the noted date.
+Рахадин отказывается уходить, пока игроки не прочтут приглашение Страда и не подтвердят своё присутствие. Если игроки принимают приглашение Страда, Рахадин склоняет голову и замечает, что будет ожидать их в замке Рэйвенлофт ровно на закате в указанную дату
 
-If the players ask or appear to be concerned as to whether Strahd truly means not to harm them, Rahadin coldly notes that Strahd is lord of the land, and his word of safe passage to and from the dinner is binding on both others and himself. “He has promised you guestright," Rahadin notes, glaring. “Do not presume to spit upon his honor or authority."
+Если игроки спрашивают или выглядят обеспокоенными тем, действительно ли Страд не намерен причинить им вред, Рахадин холодно замечает, что Страд — владыка земли, и его слово о безопасном проходе туда и обратно на ужин обязательно как для других, так и для него самого. ***«Он обещал вам право гостя*** — замечает Рахадин, сверля взглядом — ***Не смейте плевать на его честь или власть»***
 
-If the players ask or appear to be concerned whether Ireena would be safe at the castle, Rahadin coldly notes that both the players and Ireena would be welcome guests and protected under guestright, so long as they have not committed any offense against Strahd personally—which, to Rahadin’s knowledge, neither Ireena nor the players have done. If the players appear doubtful, Rahadin notes coolly, “Had my master sought to take Lady Kolyana from you, he could have done so as it pleased him, without your permission. She is, of course, not obliged to attend—but I advise you not to question the strength of his word."
+Если игроки спрашивают или выглядят обеспокоенными тем, будет ли Ирина в безопасности в замке, Рахадин холодно замечает, что и игроки, и Ирина будут желанными гостями и защищены правом гостя, пока они не совершили никакого личного оскорбления против Страда — чего, по сведениям Рахадина, не сделали ни Ирина, ни игроки. Если игроки выглядят сомневающимися, Рахадин холодно замечает: ***«Если бы мой господин хотел забрать леди Коляну у вас, он мог бы сделать это, как ему угодно, без вашего позволения. Она, разумеется, не обязана присутствовать — но я советую вам не ставить под сомнение силу его слова»***
 
-If the players ask to delay their response, Rahadin coolly notes that his “master" expects an answer upon his return. 
+Если игроки просят отложить ответ, Рахадин холодно замечает, что его «господин» ожидает ответа по его возвращении
+
+
 
 If the players refuse Strahd’s invitation or continue to insist upon delaying their response, Rahadin quietly, without touching his scimitars or raising his voice above a whisper, asks them if they think it wise to insult the lord of Castle Ravenloft. “It is no threat, I assure you," he promises if challenged. “Consider it . . . cordial advice."
 
