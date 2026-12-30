@@ -2,7 +2,7 @@
 
 # Заготовки
 
-- [ ] 
+- [ ] Записка Арригала (от руки)
 
 # Введение
 
@@ -76,35 +76,35 @@
 >
 > Однако Эсмеральда замечает, что она *не* была приглашена на ужин и поэтому не может присутствовать открыто. Она готова, впрочем, предпринять свой собственный независимый курс действий, пока игроки ужинают со Страдом. По предложению игроков она может провести вечер, охраняя Ирину, тайно исследуя территорию замка на предмет альтернативных входов и возможных стражников (хотя она не войдёт в сам замок в одиночку) или предпринять какое-либо другое действие в интересах партии
 
-# O2. Arrigal’s Insight
-One day before the dinner is scheduled to take place, if the players rescued Arabelle in [[Arc E - The Missing Vistana]], Arrigal of <span class="citation">N9. Vistani Camp (p. 119)</span> finds the players at or shortly after nightfall. (If the players spend the night away from Vallaki, Arrigal instead finds them as they pass through or around Vallaki when traveling to Castle Ravenloft the following day.)
+# O2. Информация Арригала
 
-Upon encountering the party, Arrigal—recognizable, though wearing a heavy cloak and hood to disguise his features from onlookers—"accidentally" bumps into one of the players, preferring a target with a higher passive Wisdom (Perception) score. A player with a passive Wisdom (Perception) score of 14 or greater notices the sensation of something slipping into their pocket during the brief moment of contact.
+За день до назначенного ужина (13-го ноября), если игроки спасли Арабелль в [[Арка E - Пропавшая Вистана|Арке E - Пропавшая Вистана]], Арригал из N9. Лагеря Вистани находит игроков в ночь или вскоре после наступления темноты. (Если игроки проводят ночь вдали от Валлаки, Арригал вместо этого находит их, когда они проходят через Валлаки или мимо него, направляясь к замку Рэйвенлофт на следующий день)
 
-Without acknowledging their familiarity, Arrigal then snarls at the player to “watch where they’re going" before swiftly departing. Determined to avoid Strahd’s wrath for his betrayal, Arrigal makes every effort to dismiss the players if they attempt to follow him or otherwise interact with him further.
+Встретив партию, Арригал — узнаваемый, хотя и носящий тяжёлый плащ с капюшоном, чтобы скрыть свои черты от посторонних — «случайно» натыкается на одного из игроков, предпочитая цель с более высоким пассивным Восприятием. Игрок с **пассивным Восприятием 14** или выше замечает ощущение, как что-то скользит в его карман во время краткого момента контакта
 
-A player who checks their pocket finds a small, scribbled note. (A player who fails to notice Arrigal’s sleight of hand automatically finds the note the next time they take a short or long rest.) The note reads as follows:
-<div class="description">
-<p>Spy in castle. Seeks a meeting to discuss an opportunity. Find the victim amidst the court.</p>
-<p>Burn this.</p>
-<p>—A</p>
-</div>
+Не выказывая знакомства, Арригал затем рычит на игрока, чтобы тот ***«смотрел, куда идёт»***, прежде чем быстро удалиться. Полный решимости избежать гнева Страда за своё предательство, Арригал прилагает все усилия, чтобы отшить игроков, если они попытаются следовать за ним или иным образом взаимодействовать с ним дальше
+
+Игрок, проверяющий свой карман, находит маленькую, наспех написанную записку. (Игрок, не заметивший ловкости рук Арригала, автоматически находит записку в следующий раз, когда совершает **короткий** или **продолжительный отдых**). Записка гласит следующее:
+
+>[!read]
+> Шпион в замке. Ищет встречи, чтобы обсудить возможность. Найди жертву при дворе
+> Сожги это
+> —А
 
 ![[Spy Note.png]]
-<span class="credit">"Arrigal's Note" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
 
+Если Эсмеральда узнает о записке, она взволнованно советует игрокам использовать ужин в замке Рэйвенлофт как возможность тонко выведать личность предателя — и, если возможно, договориться о встрече
 
-If Ezmerelda learns of the note, she excitedly advises the players to use the dinner at Castle Ravenloft as an opportunity to subtly squirrel out the traitor’s identity—and coordinate a meeting if possible.
-
-> [!lore]+ **What Arrigal Knows**
-> While making a regular report to Anastrasya at Castle Ravenloft, Arrigal attempted to eavesdrop on a conversation she was having with Strahd in private. As he did, he encountered a female vampire spawn whose face was concealed behind a veil. 
+> [!lore]+ **Что известно Арригалу**
+> Делая очередной доклад Анастрасье в замке Рэйвенлофт, Арригал попытался подслушать разговор, который она вела со Страдом наедине. При этом он столкнулся с женщиной-порождением вампира, чьё лицо было скрыто под вуалью
 >
-> Before the two parted ways, Arrigal asked whether the vampire intended to turn him in. In response, the spawn laughed quietly, and assured him that not all spawn of Strahd serve him faithfully. “Your indiscretion," she promised, “is safe with me."
+> Прежде чем они разошлись, Арригал спросил, намерена ли вампирша донести на него. В ответ порождение тихо рассмеялось и заверило его, что не все порождения Страда служат ему верно. ***«Твоя неосторожность*** — пообещала она — ***со мной в безопасности»***
 >
-> Arrigal doesn’t know the names or descriptions of any vampiric brides other than Anastrasya. Unbeknownst to him, the traitor is Sasha Ivliskova, his first vampiric bride. See below for more information about Sasha.
+> Арригал не знает имён или описаний каких-либо вампирских невест, кроме Анастрасьи. Это ему неизвестно, но предатель — это Саша Ивлискова, его первая вампирская невеста. Смотрите ниже дополнительную информацию о Саше
 
-# O3. The Old Svalich Road
-## O3a. Doru & Donavich
+# O3. Старая Сваличская дорога
+## O3a. Дору и отец Донавич
+
 As the players move to depart Vallaki for Castle Ravenloft on the day of the dinner, if they previously spared the **vampire spawn** Doru and aided him in overcoming his thirst for blood in [[Act I - Into the Mists/Arc B - Welcome to Barovia]], they encounter Doru and his father, the priest Donavich (using the statistics of an **acolyte**) at Vallaki’s eastern Morning Gate as they approach the Old Svalich Road. Read:
 
 <div class="description">
