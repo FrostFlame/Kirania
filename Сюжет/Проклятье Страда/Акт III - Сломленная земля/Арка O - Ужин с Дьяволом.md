@@ -118,31 +118,31 @@
 - Из-за красноватых глаз и заострённых ушей и Горек с Дрильвией, и стража предыдущей смены считают Дору вампиром (что он и Донавич отрицают) и поэтому отказали ему во входе. (Если спросить, они могут неловко объяснить, что, хотя Валлаки официально признаёт Дьявола владыкой Баровии, леди Вахтер сохранила политику барона Валлаковича, запрещающую вход любой нежити — до тех пор, пока эта нежить не одобрена самим Дьяволом)
 - Стража обеих смен неоднократно предлагала отцу Донавичу войти в врата одному, при условии, что Дору останется снаружи. Однако Донавич отказался входить без Дору, и в результате оба провели ночь, спя на дороге
 
+Игрок с **пассивной Проницательностью 14** или выше замечает, что Горек, похоже, несколько неуверен в том, стоит ли не пускать Дору. Игрок, указавший ему на это и преуспевший в **проверке Убеждения Сл 14**, может убедить его поделиться своим неуверенным предположением, что, поскольку у Дору, кажется, нет клыков, он, возможно, вовсе не нежить
 
+Если они расстались с игроками по-доброму, Дору (чьи клыки скрыты благодаря его контролю над жаждой крови) и Донавич приветствуют игроков с теплотой и облегчением. Дору и Донавич затем просят игроков помочь им попасть в город. Они могут поделиться следующей информацией, если их спросят:
 
-A player with a passive Wisdom (Insight) of 14 or greater notices that Gorek appears somewhat uncertain about barring Doru entry. A player who points this out to him and succeeds on a DC 14 Charisma (Persuasion) check can convince him to share his uncertain belief that, because Doru doesn’t seem to have any fangs, he might not be undead at all.
+* После того как игроки покинули деревню Баровия, Дору и Донавич помирились и принялись чинить худший из ущерба, нанесённого баровской церкви. Оба усердно трудились вместе в сессиях ***«медитации и молитвы»***, и Донавич гордится «прогрессом» Дору
+* Завершив ремонт церкви и узнав об исчезновении Гертруды, Дору загорелся желанием попытаться найти её. Полный решимости помочь своему сыну и будущей невестке, Донавич убедился, что деревня больше не нуждается в его целительских услугах, прежде чем отправиться с Дору по дороге в Валлаки в надежде найти Гертруду — или хотя бы следы её местонахождения или конечной судьбы
+* Они провели ночь в лагере у Озера Тсер 2 ночи назад, затем отправились в Валлаки вчера утром, прибыв к Валлаки как раз перед сумерками. (Если игроки намекают, что у Дору или Донавича были причины опасаться монстров Сваличского леса, отправляясь в путь, Дору холодно улыбается и говорит: ***«Пусть только попробуют»***. Хотя Дору неоднократно настаивал, чтобы его отец шёл вперёд и нашёл кров, Донавич упрямо отказывался оставить Дору позади)
 
-If they parted ways with the players on good terms, Doru (whose fangs are concealed due to his control of his bloodlust) and Donavich greet the players with warmth and relief. Doru and Donavich then ask the players for their assistance in gaining entry to the town. They can share the following information if asked:
+Игроки могут убедить Горека и Дрильвию позволить Донавичу и Дору войти, поручившись за самоконтроль Дору и преуспев в **проверке Убеждения** или **Запугивания Сл 14**. Альтернативно игроки могут убедить Горека и Дрильвию, что Дору не вампир, приведя убедительный довод — например, что он эльф с глазным заболеванием — и преуспев в **проверке Обмана Сл 11**, совершаемой **с преимуществом**, если игроки поощрили Горека довериться своим сомнениям
 
-* After the players departed the village of Barovia, Doru and Donavich reconciled and worked to repair the worst of the damage inflicted upon the Barovian church. The two have worked hard together in sessions of “meditation and prayer," and Donavich is proud of Doru’s “progress."
-* After completing the church’s repairs and learning of Gertruda’s disappearance, Doru was anxious to try to find her. Determined to help his son and future daughter-in-law, Donavich ensured that the village had no further need of his healing services before setting off with Doru on the road to Vallaki, hoping to find Gertruda—or at least clues to her whereabouts or ultimate fate.
-* The two spent the night at Tser Pool encampment two nights ago, then set off for Vallaki yesterday morning, arriving at Vallaki just before dusk. (If the players imply that Doru or Donavich had reason to fear the monsters of the Svalich Wood in making the trek, Doru smiles coldly and says, “I’d like to see them try.") Although Doru has repeatedly insisted that his father go ahead and find shelter, Donavich has stubbornly refused to leave Doru behind.
+Если игроки помогают им получить доступ в Валлаки, Дору и Донавич глубоко благодарны за их помощь, а также за любые указания к ближайшему постоялому двору, которые игроки могут предоставить
 
-> [!warning]+ **Changing Canon**
-> A previous version of this guide informed the players that Gertruda traveled to Castle Ravenloft, rather than Vallaki. To adapt this scene accordingly, have Doru instead inform the players that he is visiting Vallaki in the hopes of obtaining spiritual guidance from Father Lucian Petrovich, who Donavich has assured him is a wise and learned priest.
+## O3b. Наставление всадника
 
-The players can convince Gorek and Drilvia to allow Donavich and Doru entry by vouching for Doru’s self-control and succeeding on a DC 14 Charisma (Persuasion or Intimidation) check. Alternatively, the players can convince Gorek and Drilvia that Doru isn’t a vampire by making a convincing argument—for example, that he’s an elf with an ocular condition—and succeeding on a DC 11 Charisma (Deception) check, made with advantage if the players have encouraged Gorek to trust his doubts.
+Путь от Валлаки до Чёрной Кареты составляет **13,25 км** и занимает **2 часа 45 минут**
 
-If the players aid them in securing entry to Vallaki, Doru and Donavich are deeply grateful for their assistance, as well as any directions the players can provide to the nearest inn.
-## O3b. The Rider’s Guidance
-The journey from Vallaki to <span class="citation">I. Black Carriage (p. 37)</span> is eight and one-quarter miles long and takes two hours and forty-five minutes.
+Когда игроки достигают участка дороги, приближающегося к Старой Костедробилке, из леса выходит волчья стая. Верные слову Страда, они не проявляют агрессии. Прочитайте:
 
-As the players reach the stretch of road nearing Old Bonegrinder, a wolf pack emerges from the woods. True to Strahd's word, they show no aggression. Read:
+>[!read]
+> Звук воя впереди привлекает ваше внимание. Дальше по дороге из тумана выходит стая волков, их глаза поблескивают. Они останавливаются, принюхиваются, замечая ваше присутствие на тропе. Не заинтересованные, они отворачивают головы, прежде чем небрежно скользнуть в лес
 
-<div class="description">
-<p>The sound of howling ahead draws your attention. Further up the road, a pack of wolves emerges from the mist, their eyes gleaming. They pause, sniffing the air, noticing your presence on the path. Disinterested, they turn their heads away, before slinking nonchalantly into the forest.</p>
+Примерно за четверть мили и 5 минут до того, как игроки достигнут западных B. Врат Баровии, если они не убили Скелетного Всадника в [[Арка C - В Долину|Арке C - В Долину]], они встречают его снова. Прочитайте:
 
-Approximately one-quarter mile and five minutes before the players reach the western <span class="citation">B. Gates of Barovia (p. 33)</span>, if they didn’t kill the <span class="citation">Skeletal Rider (p. 31)</span> in [[Act I - Into the Mists/Arc C - Into the Valley]], they encounter it once again. Read:
+>[!read]
+> 
 
 <div class="description">
 <p>The Old Svalich Road takes you eastward, briefly touching the southern shore of Lake Zarovich before bending around a craggy mountain spur. Not long after departing the promontory where the old windmill stands, the road plunges back into a dark, gloomy wood cloistered between two mountain peaks.</p>
