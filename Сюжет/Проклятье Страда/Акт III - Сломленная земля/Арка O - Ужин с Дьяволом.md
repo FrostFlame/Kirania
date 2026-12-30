@@ -65,13 +65,11 @@
 
 Если игроки просят отложить ответ, Рахадин холодно замечает, что его «господин» ожидает ответа по его возвращении
 
+Если игроки отказываются от приглашения Страда или продолжают настаивать на отсрочке ответа, Рахадин тихо, не касаясь своих скимитаров и не повышая голоса выше шёпота, спрашивает их, считают ли они разумным оскорблять владыку замка Рэйвенлофт. ***«Это не угроза, уверяю вас*** — обещает он, если ему бросят вызов — ***Считайте это... дружеским советом»***
 
+Если игроки снова отказываются от приглашения или продолжают тянуть время, Рахадин качает головой в разочаровании. Он замечает, что предупреждал «своего господина» о своих подозрениях, что игроки будут «трудными, невежливыми и нежелательными гостями», и делится, что не получит удовольствия, сообщая своему господину, что был прав
 
-If the players refuse Strahd’s invitation or continue to insist upon delaying their response, Rahadin quietly, without touching his scimitars or raising his voice above a whisper, asks them if they think it wise to insult the lord of Castle Ravenloft. “It is no threat, I assure you," he promises if challenged. “Consider it . . . cordial advice."
-
-If the players again refuse the invitation or continue to stall, Rahadin shakes his head in disappointment. He notes that he had warned “his master" of his suspicion that the players would be “difficult, impolite, and undesirable guests," and shares that he will take no pleasure in informing his master that he was correct. 
-
-If the players make no move to stop him, Rahadin then moves toward the door, pauses, and quietly notes that, despite his own misgivings, he would not be surprised if his master holds open the invitation regardless, should the players change their minds. He then departs.
+Если игроки не делают попытки остановить его, Рахадин затем направляется к двери, останавливается и тихо замечает, что, несмотря на собственные опасения, он не удивился бы, если бы его господин всё равно оставил приглашение в силе, если игроки передумают. Затем он уходит
 
 > [!abstract]+ **Ezmerelda’s Advice**
 > If told of Strahd’s invitation once recruited to their cause in [[Arc K - The Fallen Abbey]], Ezmerelda d’Avenir eagerly advises the players to accept it—if they haven’t already—as a once-in-a-lifetime opportunity to scope out the castle before retrieving the *Icon of Dawn's Grace* in [[Arc K - The Fallen Abbey]], rescuing the **werewolf** Emil Toranescu in [[Arc L - The Den of Wolves]], and/or recovering Argynvost’s skull in [[Arc M - The Dragon's Manor]].
