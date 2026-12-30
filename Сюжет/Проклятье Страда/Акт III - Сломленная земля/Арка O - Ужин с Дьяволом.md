@@ -157,12 +157,11 @@
 Если игроки следуют за ним, прочитайте:
 
 >[!read]
-> 
+> Всадник молча ведёт вас на небольшое расстояние на северо-запад через лес, копыта его скакуна мягко шуршат по гнилым листьям. Всадник ни разу не оборачивается, чтобы встретиться с вами взглядом, вместо этого держа свои тёмные глазницы твёрдо направленными на лес впереди
+>
+> Лесная местность здесь идёт вверх по склону, плодородная почва уступает место разбросанным валунам, пока котловина медленно превращается в горный утёс. Всадник ведёт вас к небольшому скалистому выступу, возвышающемуся над ближайшим лесом, на котором стоит высокий, древний дуб. Его тёмные листья беспокойно шелестят на студёном ветру, а чёрные лозы расползаются по его иссохшей коре, словно старые вены
 
-<div class="description">
-<p>The rider leads you silently a short distance northwest through the woods, its steed’s hooves rustling softly through the rotted leaves. The rider never looks back to meet your gaze, instead keeping its dark sockets directed firmly at the forest ahead.</p>
-<p>The wooded terrain slopes upward here, the loamy sod giving way to scattered boulders as the basin slowly becomes a mountain crag. The rider guides you to a small rocky outcropping overlooking the nearby woods, upon which stands a tall, ancient oak tree. Its dark leaves rustle restlessly in the chill wind, and black vines spread across its wizened bark like old veins.</p>
-</div>
+
 
 Once it has led the players to the tree, the rider gives them a silent nod and departs, gesturing for the players to remain behind if they move to follow it.
 
