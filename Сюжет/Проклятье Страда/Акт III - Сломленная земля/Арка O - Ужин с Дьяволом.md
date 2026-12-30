@@ -142,22 +142,22 @@
 Примерно за четверть мили и 5 минут до того, как игроки достигнут западных B. Врат Баровии, если они не убили Скелетного Всадника в [[Арка C - В Долину|Арке C - В Долину]], они встречают его снова. Прочитайте:
 
 >[!read]
+> Старая Сваличская дорога ведёт вас на восток, ненадолго касаясь южного берега озера Зарович, прежде чем изогнуться вокруг скалистого горного отрога. Вскоре после того, как вы покидаете мыс, где стоит старая ветряная мельница, дорога вновь погружается в тёмный, мрачный лес, укрытый между двумя горными вершинами
+>
+> Воздух здесь холоден и тих, а влажный гравий дороги иногда хрустит под ногами. Ваши уши ловят треск ветки в подлеске — и сквозь туман выступает знакомый скелетный боевой конь со всадником. Скелетный всадник сидит безмолвно, его безсветный фонарь поднят вверх в костяной руке
+
+Если игроки пытаются пройти мимо него или иным образом не обращают внимания на его появление, всадник поднимает свободную руку и манит их следовать за ним. Если игроки приближаются или следуют за ним, он поворачивается и манит их в туман, прочь от дороги
+
+Всадник ответит до 3 вопросов простыми кивками или покачиваниями головы, прежде чем вновь поманить игроков вперёд, хотя его поведение указывает на явное нетерпение продолжить порученное дело. Если он не знает ответа или не желает отвечать на вопрос, он просто остаётся безмолвным. Он может предоставить следующую информацию, если задать правильные вопросы:
+
+* Он не желает игрокам вреда и не ведёт их в опасность
+* Он не был послан Страдом и не предан ему
+* Его послал тот, кто не друг Страду (Всадник не раскроет личность этого человека)
+
+Если игроки следуют за ним, прочитайте:
+
+>[!read]
 > 
-
-<div class="description">
-<p>The Old Svalich Road takes you eastward, briefly touching the southern shore of Lake Zarovich before bending around a craggy mountain spur. Not long after departing the promontory where the old windmill stands, the road plunges back into a dark, gloomy wood cloistered between two mountain peaks.</p>
-<p>The air here is cold and quiet, and the damp gravel of the road occasionally crunches underfoot. Your ears catch the snap of a twig in the underbrush—and through the mist steps a familiar skeletal warhorse and rider. The skeletal rider sits silently, its lightless lantern held aloft in one bony hand.</p>
-</div>
-
-If the players move to pass it or otherwise disregard its appearance, the rider raises its free hand and beckons for them to follow it. If the players approach or follow it, it turns and beckons them into the mist, away from the road.
-
-The rider will answer up to three questions through simple nods or shakes of its head before again beckoning the players forward, though its demeanor indicates an obvious impatience to continue the task at hand. If it doesn’t know or isn’t willing to answer a question, it simply remains silent. It can provide the following information if asked the right questions:
-
-* It means no harm to the players, and is not leading them into danger.
-* It was not sent by Strahd, nor is it loyal to him.
-* It was sent by someone who is no friend to Strahd. (The rider won’t disclose this person’s identity.)
-
-If the players follow it, read:
 
 <div class="description">
 <p>The rider leads you silently a short distance northwest through the woods, its steed’s hooves rustling softly through the rotted leaves. The rider never looks back to meet your gaze, instead keeping its dark sockets directed firmly at the forest ahead.</p>
