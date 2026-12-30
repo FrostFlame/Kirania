@@ -105,19 +105,20 @@
 # O3. Старая Сваличская дорога
 ## O3a. Дору и отец Донавич
 
-As the players move to depart Vallaki for Castle Ravenloft on the day of the dinner, if they previously spared the **vampire spawn** Doru and aided him in overcoming his thirst for blood in [[Act I - Into the Mists/Arc B - Welcome to Barovia]], they encounter Doru and his father, the priest Donavich (using the statistics of an **acolyte**) at Vallaki’s eastern Morning Gate as they approach the Old Svalich Road. Read:
+Когда игроки собираются покинуть Валлаки ради замка Рэйвенлофт в день ужина, если они ранее пощадили **порождение вампира** Дору и помогли ему преодолеть жажду крови в [[Арка B - Добро пожаловать в Баровию|Арке B]], они встречают Дору и его отца, жреца Донавича (использующего характеристики **послушника**), у восточных Утренних Врат Валлаки, когда приближаются к Старой Сваличской дороге. Прочитайте:
 
-<div class="description">
-<p>As the closed eastern gate comes into view, you spot two guards speaking heatedly with a pair of cloaked figures through the bars of the gate. As one of the guards shifts her weight to brandish the spear at her side, you recognize the two figures on the opposite side of the gate: the Barovian priest, Father Donavich, and his son, Doru.</p>
-</div>
+>[!read]
+> Когда закрытые восточные врата появляются в поле зрения, вы замечаете двух стражников, оживлённо говорящих с парой фигур в плащах через прутья решётки. Когда один из стражников меняет положение, чтобы замахнуться копьём, вы узнаёте 2 фигуры по ту сторону врат: баровского жреца отца Донавича и его сына Дору
 
-If the players parted ways with him on good terms, Doru swiftly notices the players and waves excitedly, even as an unaware Father Donavich continues quietly negotiating with the guards before him.
+Если игроки расстались с ним по-доброму, Дору быстро замечает игроков и взволнованно машет им, даже пока ничего не подозревающий отец Донавич продолжает тихо договариваться со стражей перед ним
 
-If the players make themselves known and previously assisted Lady Wachter in [[Arc F - Lady Wachter's Wish]] or [[Arc H - The Lost Soul]], the guards at the gate recognize them by their appearance and greet them with respect. The guards, who are named Gorek and Drilvia, are mistrustful of and annoyed with Doru and Donavich, and can share the following information:
+Если игроки дают о себе знать и ранее помогали леди Вахтер в [[Арка F - Желание леди Вахтер|Арке F - Желание леди Вахтер]] или [[Арка H - Потерянная душа|Арке H - Потерянная Душа]], стражники у врат узнают их по внешности и приветствуют с уважением. Стражники, которых зовут Горек и Дрильвия, не доверяют Дору и Донавичу и раздражены ими, и могут поделиться следующей информацией:
 
-* The two men, who introduced themselves as Doru and Father Donavich, arrived outside the gates last night and “demanded" entry. (If able to hear this characterization, Doru rolls his eyes in obvious irritation.) 
-* Because of his red-tinted eyes and pointed ears, both Gorek and Drilvia and the previous shift’s guards believe Doru to be a vampire (which he and Donavich deny) and have therefore refused him entry. (If asked, they can explain uncomfortably that, while Vallaki officially recognizes the Devil as lord of Barovia, Lady Wachter has maintained Baron Vallakovich’s policy of barring entry to any undead—so long as those undead aren’t approved by the Devil himself.)
-* The guards of both shifts have repeatedly offered Father Donavich an opportunity to enter the gates himself, so long as Doru remains outside. However, Donavich has refused to enter without Doru, and both spent the night sleeping on the road as a result.
+- Двое мужчин, представившихся Дору и отцом Донавичем, прибыли к вратам прошлой ночью и «потребовали» впустить их. (Если Дору слышит эту характеристику, он закатывает глаза в явном раздражении)
+- Из-за красноватых глаз и заострённых ушей и Горек с Дрильвией, и стража предыдущей смены считают Дору вампиром (что он и Донавич отрицают) и поэтому отказали ему во входе. (Если спросить, они могут неловко объяснить, что, хотя Валлаки официально признаёт Дьявола владыкой Баровии, леди Вахтер сохранила политику барона Валлаковича, запрещающую вход любой нежити — до тех пор, пока эта нежить не одобрена самим Дьяволом)
+- Стража обеих смен неоднократно предлагала отцу Донавичу войти в врата одному, при условии, что Дору останется снаружи. Однако Донавич отказался входить без Дору, и в результате оба провели ночь, спя на дороге
+
+
 
 A player with a passive Wisdom (Insight) of 14 or greater notices that Gorek appears somewhat uncertain about barring Doru entry. A player who points this out to him and succeeds on a DC 14 Charisma (Persuasion) check can convince him to share his uncertain belief that, because Doru doesn’t seem to have any fangs, he might not be undead at all.
 
