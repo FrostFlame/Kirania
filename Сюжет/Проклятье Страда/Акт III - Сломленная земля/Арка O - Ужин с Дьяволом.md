@@ -3,6 +3,7 @@
 # Заготовки
 
 - [ ] Записка Арригала (от руки)
+- [ ] [[Сумка хранения]]
 
 # Введение
 
@@ -216,16 +217,16 @@
 Когда игроки приближаются к карете или собираются пройти мимо неё, они замечают маленький пергаментный свиток, привязанный к внутренней ручке дверцы кареты. Свиток, перевязанный кроваво-красной лентой и запечатанный знакомой восковой печатью замка Рэйвенлофт, написан рукой Страда и гласит следующее:
 
 >[!read]
-> 
+> По обычаю, хозяин предоставляет безопасный эскорт и дар гостям в своём доме. Прошу принять и то и другое с моими искренними комплементами
 
-<div class="description">
-<p>It is customary for a lord to provide safe escort and a gift to guests in his home. Please accept both with my sincerest compliments.</p>
-</div>
+Искусно вырезанный деревянный сундук обёрнут ярко-красной лентой и оставлен на одном из мягких сидений внутри кареты. Сундук, запертый, размером примерно в **30 см в поперечнике** и в **25 см глубиной**, излучает **ауру магии Вызова** под пристальным взглядом заклинания ***Обнаружение магии***. Сундук обладает свойствами [[Сумка хранения|Сумки хранения]], но только если его открыть правильным образом. (Несмотря на жёсткий вид, при правильном открытии устье сундука расширяется, чтобы вместить любой предмет, помещённый внутрь, если только этот предмет помещается во внутренний объём сундука. Сундук сжимается обратно до изначального размера, как только предмет полностью оказывается внутри)
 
-A finely carved wooden chest has been wrapped in a bright red ribbon and left upon one of the cushioned seats inside the carriage. The chest, which is locked and approximately one foot across and six inches deep, radiates an aura of conjuration magic under the scrutiny of a *detect magic* spell. The chest has the properties of a *bag of holding*, but only if opened in the correct way. (Despite its rigid appearance, if opened correctly, the box's mouth expands to fit any item placed inside of it, so long as that item fits within the box's internal volume. The box shrinks back to its original size once the item is fully within the box.)
+> [!abstract]+ **Хранение черепа**
+> Если игроки используют его для этого, внепространственное пространство внутри сундука достаточно велико, чтобы хранить череп серебряного дракона Аргинвоста в [[Арка P - Ограбление Рэйвенлофта#Зал Костей|Арке P - Ограбление Рэйвенлофта]]
 
-> [!abstract]+ **Storing the Skull**
-> Should the players use it to do so, the extradimensional space within the chest is large enough to store the skull of the silver dragon Argynvost in [[Arc P - Ravenloft Heist#Hall of Bones|Arc P - Ravenloft Heist]].
+Передняя сторона сундука несёт вырезанную скользящую головоломку, состоящую из 8 сдвигаемых деревянных панелей и девятого пустого места в центре головоломки. Каждая панель вырезана с изображением разного животного. Когда игроки впервые осматривают её, ряды головоломки читаются сверху вниз так: летучая мышь, крыса, лось; волк, пустое место, медведь; паук, ворон, бабочка
+
+На крышке сундука прекрасной каллиграфией вырезано следующее стихотворение:
 
 The front of the chest bears a carved sliding puzzle composed of eight slidable wooden panels and a ninth empty space in the center of the puzzle. Each panel is carved with a different animal. When the players first inspect it, the rows of the puzzle read as follows from top to bottom: bat, rat, elk; wolf, empty space, bear; spider, raven, butterfly.
 

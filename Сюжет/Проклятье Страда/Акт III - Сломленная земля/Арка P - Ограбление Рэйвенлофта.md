@@ -1262,7 +1262,7 @@ One of the Barovian stormwitches is Diavola, the leader of the coven. Diavola, w
 # P10. Garrison
 This area of the castle once hosted the barracks and common areas of the castle guards, providing easy access to the upper-floor archers’ posts and battlements via <span class="citation">K64. Guards’ Stair (p. 78)</span> and the North Tower Stair (<span class="citation">K20. Heart of Sorrow (p. 59)</span>). A quartet of secret doors, providing access to <span class="citation">K10. Dining Hall (p. 56)</span>, <span class="citation">K25. Audience Hall (p. 61)</span>, <span class="citation">K33. King’s Apartment Stair (p. 64)</span>, and <span class="citation">K78. Brazier Room (p. 82)</span>, also allowed for the castle’s protectors to swiftly and quietly navigate its floors or spirit away important targets to safety in the event of an attack.
 ## P10a. Garrison, Basement Floor
-### Hall of Bones
+### Зал костей
 <span class="citation"><em>This scene takes place in Chapter 4, Area K67.</em></span>
 
 This area is largely as described in <span class="citation">K67. Hall of Bones (p. 78)</span>. However, if Argynvost’s skull is removed from its mount, a **skeleton** crawls from each of the four mounds of bones at the corners of the room. The skeletons attack living creatures on sight.
