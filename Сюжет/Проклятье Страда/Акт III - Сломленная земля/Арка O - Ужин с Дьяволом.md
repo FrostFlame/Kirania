@@ -187,21 +187,19 @@
 >
 > Катарина
 
+Дуб высотой 100 футов и диаметром 6 футов, с редкими толстыми ветвями у основания и более густыми, тонкими ветвями ближе к вершине. Проверка не требуется, чтобы взобраться на дерево
 
+Если игрок взбирается на вершину дерева, прочитайте:
 
-The oak tree is one hundred feet tall and six feet in diameter, with sparse, thick branches toward its base and denser, thinner branches toward its top. No check is required to climb the tree.
+>[!read]
+> Ваша голова пробивается сквозь листву верхнего полога дерева, ненадолго вырываясь из густого, унылого тумана, что поглощает пейзаж внизу. В метре от вас на ветвях покоится старое птичье гнездо. Вы ловите блеск чего-то металлического внутри гнезда
 
-If a player climbs to the top of the tree, read:
+Игрок, приближающийся к гнезду или иным образом пытающийся взаимодействовать с ним, сталкивается с препятствием в виде двух старых **воронов**, которые сердито каркают на игрока в предупреждение. Если игрок игнорирует воронов или пытается пробиться мимо них, птицы яростно клюют пальцы игрока, вынуждая его преуспеть в **спасброске Силы Сл 10**, иначе он упадёт со своего текущего насеста. При падении игрок должен преуспеть в дополнительном **спасброске Ловкости Сл 10**, чтобы ухватиться за нижнюю ветвь, или рухнуть на **100 футов** вниз на землю при **провале**
 
-<div class="description">
-<p>Your head pops through the leaves of the tree’s upper canopy, briefly escaping the thick, dreary mist that swallows the landscape below. A few yards away, an old bird’s nest sits perched amongst the branches. You catch the glint of something metallic from inside the nest.</p>
-</div>
+Вороны — верные слуги Искательницы и потомки воронов, некогда поставленных охранять это дерево. Игроки могут убедить их отступить, заявив о намерении доставить предмет Варушке или иным образом почтить память Катарины, и преуспев в **проверке Убеждения Сл 5**. Воронов нельзя обмануть или запугать, и они сражаются до смерти, если на них нападут
 
-A player who approaches or otherwise moves to interact with the nest is obstructed by two old **ravens**, who squawk angrily at the player in warning. If the player ignores or attempts to push past the ravens, the birds peck fiercely at the player’s fingers, forcing them to succeed on a DC 10 Strength saving throw or fall from their current perch. Upon falling, the player must succeed on an additional DC 10 Dexterity saving throw to catch themselves upon a lower branch or plummet one hundred feet to the ground on a failure.
-
-The ravens are faithful servants of the Seeker and the descendants of the ravens once set to guard this tree. The players can convince them to stand aside by stating their intent to deliver the item to Varushka or otherwise honor Katarina’s memory and succeeding on a DC 5 Charisma (Persuasion) check. The ravens can’t be deceived or intimidated, and fight to the death if attacked.
-
-> [!abstract]+ **Speaking with the Ravens**
+> [!abstract]+ **Разговор с воронами**
+> Игрок, использующий *разговор с животными* или подобную магию, чтобы общаться с воронами, может убедить их поделиться своей миссией успешной проверкой Убеждения Сл 12. При успехе вороны делятся, что они — потомки воронов, поставленных охранять это место давным-давно, и считают этот долг «высшей честью». Если спросить, кто приказал им охранять это дерево, вороны гордо заявляют, что служат памяти «Той, Что Ищет в Грозовых Облаках». (Это имя, под которым вороны знают Искателя)
 > A player who uses *speak with animals* or similar magic to communicate with the ravens can convince them to share their mission with a successful DC 12 Charisma (Persuasion) check. On a success, the ravens share that they are the descendants of ravens set to guard this place long ago, a duty they consider "the highest honor." If asked who ordered them to guard this tree, the ravens proudly declare that they serve the memory of "She Who Seeks in Storm-Clouds." (This is the name by which the ravens know the Seeker.)
 
 The object in the nest is a small, old wooden box with a tarnished silver latch bearing centuries of scratches and scrapes from ravens’ claws. If opened, the box contains half of a two-piece locket necklace made of tarnished silver, containing a small lock of hair.
