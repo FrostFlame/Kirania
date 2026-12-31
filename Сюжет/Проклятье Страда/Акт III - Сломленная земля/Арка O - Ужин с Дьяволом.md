@@ -161,30 +161,33 @@
 >
 > Лесная местность здесь идёт вверх по склону, плодородная почва уступает место разбросанным валунам, пока котловина медленно превращается в горный утёс. Всадник ведёт вас к небольшому скалистому выступу, возвышающемуся над ближайшим лесом, на котором стоит высокий, древний дуб. Его тёмные листья беспокойно шелестят на студёном ветру, а чёрные лозы расползаются по его иссохшей коре, словно старые вены
 
-Как только всадник приводит игроков к дереву, он молча кивает им и уезжает, жестом показывая игрокам оставаться на месте, если они двинутся, чтобы следовать за ним.
+Как только всадник приводит игроков к дереву, он молча кивает им и уезжает, жестом показывая игрокам оставаться на месте, если они двинутся, чтобы следовать за ним
 
-Игроки, исследующие или задерживающиеся возле дерева, замечают маленькую деревянную резьбу, вделанную в ствол дерева на уровне груди. Если игроки осматривают резьбу, прочитайте:
+Игроки, исследующие или задерживающиеся возле дерева, замечают резьбу на стволе дерева на уровне груди. Если игроки осматривают резьбу, прочитайте:
 
-Once it has led the players to the tree, the rider gives them a silent nod and departs, gesturing for the players to remain behind if they move to follow it.
+>[!read]
+> Две буквы, соединённые плюсом, вырезаны в стволе дерева: ***«К + В»***. Маленькая тёмная впадина, наполненная истлевшими листьями, находится в стволе прямо над ними. Кажется, среди листьев что-то лежит
 
-Players who explore or otherwise linger near the tree notice a small wooden carving set into the trunk of the tree near chest height. If the players inspect the carving, read:
+Предмет во впадине — маленький, древний пергаментный свиток, бережно перевязанный испачканной грязью бечёвкой. Если его развернуть, пергамент гласит следующее, написанное наспех нацарапанными чернилами:
 
-<div class="description">
-<p>Two letters connected by an ampersand appear to have been carved into the tree trunk, reading: “K & V." A small, dark hollow filled with crumbled leaves lies in the trunk just above it. There seems to be something lying amidst the leaves.</p>
-</div>
+>[!read]
+> Дорогая Варушка,
+>
+> Надеюсь, это письмо застанет тебя в добром здравии, хотя боюсь, что это не так. Сердце моё болит, пока я пишу эти слова, зная, что они могут стать последними, что я когда-либо тебе напишу
+>
+> Молюсь, чтобы ты тоже пережила резню. Прошу, прости мою трусость — хотя я бежала, спасая свою жизнь, часть меня также знала, что я бегу от жизни, которую мы, возможно, некогда разделили бы вместе. Если ты читаешь это письмо, я, что ты тоже спаслась. Сердце моё разрывается, однако, от того, что мы никогда больше не встретимся в этой жизни
+>
+> Мне сделали — и я приняла — предложение нового будущего и новой возможности. Я делаю это не для того, чтобы покинуть тебя, но потому, что убеждена: нет иного способа всё исправить. Ты всегда говорила, что нет ничего, что нельзя было бы починить. Стоя на этом распутье, я держусь за надежду, что ты была права
+>
+> Некоторое время назад ты подарила мне подарок — тот, который я не могу взять с собой в это новое путешествие. Я оставила его на нашем дереве, под присмотром пары стражей, предоставленных моим новым благодетелем. Прошу, возьми его с моими глубочайшими сожалениями и самыми тёплыми пожеланиями. Ни одна душа не заслуживает любви и покоя больше, чем ты
+>
+> Пусть ты проживёшь долгую и счастливую жизнь, и пусть радость вечно следует за твоими шагами, даже в ночи самой тёмной скорби
+>
+> Искренне и навсегда твоя,
+>
+> Катарина
 
-The object in the hollow is a small, ancient scroll of parchment, tied delicately with mud-stained string. If opened, the parchment reads as follows in hastily-scrawled ink:
 
-<div class="description">
-<p>Dearest Varushka,</p>
-<p>I hope this letter finds you well, though I fear it may not. My heart aches as I pen these words, knowing they may be the last I ever write you.</p>
-<p>I pray that you too survived the slaughter. Please forgive my cowardice—though I fled for my life, some part of me also knew I had fled from the life we may once have shared together. If you are reading this letter, then my spirit is gladdened to know that you have also escaped safely. My heart breaks, however, to share that we shall never again meet in this life.</p>
-<p>I have been given—and accepted—an offer of a new future, and a new opportunity. I do this not to abandon you, but because I am convinced that there is no other way to set things right. You always said that nothing is ever too broken to repair. As I stand at this crossroads, I cling to my hope that you were right.</p>
-<p>Some time ago, you gave me a gift—one that I cannot take with me on this new journey. I have left it atop our tree, watched by a pair of guardians provided by my new benefactor. Please take it with my deepest regrets and my warmest wishes. No soul deserves love and peace more than you.</p>
-<p>May you live a long and happy life, and may joy follow evermore in your footsteps, even in the nights of darkest sorrow.</p>
-<p>Sincerely and forever yours,</p>
-<p>Katarina</p>
-</div>
 
 The oak tree is one hundred feet tall and six feet in diameter, with sparse, thick branches toward its base and denser, thinner branches toward its top. No check is required to climb the tree.
 
