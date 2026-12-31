@@ -206,11 +206,17 @@
 > [!lore]+ **Наследие Катарины**
 > Катарина — альтер эго мадам Евы — и её товарищ-служанка Варушка часто приходили на этот выступ вместе в свободные дни, когда служили в замке Рэйвенлофт. Когда Катарина бежала от резни Страда в день его превращения в вампира, она пришла сначала к этому месту, тщетно надеясь, что Варушка встретит её. Именно здесь Катарина впервые заключила свой пакт с Искательницей, чтобы стать мадам Евой в обмен на возможность однажды упокоить Страда и вновь вернуть солнце в Баровию
 
-## O3c. The Black Carriage
+## O3c. Чёрная карета
 
-After passing through the western <span class="citation">B. Gates of Barovia (p. 33)</span>, the players arrive at the crossroads leading to Castle Ravenloft. Strahd’s black carriage is now present, and is as described in <span class="citation">I. Black Carriage (p. 37)</span>.
+Миновав западные B. Врата Баровии, игроки прибывают на перекрёсток, ведущий к замку Рэйвенлофт. Чёрная карета Страда теперь на месте
 
-As the players approach or move to pass the carriage, they notice a small parchment scroll tied to the inside handle of the carriage door. The scroll, which is tied with a blood-red ribbon and sealed with the familiar wax sigil of Castle Ravenloft, is written in Strahd’s handwriting and reads as follows:
+>[!read]
+> У развилки дороги, по направлению на восток, стоит большая, чёрная карета, запряжённая двумя чёрными лошадями. Лошади выдыхают облачка пара в холод горного воздуха. Дверца в карету бесшумно открывается
+
+Когда игроки приближаются к карете или собираются пройти мимо неё, они замечают маленький пергаментный свиток, привязанный к внутренней ручке дверцы кареты. Свиток, перевязанный кроваво-красной лентой и запечатанный знакомой восковой печатью замка Рэйвенлофт, написан рукой Страда и гласит следующее:
+
+>[!read]
+> 
 
 <div class="description">
 <p>It is customary for a lord to provide safe escort and a gift to guests in his home. Please accept both with my sincerest compliments.</p>
