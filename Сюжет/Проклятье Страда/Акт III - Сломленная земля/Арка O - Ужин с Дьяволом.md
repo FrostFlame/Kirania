@@ -4,6 +4,7 @@
 
 - [ ] Записка Арригала (от руки)
 - [ ] [[Сумка хранения]]
+- [ ] Стихотворение с сундука
 
 # Введение
 
@@ -228,9 +229,18 @@
 
 На крышке сундука прекрасной каллиграфией вырезано следующее стихотворение:
 
-The front of the chest bears a carved sliding puzzle composed of eight slidable wooden panels and a ninth empty space in the center of the puzzle. Each panel is carved with a different animal. When the players first inspect it, the rows of the puzzle read as follows from top to bottom: bat, rat, elk; wolf, empty space, bear; spider, raven, butterfly.
-
-The following poem is carved upon the top of the chest in beautiful calligraphy:
+>[!read]
+> Мои губы каждую ночь я поднимаю к серебряной луне,
+> Дрожащими струнами я тку на своём крошечном станке,
+> На крыльях чернил я скольжу над хмурой мглой
+>
+> Снуя сквозь тени, во тьме я доверяюсь,
+> Хрупкой красотой дня на лживых глазах моих,
+> Безмолвный в лоне пещеры, с одними лишь звёздами в проводники
+>
+> Я ищу величие в одиночестве,
+> Мне нечего скрывать из истин,
+> Моя корона всё ещё на моей голове, чтобы все видели её с гордостью
 
 <div class="description" style="text-align: center;">
 <p>My lips I nightly lift toward the silver moon,<br>
