@@ -253,16 +253,17 @@
 
 Игроки также могут открыть сундук, взломав замок и преуспев в **проверке Ловкости** ([[Инструменты#Воровские инструменты|Воровские инструменты]]) **Сл 20**, или взломав сундук силой и преуспев в **проверке Силы Сл 15**. Если игроки открывают сундук таким образом, он имеет обычное внутреннее пространство и содержит лишь бутылку вина «Настойка Красный дракон», с оттиснутым названием «Винный Волшебник». Если игроки взламывают сундук силой, бутылка разбивается, окрашивая любые находящиеся поблизости пальцы и сапоги в слабый, но заметный красный оттенок
 
-# O4. Arrival at Castle Ravenloft
-The journey from <span class="citation">I. Black Carriage (p. 37)</span> to Castle Ravenloft is two-and-a-half miles long and takes fifty minutes to walk or forty minutes by carriage. 
+# O4. Прибытие в замок Рэйвенлофт
 
-The gates of Ravenloft are largely as described in <span class="citation">J. Gates of Ravenloft (p. 38)</span>. However, revise the area’s description to read as follows:
+Путь от **Чёрной Кареты** до **замка Рэйвенлофт** составляет **4 км** и занимает **50 минут пешком** или **40 минут в карете**
 
-<div class="description">
-<p>After winding through the forest and craggy mountain peaks, the road takes a sudden turn to the east, and the startling, awesome presence of Castle Ravenloft towers before you. The carriage comes to a dead stop before twin turrets of stone, broken from years of exposure. Beyond these guard towers is the precipice of a fifty-foot-wide, fog-filled chasm that disappears into unknown depths.</p>
-<p>An imposing drawbridge of old, shored-up wooden beams looms high above the chasm, suspended by chains of thick, rust-eaten iron that creak and strain under the weight. From atop the high walls, stone gargoyles stare at you out of their hollow eye sockets and grin hideously.</p>
-<p>A deep, resonant grinding echoes through the air as unseen mechanisms suddenly groan to life. The chains above shudder and shriek as the drawbridge descends with a deliberate, inexorable pace. With a heavy, final thud, it comes to rest across the chasm.</p>
-</div>
+>[!read]
+> Пропетляв через лес и скалистые горные вершины, дорога внезапно сворачивает на восток, и перед вами вырастает поразительное, внушающее благоговение присутствие замка Рэйвенлофт. Карета замирает перед парой каменных башенок, разрушенных годами непогоды. За этими сторожевыми башнями — край пропасти шириной в пятьдесят футов, наполненной туманом и исчезающей в неведомых глубинах.
+>
+> Внушительный подъёмный мост из старых, укреплённых деревянных балок нависает высоко над пропастью, подвешенный на цепях из толстого, изъеденного ржавчиной железа, что скрипят и напрягаются под весом. С высоты стен каменные горгульи смотрят на вас из своих пустых глазниц и мерзко ухмыляются
+>
+> Глубокий, резонансный скрежет разносится по воздуху, когда невидимые механизмы внезапно со стоном оживают. Цепи наверху содрогаются и визжат, пока подъёмный мост опускается с неспешной, неотвратимой размеренностью. С тяжёлым, окончательным глухим ударом он ложится поперёк пропасти
+
 
 Once the drawbridge has descended, the carriage resumes its passage toward the castle. Read:
 
