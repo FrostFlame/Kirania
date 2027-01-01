@@ -275,18 +275,18 @@
 
 Игроки прибыли в замок Рэйвенлофт
 
-## O4a. The Courtyard
-<span class="citation"><em>This scene takes place in Chapter 4, Area K1.</em></span>
+## O4a. Двор
 
-This area is largely as described in <span class="citation">K1. Front Courtyard (p. 52)</span>. However, as the players exit the carriage, revise this area’s description as follows:
+Эта сцена происходит в Главе 4, Области K1
 
-<div class="description">
-<p>Thick, cold fog swirls in this courtyard, and sporadic flashes of lightning lance the weeping clouds overhead as thunder shakes the ground. Through the drizzle, you see torch flames fluttering on each side of the keep's tall main doors. High above the entrance is a round window with shards of broken glass lodged in its iron frame.</p>
-<p>The castle doors stand open, warm light spilling out of the entrance and flooding the courtyard. Two figures stand between the doors. One, a tall, lithe man with pointed ears and a dusky complexion, wears a rich, blue tunic set with intricate spiral patterns and trimmed with golden thread. His lip is curled in a thin, perpetual frown, and he holds both hands primly clasped behind his back.</p>
-<p>His companion, a woman, wears a striking red dress with a layered, ruffled frill. A black and crimson silk head scarf wraps around her head, its lush fabric sewn with precious jewels, and a black opal pendant glints from a silver necklace dangling loosely from her neck. Her red eyes glint in the flickering light, and you catch a glimpse of a gleaming-white fang behind her curved upper lip.</p>
-</div>
+>[!read]
+> Густой, холодный туман клубится в этом дворе, и спорадические вспышки молнии пронзают плачущие облака над головой, пока гром сотрясает землю. Сквозь морось вы видите языки пламени факелов, трепещущие по обе стороны от высоких главных дверей крепости. Высоко над входом — круглое окно с осколками разбитого стекла, застрявшими в его железной раме
+>
+> Двери замка стоят открытыми, тёплый свет льётся из входа и заливает двор. Между дверями стоят 2 фигуры. Одна — высокий, стройный мужчина с заострёнными ушами и смуглой кожей, одетый в богатую синюю тунику с замысловатыми спиральными узорами и отделкой из золотой нити. Его губа скривлена в тонкую, вечную хмурость, и он держит обе руки чопорно сцепленными за спиной
+>
+> Его спутница, женщина, одета в поразительное красное платье с многослойными, оборчатыми рюшами. Чёрно-багровый шёлковый головной платок обвивает её голову, его пышная ткань расшита драгоценными камнями, а чёрный опаловый кулон поблёскивает на серебряном ожерелье, свободно свисающем с её шеи. Её красные глаза поблёскивают в мерцающем свете, и вы ловите проблеск сверкающего белого клыка за её изогнутой верхней губой
 
-The players recognize the man as Rahadin, Strahd’s chamberlain. The woman is Anastrasya Karelova, one of Strahd’s vampiric brides.
+Игроки узнают мужчину как Рахадина, камергера Страда. Женщина — Анастрасья Карелова, одна из вампирских невест Страда
 
 > [!profile]+ **Profile: Anastrasya Karelova**
 > **Roleplaying Information**
