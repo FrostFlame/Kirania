@@ -253,9 +253,6 @@
 
 Игроки также могут открыть сундук, взломав замок и преуспев в **проверке Ловкости** ([[Инструменты#Воровские инструменты|Воровские инструменты]]) **Сл 20**, или взломав сундук силой и преуспев в **проверке Силы Сл 15**. Если игроки открывают сундук таким образом, он имеет обычное внутреннее пространство и содержит лишь бутылку вина «Настойка Красный дракон», с оттиснутым названием «Винный Волшебник». Если игроки взламывают сундук силой, бутылка разбивается, окрашивая любые находящиеся поблизости пальцы и сапоги в слабый, но заметный красный оттенок
 
-The poem is a hint as to the proper order of the panels: wolf, spider, raven; rat, butterfly, bat; bear, empty space, elk. If the panels are arranged in the proper order, the chest opens, allowing access to the extradimensional storage space within. When first opened in this way, the chest contains a number of neatly wrapped parcels equal to the number of players. Each parcel contains a set of fine black velvet gloves with silver trim and a fine black velvet cloak lined with wolf fur.
-
-The players can also open the chest by picking the lock and succeeding on a DC 20 Dexterity (Thieves’ Tools) check, or by forcing the chest open and succeeding on a DC 15 Strength check. If the players open the chest in this way, it has an ordinary interior and contains only a bottle of Red Dragon Crush wine, stamped with the name of the Wizard of Wines. If the players force open the chest, the bottle shatters and breaks, staining any nearby fingers and boots a faint, but noticeable shade of red.
 # O4. Arrival at Castle Ravenloft
 The journey from <span class="citation">I. Black Carriage (p. 37)</span> to Castle Ravenloft is two-and-a-half miles long and takes fifty minutes to walk or forty minutes by carriage. 
 
