@@ -5,6 +5,7 @@
 - [ ] Записка Арригала (от руки)
 - [ ] [[Сумка хранения]]
 - [ ] Стихотворение с сундука
+- [ ] Пятнашки?
 
 # Введение
 
@@ -227,32 +228,28 @@
 
 Передняя сторона сундука несёт вырезанную скользящую головоломку, состоящую из 8 сдвигаемых деревянных панелей и девятого пустого места в центре головоломки. Каждая панель вырезана с изображением разного животного. Когда игроки впервые осматривают её, ряды головоломки читаются сверху вниз так: летучая мышь, крыса, лось; волк, пустое место, медведь; паук, ворон, бабочка
 
-На крышке сундука прекрасной каллиграфией вырезано следующее стихотворение:
+На крышке сундука прекрасной каллиграфией вырезаны следующие строки:
 
 >[!read]
 > Мои губы каждую ночь я поднимаю к серебряной луне,
-> Дрожащими струнами я тку на своём крошечном станке,
-> На крыльях чернил я скольжу над хмурой мглой
+> Дрожащими нитями я тку на своём крошечном станке,
+> На чернильных крыльях я скольжу над хмурой мглой
 >
-> Снуя сквозь тени, во тьме я доверяюсь,
-> Хрупкой красотой дня на лживых глазах моих,
-> Безмолвный в лоне пещеры, с одними лишь звёздами в проводники
+> Семеня сквозь тени, тьме я доверяюсь,
+> Хрупкая красота дня на моих лживых глазах,
+> Безмолвный в лоне пещеры, с одними лишь звёздами в проводниках
 >
-> Я ищу величие в одиночестве,
-> Мне нечего скрывать из истин,
-> Моя корона всё ещё на моей голове, чтобы все видели её с гордостью
+> Я ищу величия в одиночестве,
+> Мне нечего скрывать,
+> Моя корона всё ещё с гордостью на моей голове, чтобы все её видели
 
-<div class="description" style="text-align: center;">
-<p>My lips I nightly lift toward the silver moon,<br>
-With trembling strings I weave upon my tiny loom,<br>
-On wings of ink I glide above the sulking gloom.</p>
-<p>Scuttling through the shadows, in darkness I confide,<br>
-With daylight's fragile beauty upon my lying eyes,<br>
-Silent in the cavern's womb, with naught but stars to guide.</p>
-<p>I seek majesty in solitude,<br>
-I have no truths to hide,<br>
-My crown yet sits upon my head for all to see with pride.</p>
-</div>
+|     | 1       | 2       | 3            |
+| --- | ------- | ------- | ------------ |
+| 1   | Волк    | Паук    | Ворон        |
+| 2   | Крыса   | Бабочка | Летучая мышь |
+| 3   | Медведь |         | Лось         |
+
+
 
 The poem is a hint as to the proper order of the panels: wolf, spider, raven; rat, butterfly, bat; bear, empty space, elk. If the panels are arranged in the proper order, the chest opens, allowing access to the extradimensional storage space within. When first opened in this way, the chest contains a number of neatly wrapped parcels equal to the number of players. Each parcel contains a set of fine black velvet gloves with silver trim and a fine black velvet cloak lined with wolf fur.
 
