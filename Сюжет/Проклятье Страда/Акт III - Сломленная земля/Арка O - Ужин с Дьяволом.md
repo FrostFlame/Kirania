@@ -343,6 +343,7 @@
 > Низкий рокот прорезает дождь. Вдалеке вы видите массивные цепи подъёмного моста, напрягающиеся, их звенья звенят друг о друга, пока механизм вновь пробуждается. Медленно, словно пробуждающийся великан, подъёмный мост поднимается в ночь, оставляя позади забитую туманом пропасть. С содрогающимся глухим ударом он встаёт на место, свет факелов вновь мерцает по его деревянным балкам и проржавевшим железным болтам
 
 ## O4b. Фойе
+
 <span class="citation"><em>This scene takes place in Chapter 4, Area K7.</em></span>
 
 The castle foyer is largely as described in <span class="citation">K7. Entry (p. 54)</span>. However, decrease the number of **dragon wyrmling** statues to two. (The other two are harmless statuary.) The dragon statues do not attack the players for as long as the players are here by invitation.
