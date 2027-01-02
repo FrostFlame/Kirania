@@ -397,23 +397,24 @@
 >
 > ***Отношения.*** Саша — первая невеста Страда и тайная подруга Гертруды, невесты Дору и пленницы Страда
 
-> [!lore]+ **The Eldest Bride**
-> Nearly four hundred years ago, in his grief after losing Tatyana, Strahd lured several more women to Castle Ravenloft as described in <span class="citation">Rahadin (p. 236)</span>. All perished to his newfound thirst for blood—but only Sasha Ivliskova, whom Strahd found remarkably similar in temperament to Tatyana, retained his interest for long.
+> [!lore]+ **Старейшая невеста**
+> Почти 400 лет назад, в своём горе после потери Татьяны, Страд заманил нескольких других женщин в замок Рэйвенлофт. Все они погибли от его новой жажды крови — но только Саша Ивлискова, которую Страд нашёл удивительно схожей по темпераменту с Татьяной, надолго сохранила его интерес
 >
-> In a wedding ceremony attended by the terrified burgomasters and other nobles of Barovia, Strahd made Sasha a **vampire spawn**—and his first vampiric bride. Their union, however, was not a happy one. Embittered and disappointed by his loss of Tatyana, Strahd often raged at Sasha’s “inadequacy," cursing her and treating her cruelly for her many perceived shortcomings. Terrified, but unwilling to accept his abuse any longer, Sasha demanded her freedom—and Strahd punished her by imprisoning her in a tiny crypt in Ravenloft’s catacombs.
+> На свадебной церемонии, на которой присутствовали напуганные бургомистры и другая знать Баровии, Страд сделал Сашу **порождением вампира** — и своей первой вампирской невестой. Однако их союз не был счастливым. Ожесточённый и разочарованный потерей Татьяны, Страд часто изливал ярость на «несостоятельность» Саши, проклиная её и обращаясь с ней жестоко за её многочисленные мнимые недостатки. Напуганная, но не желающая больше терпеть его жестокое обращение, Саша потребовала свободы — и Страд наказал её, заточив в крошечном склепе в катакомбах Рэйвенлофта
 >
-> Sasha remained in her crypt for centuries, descending into madness as the long years starved her of both blood and companionship. Compelled by Strahd’s orders to remain, she was powerless to even touch the heavy slab that sealed her silent tomb, its smooth stone surface mere inches from her shriveled, trembling hands.
+> Саша оставалась в своём склепе веками, погружаясь в безумие, пока долгие годы лишали её и крови, и общества. Вынужденная приказом Страда оставаться, она была бессильна даже коснуться тяжёлой плиты, запечатавшей её безмолвную гробницу — её гладкая каменная поверхность была всего в нескольких дюймах от её сморщенных, дрожащих рук
 >
-> It was only when Strahd awoke from his recent hibernation that he finally retrieved Sasha from her prison, allowing her eyes to see light for the first time in nearly four centuries. Driven into a frenzy by the three Barovian prisoners he left for her, she descended upon them like an animal, her mind returning only once she’d drunk their final drop of blood.
+> Лишь когда Страд пробудился от своей недавней спячки, он наконец извлёк Сашу из её темницы, позволив её глазам увидеть свет впервые почти за четыре века. Доведённая до исступления тремя баровскими пленниками, которых он оставил для неё, она набросилась на них, словно животное, и её разум вернулся лишь после того, как она выпила их последнюю каплю крови
 >
-> Sasha hates what she has become—and the only thing she hates more than that is Strahd. Though she isn’t sure why he awoke her, she desires nothing less than his complete and utter end—and her own opportunity to finally find rest at last.
+> Саша ненавидит то, чем стала — и единственное, что она ненавидит больше этого — это Страд. Хотя она не уверена, зачем он её разбудил, она не желает ничего меньше, чем его полного и окончательного конца — и собственной возможности наконец обрести покой
 
-If Ireena is with the party, Sasha briefly startles upon glimpsing her—almost as though “she’s seen a ghost"—but swiftly regains her composure.
+Если Ирина с партией, Саша на мгновение вздрагивает, мельком увидев её — почти так, словно ***«увидела призрака»*** — но быстро берёт себя в руки
 
-> [!lore]+ **Sasha & Tatyana**
-> Although Sasha and Tatyana never met in life, Sasha is deeply familiar with Tatyana’s face, having spent many years studying the other woman’s features in the commissioned portrait Strahd placed in <span class="citation">K37. Study (p. 66)</span>. Although Sasha once hated Tatyana for escaping Strahd’s clutches, age has matured her loathing to pity, and Sasha now mourns Tatyana as a woman not unlike herself: a victim of Strahd’s appetites and cruelty.
+> [!lore]+ **Саша и Татьяна**
+> Хотя Саша и Татьяна никогда не встречались при жизни, Саша глубоко знакома с лицом Татьяны, проведя много лет, изучая черты другой женщины на заказанном портрете, который Страд поместил в K37. Кабинет. Хотя Саша некогда ненавидела Татьяну за то, что та избежала хватки Страда, возраст превратил её ненависть в жалость, и теперь Саша оплакивает Татьяну как женщину, не столь отличную от неё самой: жертву аппетитов и жестокости Страда
 >
-> Though she isn’t sure whether she believes it herself, Sasha knows that Strahd believes Ireena is Tatyana reincarnated—a fact he used to idly mock her shortly after her emergence from her tomb. Though she is powerless to disobey Strahd’s will, Sasha—shocked by Ireena’s resemblance to Tatyana—prays that Ireena might avoid her counterpart’s fate, and that her soul might one day find freedom from Strahd’s dark clutches.
+> Хотя она не уверена, верит ли в это сама, Саша знает, что Страд верит, будто Ирина — это перевоплощение Татьяны — факт, которым он праздно подшучивал над ней вскоре после её выхода из гробницы. Хотя она бессильна ослушаться воли Страда, Саша — потрясённая сходством Ирины с Татьяной — молится, чтобы Ирина избежала участи своей предшественницы и чтобы её душа однажды обрела свободу от тёмной хватки Страда
+
 ## O4c. Главный вход
 
 <span class="citation"><em>This scene takes place in Chapter 4, Area K8.</em></span>
