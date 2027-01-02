@@ -508,13 +508,13 @@
 
 Затем Страд ненадолго скорбит о пролитом «вине», прежде чем повернуться к Саше. ***«Дорогая моя Саша — не могла бы ты принести швабру у Сайруса и позаботиться об этом беспорядке?»*** — спрашивает он. Его глаза задерживаются на Воленте: ***«Две швабры, пожалуй, если кто-нибудь пожелает помочь»***
 
+Если кто-либо из игроков вызывается помочь Саше убрать, Страд на мгновение выглядит удивлённым, но благодарит их за «великодушие». ***«Саша покажет вам дорогу»*** — добавляет он, затем поворачивается к остальным игрокам. Саша затем кланяется Страду, берёт добровольца за руку и ведёт его к K21. Лестнице Южной Башни. (Пока игрок спускается по лестнице с Сашей, продолжайте к разделу [[#Саша одна]] ниже)
+
+Пока Саша спускается по лестнице, Страд спрашивает игроков об их поездке в Рэйвенлофт. ***«Надеюсь, путешествие было комфортабельным?»*** — говорит он. Он доволен, если игроки соглашаются, замечая, что замок Рэйвенлофт ***«некогда принимал многих гостей»***, и ему в удовольствие вновь принимать их
+
+Пока Саша отсутствует, Страд продолжает вовлекать игроков в светскую беседу, задавая любые или все из следующих вопросов в произвольном порядке:
 
 
-If one of the players volunteers to help Sasha clean, Strahd appears momentarily surprised, but thanks them for their "magnanimity." "Sasha will show you the way," he adds, then turns to the other players. Sasha then bows to Strahd, takes the volunteer by the hand, and guides them toward <span class="citation">K21. South Tower Stair (p. 59)</span>. (As the player descends the stairs with Sasha, continue to [[#Sasha Alone]] below.)
-
-As Sasha descends the stairs, Strahd asks the players about their trip to Ravenloft. “You found the journey comfortable, I hope?" he says. He is pleased if the players agree, noting that Castle Ravenloft “once entertained many guests," and it is a pleasure to host them once again.
-
-While Sasha is gone, Strahd continues to engage the players in smalltalk, posing any or all of the following questions in no particular order:
 
 * “You are newcomers to my land—without home or hall, I expect. I trust nonetheless that the hospitality of my people has been to your liking?" (If the players respond with a simple “yes" or “no," Strahd smiles and asks them to elaborate, noting, “It is good that the simple honor of hospitality is still remembered. Perhaps I may reward them for their kindness.")
 * “I regret that the mists have concealed much of the valley’s once-radiant beauty. Still, I’m told you’re quite well-traveled across it. How have you found its inhabitants and vistas?"
