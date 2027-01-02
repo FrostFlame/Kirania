@@ -474,24 +474,28 @@
 > [!abstract]+ **Мёртвая Волента**
 > Если игроки ранее убили Воленту в [[Арка D - Пир Святого Андрала|Арке D - Пир Святого Андрала]], Антон вместо этого разливает своё вино на Людмилу. Вместо того чтобы разбить свой бокал, она призывает нимб потрескивающей молнии вокруг своей свободной руки. ***«Возможно, Волента сломала тебя сверх всякой починки*** — холодно бормочет она, поднимая руку к его груди, пока он скулит от страха — ***Я давно привыкла убирать за ней беспорядок»***
 
-### The Lord of the Castle
-Whether the players successfully convince or distract Volenta or not, Strahd then immediately descends from <span class="citation">K19. Grand Landing (p. 58)</span> into <span class="citation">K8. Great Entry (p. 55)</span>.
+### Хозяин замка
 
-If the players successfully convinced or distracted Volenta, read:
+Убедят ли игроки Воленту или отвлекут её или нет, Страд затем немедленно спускается из K19. Большой Площадки в K8. Главный Вход
 
-<div class="description">
-<p>The sound of light applause fills your ears.</p>
-</div>
+Если игроки успешно убедили или отвлекли Воленту, прочитайте:
 
-Otherwise, if the players failed to convince or distract Volenta
+>[!read]
+> Звук аплодисментов наполняет ваши уши
 
-<div class="description">
-<p>Volenta’s nostrils flare, her eyes glittering with rage. Her hand shifts, the broken glass blurring toward the man’s exposed neck—</p>
-<p>A man’s stern voice, rich and resonant, cuts through the air. “You forget yourself," he intones. “There are guests in our home."</p>
-<p>Volenta’s hand freezes, a hair’s breadth from slicing through flesh.</p>
-</div>
+В противном случае, если игрокам не удалось убедить или отвлечь Воленту:
 
-In either case, continue:
+>[!read]
+> Ноздри Воленты раздуваются, её глаза сверкают яростью. Её рука смещается, разбитое стекло устремляется к обнажённой шее мужчины —
+>
+> Строгий мужской голос, богатый и резонансный, прорезает воздух. ***«Ты забываешься*** — произносит он — ***В нашем доме гости»***
+>
+> Рука Воленты замирает в волоске от того, чтобы рассечь плоть
+
+В любом случае, продолжайте
+
+>[!read]
+> 
 
 <div class="description">
 <p>Even, measured footsteps echo from the grand stone staircase, and a tall, elegant figure descends into view. He wears a fitted vest of rich scarlet above a crisp white shirt, each ornate fastening meticulously buttoned.</p>
@@ -688,6 +692,10 @@ This area is as described in <span class="citation">K14. Hall of Faith (p. 57)</
 
 As he guides the players through this area, Strahd shares that the castle was built over four centuries prior upon the ruins of a much older fortress, which lay atop the Pillarstone of Ravenloft. “I put out the call for mages, architects, and engineers from every corner of my conquests," he says fondly, “and from every corner, they came."
 ## O6b. Chapel
+### Большая площадка
+
+K19
+
 <span class="citation"><em>This scene takes place in Chapter 4, Areas K15, K16, K17, K18, K19, and K28.</em></span>
 
 This area is largely as described in <span class="citation">K15. Chapel (p. 57)</span>, <span class="citation">K16. North Chapel Access (p. 58)</span>, <span class="citation">K17. South Chapel Access (p. 58)</span>, <span class="citation">K18. High Tower Staircase (p. 58)</span>, <span class="citation">K29. Creaky Landing (p. 62)</span>, and <span class="citation">K28. King’s Balcony (p. 62)</span>. 
