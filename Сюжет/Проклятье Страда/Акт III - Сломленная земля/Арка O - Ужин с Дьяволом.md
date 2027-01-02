@@ -436,29 +436,29 @@
 
 Анастрасья затем пытается представить игроков Эшеру и Саше, представляя их как ***«новейшую отраду нашего Господина»*** и ***«старшую невесту нашего Господина»*** соответственно. ***«Дорогая Саша, конечно, не выглядит на свои годы*** — добавляет она, почти как запоздалая мысль — ***О, наш Господин недавно сказал мне, что она всё ещё выглядит столь же лучезарной, как в первый день, когда он её увидел»***. (Игрок с **пассивной Проницательностью 13** или выше замечает, как Саша заметно дрожит от этого двусмысленного «комплимента» Анастрасьи, пальцы Саши сжимаются в кулаки, пока вампирские когти пускают кровь из её собственных ладоней)
 
-> [!abstract]+ **Escher and Ireena**
-> If Ireena is not present, Escher is flamboyant, cheerful, and flirtatious with the players, determined to show Strahd’s other consorts that he won’t be cowed by their efforts to pull rank. If Ireena is present, Escher, though still flamboyant, is more withdrawn and even occasionally abrasive and quick-tempered. Too ashamed of the consequences of his decision to awaken Strahd—such as the death of Ireena’s father and the deaths of many of his friends and neighbors—he is unwilling to meet her eyes for the duration of the evening.
+> [!abstract]+ **Эшер и Ирина**
+> Если Ирины нет, Эшер эпатажен, весел и кокетлив с игроками, полный решимости показать другим консортам Страда, что он не позволит запугать себя их попытками поиграть своим положением. Если Ирина присутствует, Эшер, хоть и остаётся эпатажным, более замкнут и даже порой резок и вспыльчив. Слишком пристыженный последствиями своего решения разбудить Страда — такими как смерть отца Ирины и гибель многих его друзей и соседей — он не желает встречаться с ней взглядом на протяжении всего вечера
 
-### Volenta’s Toy
-As introductions draw to a close, Rahadin moves towards the <span class="citation">K9. Guests' Hall (p. 56)</span> to guard the entrance to <span class="citation">K21. South Tower Stair (p. 59)</span>. As he does, a man emerges from the south tower stair and joins the players and brides in the great entry. Read:
+### Игрушка Воленты
 
-<div class="description">
-<p>A thin man dressed in fine servant’s clothes exits the torchlit staircase, his face completely obscured by a pale white mask. He holds a tray with several wine glasses and two pitchers of liquid upon it—one deep purple, one bright crimson—and steps carefully across the stone floor toward you.</p>
-</div>
+Когда представления подходят к концу, Рахадин направляется к K9. Залу Гостей, чтобы охранять вход в K21. Лестницу Южной Башни. При этом из лестницы южной башни выходит мужчина и присоединяется к игрокам и невестам в главном входе. Прочитайте:
 
-The man is a middle-aged Barovian villager named Anton Konstantinovich. He has no tongue and cannot speak. 
+>[!read]
+> Худой мужчина в изысканной одежде слуги выходит из освещённой факелами лестницы, его лицо полностью скрыто бледно-белой маской. Он держит поднос с несколькими бокалами для вина и двумя кувшинами с жидкостью — один глубоко-пурпурный, другой ярко-багровый — и осторожно шагает по каменному полу к вам
 
+Мужчина — баровский крестьянин средних лет по имени Антон Константинович. У него нет языка, и он не может говорить
 ![[Anton.png]]
-<span class="credit">"Anton" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
 
-Unless interrupted, Anton moves first to offer the players wine from the purple pitcher. (If the players ask to have their drinks poured from the red pitcher, the man silently shakes his head and again proffers the purple pitcher. The liquid in the red pitcher is blood, which the vampires drink exclusively.)
+Если его не прервать, Антон сначала предлагает игрокам вино из пурпурного кувшина. (Если игроки просят налить им из красного кувшина, мужчина молча качает головой и вновь протягивает пурпурный кувшин. Жидкость в красном кувшине — кровь, которую пьют исключительно вампиры)
 
-Any player for whom the man pours a drink notices that each of his fingertips have been severed to the first knuckle, and a player with a passive Wisdom (Insight) score of 13 or greater notices that his hands are trembling. A player who peers past the mask into the man’s eyes and succeeds on a DC 13 Wisdom (Insight) check notices that they are wide with fear.
+Любой игрок, которому мужчина наливает напиток, замечает, что кончики всех его пальцев отрублены до первого сустава, а игрок с **пассивной Проницательностью 13** или выше замечает, что его руки дрожат. Игрок, заглянувший за маску в глаза мужчины и преуспевший в **проверке Проницательности Сл 13**, замечает, что они расширены от страха
 
-> [!lore]+ **The Tongueless Man**
-> Volenta kidnapped Anton and his wife, Dezdrelda Konstaninova, several weeks ago and subjected them to numerous tortures to satisfy her profane delights, including cutting Anton’s tongue out and severing the tips of his fingers.
+> [!lore]+ **Человек без языка**
+> Волента похитила Антона и его жену, Дездрельду Константинову, несколько недель назад и подвергла их многочисленным пыткам ради удовлетворения своих кощунственных утех, включая вырезание языка Антона и отсечение кончиков его пальцев
 >
-> While Anton has been “permitted" to serve as an attendant to the evening’s festivities, Dezdrelda’s corpse has been strung up in <span class="citation">K63. Wine Cellar (p. 77)</span> and exsanguinated, her blood drained to feed the vampires’ appetites during the night’s festivities.
+> Хотя Антону «позволено» прислуживать на вечернем празднестве, труп Дездрельды подвешен в K63. Винном Погребе и обескровлен, её кровь выцежена, чтобы питать аппетиты вампиров во время ночных торжеств
+
+
 
 As drinks are served, Anastrasya attempts to continue the conversation, noting her keen interest in “getting to know such exotic outsiders better," and asking about their interests, hobbies, and experiences. Anastrasya does all she can to show a keen and sincere interest in the players, asking follow-up questions, laughing at their jokes, and probing deeply into their stories and anecdotes.
 
@@ -538,6 +538,10 @@ While Sasha is gone, Strahd continues to engage the players in smalltalk, posing
 > * ***The Abbot.*** “An odd creature, quite taken with his own whims and fancies. While I find his obsessive faith offputting, one must bear a certain respect for the sheer depth of his dedication."
 
 ### Саша одна
+#### Гостиная
+
+K9
+
 <span class="citation"><em>This scene takes place in Chapter 4, Areas K8, K9, K21, K61, K62, and K63.</em></span>
 
 If joined, Sasha remains silent as she descends the staircase, passes through <span class="citation">K61. Elevator Trap (p. 74)</span>, and enters <span class="citation">K62. Servants' Hall (p. 76)</span>. (The elevator trap is currently deactivated and doesn’t trigger when Sasha walks through it.) If any player attempts to speak to her, Sasha merely holds up a finger and shakes her head before glancing at the floor overhead, a grim frown upon her face.
