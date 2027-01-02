@@ -344,24 +344,24 @@
 
 ## O4b. Фойе
 
-<span class="citation"><em>This scene takes place in Chapter 4, Area K7.</em></span>
+Эта сцена происходит в Главе 4, Области K7
 
-The castle foyer is largely as described in <span class="citation">K7. Entry (p. 54)</span>. However, decrease the number of **dragon wyrmling** statues to two. (The other two are harmless statuary.) The dragon statues do not attack the players for as long as the players are here by invitation.
+>[!read]
+> Изящные наружные двери замка распахнуты, окружённые трепещущим пламенем факелов в железных бранах. За ними в 20 футах расположены очередные двойные двери
 
-In addition, revise this area’s description as follows as Rahadin leads the players through for the first time:
+Если один или более героев подходят к дверям на расстояние **10 футов**, прочтите:
 
-<div class="description">
-<p>You pass through the ornate outer doors into the castle's vaulted entry foyer, your footsteps echoing on the dark stone floor. Overhead, four statues of dragons glare down, their lifelike eyes flickering in the torchlight.</p>
-<p>Twenty feet inside the castle is a second set of doors, manned by two figures. To the left stands a handsome young man with long, blond hair, his soft features sharpened by a frozen smile. To the right, a pale-skinned woman in an old wedding gown stands stiffly. Her hair, as black as a raven’s feathers, cascades over her shoulders, and her lips are pulled daintily back to reveal two, fine-pointed fangs. As you approach, both bow deeply to Rahadin—the man with a cat’s mocking grace, the woman with a jerking, guarded motion—and step aside to pull open the doors for your passage.</p>
-</div>
+> [!read]
+> Вы проходите через богато украшенные наружные двери в сводчатое входное фойе замка, ваши шаги отдаются эхом на тёмном каменном полу. Наверху 4 статуи драконов сверлят взглядом вниз, их реалистичные глаза мерцают в свете факелов
+>
+> В 20 футах внутри замка находится вторая пара дверей, охраняемая двумя фигурами. Слева стоит красивый молодой человек с длинными светлыми волосами, его мягкие черты заострены застывшей улыбкой. Справа неподвижно стоит бледная женщина в старом свадебном платье. Её волосы, чёрные как вороново крыло, ниспадают на плечи, а губы изящно приоткрыты, обнажая два острых клыка. Когда вы приближаетесь, оба низко кланяются Рахадину — мужчина с кошачьей насмешливой грацией, женщина с дёрганым, настороженным движением — и отступают в сторону, чтобы распахнуть двери для вашего прохода
 
-The players recognize the man as Escher, Strahd’s **vampire spawn** consort, who they previously met in [[Act I - Into the Mists/Arc C - Into the Valley]]. The woman is Sasha Ivliskova, a **vampire spawn** and Strahd’s eldest vampiric bride.
+Если кто-то помимо Страда входит в эту область через двери в [[#O4c. Главный вход|область K8]], 2 дракона оживают, с шипением спрыгивают вниз и нападают. Драконы не атакуют персонажей, находящихся здесь по приглашению. Драконы представляют собой **2 вирмлингов красных драконов**. Драконы никогда не покидают этой комнаты
+
+Игроки узнают мужчину как Эшера, **порождение вампира**-консорта Страда, с которым они ранее встречались в [[Арка C - В Долину|Арке C - В Долину]]. Женщина — Саша Ивлискова, **порождение вампира** и старшая вампирская невеста Страда
 
 ![[Escher.png]]
-<span class="credit">"Escher" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
-
 ![[Sasha Ivliskova.png]]
-<span class="credit">"Sasha Ivliskova" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
 
 > [!profile]+ **Profile: Escher**
 > **Roleplaying Information**
@@ -414,7 +414,8 @@ If Ireena is with the party, Sasha briefly startles upon glimpsing her—almost 
 > Although Sasha and Tatyana never met in life, Sasha is deeply familiar with Tatyana’s face, having spent many years studying the other woman’s features in the commissioned portrait Strahd placed in <span class="citation">K37. Study (p. 66)</span>. Although Sasha once hated Tatyana for escaping Strahd’s clutches, age has matured her loathing to pity, and Sasha now mourns Tatyana as a woman not unlike herself: a victim of Strahd’s appetites and cruelty.
 >
 > Though she isn’t sure whether she believes it herself, Sasha knows that Strahd believes Ireena is Tatyana reincarnated—a fact he used to idly mock her shortly after her emergence from her tomb. Though she is powerless to disobey Strahd’s will, Sasha—shocked by Ireena’s resemblance to Tatyana—prays that Ireena might avoid her counterpart’s fate, and that her soul might one day find freedom from Strahd’s dark clutches.
-## O4c. The Great Entry
+## O4c. Главный вход
+
 <span class="citation"><em>This scene takes place in Chapter 4, Area K8.</em></span>
 
 This area is largely as described in <span class="citation">K8. Great Entry (p. 55)</span>. However, decrease the number of **gargoyles** to four. The gargoyles don’t attack so long as the players are here by invitation.
