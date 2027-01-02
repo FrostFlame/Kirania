@@ -458,24 +458,22 @@
 >
 > Хотя Антону «позволено» прислуживать на вечернем празднестве, труп Дездрельды подвешен в K63. Винном Погребе и обескровлен, её кровь выцежена, чтобы питать аппетиты вампиров во время ночных торжеств
 
+Когда напитки поданы, Анастрасья пытается продолжить разговор, отмечая свой острый интерес ***«узнать таких экзотических чужаков поближе»*** и спрашивая об их интересах, увлечениях и опыте. Анастрасья делает всё, чтобы показать острый и искренний интерес к игрокам, задавая уточняющие вопросы, смеясь над их шутками и глубоко вникая в их истории и анекдоты
 
+После того как Антон подаёт Анастрасье и Эшеру бокалы «вина» из красного кувшина — Саша отказывается от своего, качая головой с резкой, тонкой хмуростью — Антон приближается к Воленте и Людмиле и пытается наполнить их бокалы. При этом прочитайте:
 
-As drinks are served, Anastrasya attempts to continue the conversation, noting her keen interest in “getting to know such exotic outsiders better," and asking about their interests, hobbies, and experiences. Anastrasya does all she can to show a keen and sincere interest in the players, asking follow-up questions, laughing at their jokes, and probing deeply into their stories and anecdotes.
+>[!read]
+> Мужчина в маске спотыкается, теряя хватку на красном кувшине — и волна багровой жидкости взмывает в воздух, прежде чем расплескаться по золотому платью Воленты. Остальные вампиры резко замолкают, пока Волента разворачивается к нему, её пропитанное платье безжизненно свисает на груди. Её глаза горят безумной яростью за маской, а рука сжимает бокал так сильно, что тот разбивается
 
-After serving Anastrasya and Escher glasses of “wine" from the red pitcher—Sasha refuses one of her own, shaking her head with a curt, thin frown—Anton approaches Volenta and Ludmilla and attempts to refill their glasses. As he does, read:
+Если игроки не остановят её, Волента затем подносит зазубренную ножку своего бокала к горлу Антона и сладко шепчет, что ***«бедный Антон был плохим, неуклюжим мальчиком»***. ***«Я тоже могу быть неуклюжей*** — тихо добавляет она, нежно проводя зазубренным стеклом по краю его горла — ***Всего лишь маленькая оплошность, и — упс!»***
 
-<div class="description">
-<p>The masked man stumbles, losing his grip on the red pitcher—and a wave of crimson liquid soars through the air before splashing across Volenta’s golden gown. The other vampires abruptly fall silent as Volenta whirls toward him, her sodden dress hanging limply across her chest. Her eyes burn with frenzied rage behind her mask, and her hand tightens around her wine glass so hard it shatters.</p>
-</div>
+Игроки могут убедить Воленту пощадить Антона **проверкой Убеждения Сл 15** или **Запугивания Сл 20**, совершаемой **с преимуществом**, если они упомянут возможность того, что Волента может навлечь гнев Страда, пролив кровь на пол замка. Игроки также могут отвлечь Воленту, найдя что-то другое, чтобы привлечь её внимание, и преуспев в **проверке Выступления Сл 15**, или использовать магию, чтобы **очистить её платье**, и преуспев в **проверке Убеждения Сл 5**
 
-Unless prevented by the players, Volenta then whirls the jagged stem of her glass toward Anton’s throat and sweetly whispers that “poor Anton has been a bad, clumsy boy." “I can be clumsy too," she adds quietly, brushing the jagged glass gently against the edge of his throat. “Just a little slip of the hand, and—oops!"
+Если игроки выражают намерение атаковать Воленту, Рахадин стремительно выходит из Зала Гостей, чтобы встать между ними, кладя одну руку на чёрную как смоль рукоять своей сабли, а другую — на грудь агрессивного игрока. ***«Вы гости в этих стенах*** — тихо говорит он — ***но не забывайте, где вы находитесь»***. Его глаза опасно блестят. ***«Нарушить неприкосновенность права гостя здесь — значит навлечь... суровые последствия»***
 
-The players can convince Volenta to spare Anton with a DC 15 Charisma (Persuasion) check or a DC 20 Charisma (Intimidation) check, made with advantage if they invoke the possibility that Volenta might draw Strahd’s wrath by spilling blood on the castle floor. The players can also distract Volenta by finding something else to draw her attention and succeeding on a DC 15 Charisma (Performance) check or by using magic to clean her dress and succeeding on a DC 5 Charisma (Persuasion) check.
+> [!abstract]+ **Мёртвая Волента**
+> Если игроки ранее убили Воленту в [[Арка D - Пир Святого Андрала|Арке D - Пир Святого Андрала]], Антон вместо этого разливает своё вино на Людмилу. Вместо того чтобы разбить свой бокал, она призывает нимб потрескивающей молнии вокруг своей свободной руки. ***«Возможно, Волента сломала тебя сверх всякой починки*** — холодно бормочет она, поднимая руку к его груди, пока он скулит от страха — ***Я давно привыкла убирать за ней беспорядок»***
 
-If the players indicate an interest in attacking Volenta, Rahadin swiftly moves from the Guests' Hall to interpose, placing one hand on the jet-black hilt of his saber while placing the other on the aggressing player’s chest. “You are guests within these walls," he says softly, “but do not forget where you are." His eyes glint dangerously. “To violate the sanctity of guestright here is to invite . . . severe consequences."
-
-> [!abstract]+ **Dead Volenta**
-> If the players previously killed Volenta in [[Arc D - St. Andral's Feast]], Anton instead spills his wine on Ludmilla. Rather than shattering her wine glass, she instead summons a nimbus of crackling lightning around her free hand. “Perhaps Volenta broke you beyond repair," she murmurs coldly, lifting her hand toward his chest as he whimpers in fear. “I have long since grown used to cleaning up her messes." 
 ### The Lord of the Castle
 Whether the players successfully convince or distract Volenta or not, Strahd then immediately descends from <span class="citation">K19. Grand Landing (p. 58)</span> into <span class="citation">K8. Great Entry (p. 55)</span>.
 
