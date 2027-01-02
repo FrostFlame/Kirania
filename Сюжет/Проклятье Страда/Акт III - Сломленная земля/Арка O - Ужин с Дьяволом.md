@@ -495,22 +495,20 @@
 В любом случае, продолжайте
 
 >[!read]
-> 
-
-<div class="description">
-<p>Even, measured footsteps echo from the grand stone staircase, and a tall, elegant figure descends into view. He wears a fitted vest of rich scarlet above a crisp white shirt, each ornate fastening meticulously buttoned.</p>
-<p>He moves with a cat’s grace, his long, velvet-black cloak whispering through the air behind him. As he approaches, the flickering light of the torches dances across his pale skin, his crimson eyes glinting like rubies.</p>
-<p>"Good evening," Strahd von Zarovich says, his lips curling into a cordial smile.</p>
-</div>
+> Ровные, размеренные шаги отдаются эхом от большой каменной лестницы, и высокая, элегантная фигура спускается в поле зрения. На нём приталенный жилет насыщенного алого цвета поверх безупречной белой рубашки, каждая замысловатая застёжка тщательно застёгнута.
+>
+> Он движется с кошачьей грацией, его длинный, бархатно-чёрный плащ шепчет в воздухе позади него. Когда он приближается, мерцающий свет факелов танцует по его бледной коже, его багровые глаза поблёскивают, словно рубины
+>
+> ***«Добрый вечер»*** — говорит Страд вон Зарович, его губы кривятся в радушной улыбке
 
 ![[Strahd at Dinner.png]]
-<span class="credit">"Strahd at Dinner" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+Каждое порождение вампира немедленно умолкает и поворачивается, чтобы отвесить Страду глубокий реверанс или поклон. Делая реверанс, Анастрасья склоняет голову, закрывает глаза и бормочет: ***«Добрый вечер, мой господин»***. Она добавляет, её глаза на миг обращаются к Воленте: ***«Надеюсь, сегодняшнее веселье не потревожило вашу работу»***
 
-Each vampire spawn immediately falls silent and turns to offer Strahd a deep curtsy or bow. As she curtsies, Anastrasya bows her head and closes her eyes, murmuring, “Good evening, my lord." She adds, her eyes flickering toward Volenta, “I hope the night’s revelry did not disturb your work."
+Радушно отмахнувшись от опасений Анастрасьи, Страд приветствует игроков, приветствуя их в замке Рэйвенлофт и, если необходимо, извиняясь за поведение Воленты. (***«Она бывает весьма возбудимой*** — сухо замечает он — ***Одно из её самых привлекательных качеств — и, пожалуй, её величайший недостаток»***)
 
-After cordially dismissing Anastrasya’s concerns, Strahd greets the players, welcoming them to Castle Ravenloft and apologizing for Volenta’s behavior if necessary. (“She can be quite excitable at times," he notes crisply. “One of her most attractive qualities—and perhaps her greatest flaw.")
+Затем Страд ненадолго скорбит о пролитом «вине», прежде чем повернуться к Саше. ***«Дорогая моя Саша — не могла бы ты принести швабру у Сайруса и позаботиться об этом беспорядке?»*** — спрашивает он. Его глаза задерживаются на Воленте: ***«Две швабры, пожалуй, если кто-нибудь пожелает помочь»***
 
-Strahd then briefly mourns the spilled “wine" before turning to Sasha. “My dear Sasha—would you mind retrieving a mop from Cyrus and attending to this mess?" he asks. His eyes linger on Volenta, "Two mops, perhaps, if anyone would care to assist."
+
 
 If one of the players volunteers to help Sasha clean, Strahd appears momentarily surprised, but thanks them for their "magnanimity." "Sasha will show you the way," he adds, then turns to the other players. Sasha then bows to Strahd, takes the volunteer by the hand, and guides them toward <span class="citation">K21. South Tower Stair (p. 59)</span>. (As the player descends the stairs with Sasha, continue to [[#Sasha Alone]] below.)
 
