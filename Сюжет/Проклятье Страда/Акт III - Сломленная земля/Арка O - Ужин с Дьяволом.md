@@ -363,22 +363,22 @@
 ![[Escher.png]]
 ![[Sasha Ivliskova.png]]
 
-> [!profile]+ **Profile: Escher**
-> **Roleplaying Information**
-> ***Resonance.*** Escher should make the players feel amused and flattered with his flamboyantly flirtatious behavior, irritated with his snide or condescending commentary, and, eventually, sympathetic to his unspoken guilt for his role in bringing harm to his friends and neighbors by awakening Strahd.
-> 
-> ***Emotions.*** Escher most often feels annoyed, curious, angry, smug, anxious, fearful, playful, mischievous, amused, guilty, bitter, regretful, or ashamed.
-> 
-> ***Motivations.*** Escher wants to please Strahd and avoid falling from his favor.
-> 
-> ***Inspirations.*** When roleplaying Escher, channel Astarion (*Baldur's Gate 3*), Crowley (*Good Omens*), and Renly Baratheon (*Game of Thrones*).
-> 
-> **Character Information**
-> ***Persona.*** To the world, Escher is a flamboyant and self-assured member of Strahd's court, with a love for preening, luxuries, and attention. Only Escher knows that he is a guilt-ridden, self-loathing, broken man who longs desperately for Strahd's approval and has long since resigned himself to the cage his choices have trapped him in.
-> 
-> ***Morale.*** In a fight, Escher would seek to entreat or flee his adversary, fighting only if cornered or if grievously offended.
-> 
-> ***Relationships.*** Before becoming one of Strahd's consorts, Escher had a crush on Doru, his former best friend. He is now one of Strahd's consorts—though not formally wed to him—and an inferior member of Strahd's court.
+> [!profile]+ **Профиль: Эшер**
+> **Информация для отыгрыша**
+> ***Резонанс.*** Эшер должен вызывать у игроков веселье и лесть своим эпатажно-кокетливым поведением, раздражение — своими язвительными или снисходительными комментариями и, в конце концов, сочувствие к его невысказанной вине за роль в том, что он навлёк беду на своих друзей и соседей, разбудив Страда
+>
+> ***Эмоции.*** Эшер чаще всего чувствует раздражение, любопытство, гнев, самодовольство, тревогу, страх, игривость, озорство, веселье, вину, горечь, раскаяние или стыд
+>
+> ***Мотивации.*** Эшер хочет угождать Страду и избегать падения с его милости
+>
+> ***Вдохновения.*** При отыгрыше Эшера ориентируйтесь на Астариона (*Baldur's Gate 3*), Кроули (*«Благие знамения»*) и Ренли Баратеона (*«Игра престолов»*).
+>
+> **Информация о персонаже**
+> ***Персона.*** Для мира Эшер — эпатажный и самоуверенный член двора Страда, любящий красоваться, роскошь и внимание. Только Эшер знает, что он — терзаемый виной, ненавидящий себя, сломленный человек, отчаянно жаждущий одобрения Страда и давно смирившийся с клеткой, в которую его загнали собственные выборы
+>
+> ***Боевой дух.*** В бою Эшер стал бы упрашивать противника или бежать от него, сражаясь лишь будучи загнанным в угол или тяжко оскорблённым
+>
+> ***Отношения.*** До того как стать одним из консортов Страда, Эшер питал чувства к Дору, своему бывшему лучшему другу. Теперь он один из консортов Страда — хотя и не обвенчан с ним формально — и низший член двора Страда
 
 > [!profile]+ **Profile: Sasha Ivliskova**
 > **Roleplaying Information**
