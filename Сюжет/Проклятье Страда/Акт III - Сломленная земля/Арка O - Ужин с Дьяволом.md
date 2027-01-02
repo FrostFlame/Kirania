@@ -331,19 +331,18 @@
 Если какие-либо игроки выглядят неряшливо, грязно (например, из-за пролитого вина из *сундука хранения* Страда) или плохо одеты, Рахадин кривит губу и спрашивает с явным недоверием, действительно ли они считают себя презентабельными. ***«Вы собираетесь ужинать с владыкой замка Рэйвенлофт*** — произносит он, сверля их взглядом — ***Определённый... этикет ожидается от тех, кто желает проявить УВАЖЕНИЕ»***. Если какие-либо игроки носят плащи из *сундука хранения* Страда или иным образом приложили дополнительные усилия, чтобы произвести хорошее впечатление, Рахадин бегло осматривает их одежду, прежде чем объявить их вид «приемлемым»
 
 > [!abstract]+ **Святой символ Вороньего рода**
-> If Anastrasya notices any player wearing the _Holy Symbol of Ravenkind_, she singles them out and, while fussing over their clothing, pointedly adjusts its weight around the player's neck. As she does, she compliments the player on their "lovely jewelry," but wonders aloud whether it "might be overdecorated." She adds, "Some might call it tacky, but darling, I love a guest who can wear such a piece with such _confidence_."
-> 
-> A player with a passive Wisdom (Insight) score of 16 or greater notices that, when observing the _Holy Symbol_, Anastrasya's voice is tight, her lips slightly curled, and her eyes bear a faint glint of furious recognition. If confronted regarding her apparent recognition, Anastrasya laughs delightedly and claims the symbol "somewhat resembles an item an _old friend_ of hers once wore, quite a long time ago." (Anastrasya is referring to the paladin Lugdana, who hunted Anastrasya down and drove her into hiding nearly a century ago.)
+> Если Анастрасья замечает какого-либо игрока, носящего Святой Символ Рэйвенлофта, она выделяет его и, хлопоча над его одеждой, нарочито поправляет его на шее игрока. При этом она хвалит игрока за его ***«прелестное украшение»***, но задумчиво размышляет вслух, не ***«перегружено ли оно отделкой»***. Она добавляет: ***«Некоторые назвали бы это безвкусицей, но, дорогой, я обожаю гостя, способного носить такую вещь с такой уверенностью»***
+>
+> Игрок с **пассивной Проницательностью 16** или выше замечает, что при наблюдении за Святым Символом голос Анастрасьи напряжён, её губы слегка скривлены, а в глазах — слабый проблеск яростного узнавания. Если ей бросить вызов по поводу её очевидного узнавания, Анастрасья восхищённо смеётся и заявляет, что символ ***«несколько напоминает предмет, который некогда носила одна её старая подруга, довольно давно»***. (Анастрасья имеет в виду паладина Лугдану, которая выследила Анастрасью и загнала её в укрытие почти век назад)
 
-After Anastrasya fusses over the players’ clothes and ushers them into <span class="citation">K7. Entry (p. 54)</span> and out of the rain, Rahadin turns, nods, and clicks his tongue toward the carriage. The horses then trot away, leading the carriage through the northern <span class="citation">K2. Center Court Gate (p. 54)</span> and into <span class="citation">K3. Servants’ Courtyard (p. 54)</span>, where they are greeted and led into <span class="citation">K4. Carriage House (p. 54)</span> by the **mongrelfolk** Cyrus Belview. (See <span class="citation">K62. Servants’ Hall (p. 76)</span> for more information about Cyrus.)
+После того как Анастрасья хлопочет над одеждой игроков и провожает их в [[#O4b. Фойе|K7. Вход]], укрывая от дождя, Рахадин поворачивается, кивает и щёлкает языком в сторону кареты. Затем лошади рысцой уводят карету через северные **K2. Врата Внутреннего Двора** в **K3. Двор Прислуги**, где их встречает и провожает в **K4. Каретный сарай** **полукровка** [[#Саша одна|Сайрус Белвью]]
 
-As the players enter the keep, the castle drawbridge rises once more. Read:
+Когда игроки входят в крепость, подъёмный мост замка поднимается вновь. Прочитайте:
 
-<div class="description">
-<p>A low rumbling cuts through the rain. In the distance, you see the massive chains of the drawbridge tense, their links clanking against one another as the mechanism awakens once more. Slowly, like a stirring giant, the drawbridge rises into the night, leaving the fog-choked chasm behind. With a shuddering thud, it settles into place, the torchlight flickering across its wooden beams and rusted iron bolts once more.</p>
-</div>
+>[!read]
+> Низкий рокот прорезает дождь. Вдалеке вы видите массивные цепи подъёмного моста, напрягающиеся, их звенья звенят друг о друга, пока механизм вновь пробуждается. Медленно, словно пробуждающийся великан, подъёмный мост поднимается в ночь, оставляя позади забитую туманом пропасть. С содрогающимся глухим ударом он встаёт на место, свет факелов вновь мерцает по его деревянным балкам и проржавевшим железным болтам
 
-## O4b. The Foyer
+## O4b. Фойе
 <span class="citation"><em>This scene takes place in Chapter 4, Area K7.</em></span>
 
 The castle foyer is largely as described in <span class="citation">K7. Entry (p. 54)</span>. However, decrease the number of **dragon wyrmling** statues to two. (The other two are harmless statuary.) The dragon statues do not attack the players for as long as the players are here by invitation.
@@ -532,7 +531,8 @@ While Sasha is gone, Strahd continues to engage the players in smalltalk, posing
 > * ***Order of the Silver Dragon.*** “A forgotten and tarnished militia, long-since forsaken by their own will. Pay them little mind."
 >
 > * ***The Abbot.*** “An odd creature, quite taken with his own whims and fancies. While I find his obsessive faith offputting, one must bear a certain respect for the sheer depth of his dedication."
-### Sasha Alone
+
+### Саша одна
 <span class="citation"><em>This scene takes place in Chapter 4, Areas K8, K9, K21, K61, K62, and K63.</em></span>
 
 If joined, Sasha remains silent as she descends the staircase, passes through <span class="citation">K61. Elevator Trap (p. 74)</span>, and enters <span class="citation">K62. Servants' Hall (p. 76)</span>. (The elevator trap is currently deactivated and doesn’t trigger when Sasha walks through it.) If any player attempts to speak to her, Sasha merely holds up a finger and shakes her head before glancing at the floor overhead, a grim frown upon her face.
