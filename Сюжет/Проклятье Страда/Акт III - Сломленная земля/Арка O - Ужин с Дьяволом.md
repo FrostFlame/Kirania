@@ -324,15 +324,13 @@
 
 ![[Anastrasyatransparent.png]]
 
-ы
+Анастрасья тепло приветствует игроков по именам (***«Вы, должно быть...»***), затем приветствует их в замке Рэйвенлофт. При этом она выражает свою радостную признательность за то, что наконец получила возможность встретить их лично, и делится, что ***«ТАК много о них слышала»***
 
-Anastrasya greets the players warmly by name (“You must be . . . “), then welcomes them to Castle Ravenloft. As she does, she expresses her cheerful delight at finally having an opportunity to meet them in person and shares that she’s “heard *so* much about them."
+Если игроки спрашивают об отсутствии Страда, Рахадин невозмутимо замечает, что ***«господин занят другими делами»*** и вскоре примет игроков
 
-If the players inquire as to Strahd’s absence, Rahadin notes flatly that “the master is occupied with other business," and will see to the players soon. 
+Если какие-либо игроки выглядят неряшливо, грязно (например, из-за пролитого вина из *сундука хранения* Страда) или плохо одеты, Рахадин кривит губу и спрашивает с явным недоверием, действительно ли они считают себя презентабельными. ***«Вы собираетесь ужинать с владыкой замка Рэйвенлофт*** — произносит он, сверля их взглядом — ***Определённый... этикет ожидается от тех, кто желает проявить УВАЖЕНИЕ»***. Если какие-либо игроки носят плащи из *сундука хранения* Страда или иным образом приложили дополнительные усилия, чтобы произвести хорошее впечатление, Рахадин бегло осматривает их одежду, прежде чем объявить их вид «приемлемым»
 
-If any players appear slovenly, dirty (e.g., due to spilling the wine from Strahd’s *box of holding*), or poorly dressed, Rahadin curls his lip and asks, in evident disbelief, whether they truly consider themselves presentable. “You are about to dine with the lord of Castle Ravenloft," he intones, glaring at them. “A certain . . . decorum is expected for those who wish to show *respect.*" If any players are wearing the cloaks from Strahd’s *box of holding* or otherwise took additional effort to make a good impression, Rahadin briefly inspects their clothing before declaring their appearance “adequate."
-
-> [!abstract]+ **Holy Symbol of Ravenkind**
+> [!abstract]+ **Святой символ Вороньего рода**
 > If Anastrasya notices any player wearing the _Holy Symbol of Ravenkind_, she singles them out and, while fussing over their clothing, pointedly adjusts its weight around the player's neck. As she does, she compliments the player on their "lovely jewelry," but wonders aloud whether it "might be overdecorated." She adds, "Some might call it tacky, but darling, I love a guest who can wear such a piece with such _confidence_."
 > 
 > A player with a passive Wisdom (Insight) score of 16 or greater notices that, when observing the _Holy Symbol_, Anastrasya's voice is tight, her lips slightly curled, and her eyes bear a faint glint of furious recognition. If confronted regarding her apparent recognition, Anastrasya laughs delightedly and claims the symbol "somewhat resembles an item an _old friend_ of hers once wore, quite a long time ago." (Anastrasya is referring to the paladin Lugdana, who hunted Anastrasya down and drove her into hiding nearly a century ago.)
