@@ -417,22 +417,24 @@
 
 ## O4c. Главный вход
 
-<span class="citation"><em>This scene takes place in Chapter 4, Area K8.</em></span>
+Эта сцена происходит в Главе 4, Области K8
 
-This area is largely as described in <span class="citation">K8. Great Entry (p. 55)</span>. However, decrease the number of **gargoyles** to four. The gargoyles don’t attack so long as the players are here by invitation.
+>[!read]
+> Паутина свисает между колонн, поддерживающих сводчатый потолок этой комнаты, пыльная зала тускло освещена потрескивающими факелами в железных держателях. Факелы отбрасывают странные тени на лица 4 каменных горгулий, неподвижно скорчившихся под потолком в углах комнаты. Потрескавшиеся и осыпающиеся фрески на потолке покрыты плесенью
+>
+> На востоке стоят закрытые двойные двери из бронзы. На севере широкая лестница поднимается во тьму. В освещённой прихожей на юге находятся ещё одни бронзовые двери
+>
+> Изящная женщина в выцветшем золотом свадебном платье и платиновой маске в форме черепа плещет вином из бокала, наполненного глубокой, багровой жидкостью, пока дико жестикулирует. Её спутница, высокая темнокожая женщина в золотой тиаре и простом белом платье, вместо этого не обращает на неё внимания, её холодный взгляд скользит к вам, пока её выражение мрачнеет. Её хватка на собственном бокале сжимается, а уголки рта едва заметно опускаются
 
-In addition, remove the description of “sad and majestic organ tones" from the final sentence of this area’s description, omit the description of Rahadin, and add the following text to the end of this area’s description, modifying it as necessary if Volenta Popofsky or Ludmilla Vilisevic have previously been killed:
+Горгульи не нападают, пока игроки находятся здесь по приглашению
 
-<div class="description">
-<p>A dainty woman, wearing a faded gold wedding gown and a platinum mask shaped like a skull, sloshes a wine glass filled with a deep, crimson liquid as she gestures wildly. Her companion, a tall, dark-skinned woman wearing a gold tiara and a simple white gown, instead disregards her, her cold gaze flickering toward you as her expression darkens. Her grip on her own wine glass tightens, and the corners of her mouth pull ever-slightly downwards.</p>
-</div>
+### Представления
 
-### Introductions
-If they have previously encountered them in [[Arc D - St. Andral's Feast]] and [[Arc J - The Stolen Gem]], the players recognize the dainty woman as Volenta Popofsky and the tall woman as Ludmilla Vilisevic. Volenta and Ludmilla recognize the players—Ludmilla regarding them with an icy disdain, and Volenta draining her glass as she scowls at them below her mask.
+Если они ранее встречали их в [[Арка D - Пир Святого Андрала|Арке D - Пир Святого Андрала]] и [[Арка J - Похищенный самоцвет|Арке J - Похищенный Самоцвет]], игроки узнают изящную женщину как Воленту Попофски, а высокую женщину — как Людмилу Вилисевич. Волента и Людмила узнают игроков — Людмила взирает на них с ледяным презрением, а Волента осушает свой бокал, хмурясь на них из-под маски
 
-Escher and Sasha then close the entry doors behind them, joining the players and other consorts in the great entry. If uninterrupted, Anastrasya attempts to introduce the players to Volenta and Ludmilla—though she adds, with an amused smile, that she “believes they may have already met." 
+Эшер и Саша затем закрывают входные двери за собой, присоединяясь к игрокам и другим консортам в главном входе. Если их не прервать, Анастрасья пытается представить игроков Воленте и Людмиле — хотя добавляет с весёлой улыбкой, что ***«кажется, они, возможно, уже встречались»***
 
-Anastrasya then attempts to introduce the players to Escher and Sasha, introducing them as “our Lord’s newest delight" and “our Lord’s eldest bride," respectively. “Dearest Sasha doesn’t look her years, of course," she adds, almost as an afterthought. “Why, our Lord recently told me she still looks as radiant as the first day he laid eyes on her." (A player with a passive Wisdom (Insight) of 13 or greater notices Sasha visibly tremble at Anastrasya’s backhanded “compliment," Sasha’s fingers tightening into fists as her vampiric claws draw blood from her own palms.)
+Анастрасья затем пытается представить игроков Эшеру и Саше, представляя их как ***«новейшую отраду нашего Господина»*** и ***«старшую невесту нашего Господина»*** соответственно. ***«Дорогая Саша, конечно, не выглядит на свои годы*** — добавляет она, почти как запоздалая мысль — ***О, наш Господин недавно сказал мне, что она всё ещё выглядит столь же лучезарной, как в первый день, когда он её увидел»***. (Игрок с **пассивной Проницательностью 13** или выше замечает, как Саша заметно дрожит от этого двусмысленного «комплимента» Анастрасьи, пальцы Саши сжимаются в кулаки, пока вампирские когти пускают кровь из её собственных ладоней)
 
 > [!abstract]+ **Escher and Ireena**
 > If Ireena is not present, Escher is flamboyant, cheerful, and flirtatious with the players, determined to show Strahd’s other consorts that he won’t be cowed by their efforts to pull rank. If Ireena is present, Escher, though still flamboyant, is more withdrawn and even occasionally abrasive and quick-tempered. Too ashamed of the consequences of his decision to awaken Strahd—such as the death of Ireena’s father and the deaths of many of his friends and neighbors—he is unwilling to meet her eyes for the duration of the evening.
