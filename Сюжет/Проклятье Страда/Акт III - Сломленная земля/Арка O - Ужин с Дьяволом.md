@@ -380,22 +380,22 @@
 >
 > ***Отношения.*** До того как стать одним из консортов Страда, Эшер питал чувства к Дору, своему бывшему лучшему другу. Теперь он один из консортов Страда — хотя и не обвенчан с ним формально — и низший член двора Страда
 
-> [!profile]+ **Profile: Sasha Ivliskova**
-> **Roleplaying Information**
-> ***Resonance.*** Sasha should make the players feel sympathetic toward her clear discomfort as one of Strahd's brides, endeared to her for her efforts to maintain her dignity in the face of dismissal and cruelty from Strahd's other brides, and mildly put off by her standoffish reluctance to allow others to get close to her.
-> 
-> ***Emotions.*** Sasha most often feels melancholy, anxious, despondent, uncomfortable, anguished, reluctant, or fearful. If treated with kindness, she might feel grateful or hopeful.
-> 
-> ***Motivations.*** Sasha is motivated by her desire to avoid Strahd's wrath, protect other vulnerable Barovians from falling under Strahd's thrall, and free herself from the vampiric curse of undeath.
-> 
-> ***Inspirations.*** When roleplaying Sasha, channel Sansa Stark (*Game of Thrones)*), Katniss Everdeen (*The Hunger Games*), and Elsa (*Frozen*).
-> 
-> **Character Information**
-> ***Persona.*** To the world, Sasha is a quiet, brooding vampire with little interest in others. To those she trusts, Sasha is a sorrowful, guilt-ridden soul desperate to escape her monstrous existence.
-> 
-> ***Morale.*** In a fight, Sasha would seek to flee or entreat her adversary, fighting only if cornered by an evil or malevolent opponent.
-> 
-> ***Relationships.*** Sasha is Strahd's first bride and a secret friend to Gertruda, Doru's betrothed and Strahd's prisoner.
+> [!profile]+ **Профиль: Саша Ивлискова**
+> **Информация для отыгрыша**
+> ***Резонанс.*** Саша должна вызывать у игроков сочувствие к её явному дискомфорту в роли одной из невест Страда, привязанность — за её усилия сохранить достоинство перед лицом пренебрежения и жестокости других невест Страда, и лёгкое отторжение — из-за её отстранённой неохоты подпускать других близко
+>
+> ***Эмоции.*** Саша чаще всего чувствует меланхолию, тревогу, уныние, неловкость, тоску, нежелание или страх. Если с ней обращаются по-доброму, она может чувствовать благодарность или надежду
+>
+> ***Мотивации.*** Саша движима желанием избежать гнева Страда, защитить других уязвимых баровцев от попадания под власть Страда и освободиться от вампирского проклятия нежизни
+>
+> ***Вдохновения.*** При отыгрыше Саши ориентируйтесь на Сансу Старк (*«Игра престолов»*), Китнисс Эвердин (*«Голодные игры»*) и Эльзу (*«Холодное сердце»*)
+>
+> **Информация о персонаже**
+> ***Персона.*** Для мира Саша — тихий, угрюмый вампир, мало интересующийся другими. Для тех, кому она доверяет, Саша — скорбная, терзаемая виной душа, отчаянно желающая вырваться из своего чудовищного существования
+>
+> ***Боевой дух.*** В бою Саша стала бы бежать или упрашивать противника, сражаясь лишь будучи загнанной в угол злым или злонамеренным противником
+>
+> ***Отношения.*** Саша — первая невеста Страда и тайная подруга Гертруды, невесты Дору и пленницы Страда
 
 > [!lore]+ **The Eldest Bride**
 > Nearly four hundred years ago, in his grief after losing Tatyana, Strahd lured several more women to Castle Ravenloft as described in <span class="citation">Rahadin (p. 236)</span>. All perished to his newfound thirst for blood—but only Sasha Ivliskova, whom Strahd found remarkably similar in temperament to Tatyana, retained his interest for long.
