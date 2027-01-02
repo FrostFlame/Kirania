@@ -288,42 +288,43 @@
 
 Игроки узнают мужчину как Рахадина, камергера Страда. Женщина — Анастрасья Карелова, одна из вампирских невест Страда
 
-> [!profile]+ **Profile: Anastrasya Karelova**
-> **Roleplaying Information**
-> ***Resonance.*** Anastrasya should inspire flattery for her compliments and charm, suspicion for her disguised efforts to probe for the players’ secrets, and disgust for her apathy toward the plight of the Barovian people.
+> [!profile]+ **Профиль: Анастрасья Карелова**
+> **Информация для отыгрыша**
+> ***Резонанс.*** Анастрасья должна вызывать лесть своими комплиментами и обаянием, подозрение — своими замаскированными попытками выведать секреты игроков, и отвращение — своим безразличием к бедственному положению баровского народа
 >
-> ***Emotions.*** Anastrasya most often feels calm, amused, satisfied, or intrigued.
+> ***Эмоции.*** Анастрасья чаще всего чувствует спокойствие, веселье, удовлетворение или заинтригованность
 >
-> ***Motivations.*** Anastrasya wants to remove Volenta, Ludmilla, and the players as competitors to Strahd’s affections—by setting them against each other, if at all possible.
+> ***Мотивации.*** Анастрасья хочет устранить Воленту, Людмиллу и игроков как соперников за привязанность Страда — по возможности столкнув их друг с другом
 >
-> ***Inspirations.*** When playing Anastrasya, channel Lara Raith (*The Dresden Files*), Margaery Tyrell (*Game of Thrones*), and Irene Adler (*Sherlock Holmes*)
+> ***Вдохновения.*** При отыгрыше Анастрасьи ориентируйтесь на Лару Рэйт (*«Досье Дрездена»*), Марджери Тирелл (*«Игра престолов»*) и Ирэн Адлер (*«Шерлок Холмс»*)
 >
-> **Character Information**
-> ***Persona.*** To the world, Anastrasya is an empathetic, thoughtful, and charming socialite. To those who know her better, Anastrasya is a cunning, merciless chessmaster with a penchant for worming her way out of even the stickiest situations.
+> **Информация о персонаже**
+> ***Персона.*** Для мира Анастрасья — эмпатичная, вдумчивая и обаятельная светская дама. Для тех, кто знает её лучше, Анастрасья — хитрая, безжалостная шахматистка со склонностью выкручиваться даже из самых щекотливых ситуаций
 >
-> ***Morale.*** In a fight, Anastrasya would parlay for peace—and stab her enemy in the back as soon as an opportune moment presented itself.
+> ***Боевой дух.*** В бою Анастрасья стала бы вести переговоры о мире — и ударила бы врага в спину при первой же удобной возможности
 >
-> ***Relationships.*** Anastrasya is Strahd’s third-youngest bride and a former Vallakian noble from a now-extinct house.
+> ***Отношения.*** Анастрасья — третья по молодости невеста Страда и бывшая дворянка из Валлаки из ныне угасшего рода
 
-> [!profile]+ **Profile: Rahadin**
-> **Roleplaying Information**
-> ***Resonance.*** Rahadin should inspire anger for his condescension and unease for his deadly calm and undying devotion to carrying out Strahd’s will.
+> [!profile]+ **Профиль: Рахадин**
+> **Информация для отыгрыша**
+> ***Резонанс.*** Рахадин должен вызывать гнев своим снисхождением и беспокойство — своим смертоносным спокойствием и неумирающей преданностью исполнению воли Страда
 >
-> ***Emotions.*** Rahadin most often feels calm, disdainful, satisfied, bored, or irritated. 
+> ***Эмоции.*** Рахадин чаще всего чувствует спокойствие, презрение, удовлетворение, скуку или раздражение
 >
-> ***Motivations.*** Rahadin wants to serve Strahd’s will as his faithful, ever-loyal servant—no matter the cost to himself or others.
+> ***Мотивации.*** Рахадин хочет служить воле Страда как его верный, вечно преданный слуга — любой ценой для себя или других
 >
-> ***Inspirations.*** When playing Rahadin, channel Tywin Lannister (*Game of Thrones*), Severus Snape (*Harry Potter*), and Agent Smith (*The Matrix*).
+> ***Вдохновения.*** При отыгрыше Рахадина ориентируйтесь на Тайвина Ланнистера (*«Игра престолов»*), Северуса Снейпа (*«Гарри Поттер»*) и Агента Смита (*«Матрица»*)
 >
-> **Character Information**
-> ***Persona.*** To the world, Rahadin is Strahd’s loyal right-hand man and merciless enforcer. Only Rahadin knows the depths of his dedication to the Von Zarovich family, who he believes saved him from shame and despair.
+> **Информация о персонаже**
+> ***Персона.*** Для мира Рахадин — верная правая рука Страда и безжалостный исполнитель. Только Рахадин знает глубину своей преданности семье вон Заровичей, которая, как он верит, спасла его от позора и отчаяния
 >
-> ***Morale.*** In a fight, Rahadin would immediately draw his weapons and softly offer his opponent an opportunity to stand down—then attack mercilessly and with every strategic advantage if denied.
+> ***Боевой дух.*** В бою Рахадин немедленно обнажил бы оружие и тихо предложил бы противнику возможность отступить — а затем безжалостно атаковал бы, используя все стратегические преимущества, если ему откажут
 >
-> ***Relationships.*** Rahadin is the chamberlain of Castle Ravenloft, the adopted brother of Strahd von Zarovich, the cousin of the dusk elf Kasimir Velikov, the son of the late dusk elf prince Erevan Löwenhart (the original owner of the blade that would later become the *Sunsword*), and the killer of the dusk elf women (excepting the **banshee** Patrina Velikovna, who was killed by her brother Kasimir).
+> ***Отношения.*** Рахадин — камергер замка Рэйвенлофт, приёмный брат Страда вон Заровича, кузен сумеречного эльфа Казимира Великова, сын покойного сумеречного эльфийского принца Эревана Лёвенхарта (изначального владельца клинка, который позже стал Солнечным Мечом) и убийца сумеречных эльфиек (за исключением банши Патрины Великовны, которую убил её брат Казимир)
 
 ![[Anastrasyatransparent.png]]
-<span class="credit">"Anastrasya" by Caleb Cleveland. Support him on <a href="https://patreon.com/calebisdrawing/">Patreon!</a></span>
+
+ы
 
 Anastrasya greets the players warmly by name (“You must be . . . “), then welcomes them to Castle Ravenloft. As she does, she expresses her cheerful delight at finally having an opportunity to meet them in person and shares that she’s “heard *so* much about them."
 
